@@ -1,4 +1,5 @@
-2026-11-29 05:10:54 Send day Mon 30 Nov (test): 20 candidates, 4 new since last run, current: [evergreen] Your pandas merge might be duplicating rows
-2026-11-29 05:10:54   asking the model (7904 characters)
-2026-11-29 05:12:36   answered by gemini-4-hydrogen
-2026-11-29 05:12:36   pick: SKIP: No item meets both the trust rule (official source or corroborated by a second item) and the quality bar—the only official item (#1) is niche Tr
+2026-11-29 12:56:57 Send day Mon 30 Nov (test): 20 candidates, 0 new since last run, current: [evergreen] Your pandas merge might be duplicating rows
+2026-11-29 12:56:57   asking the model (7904 characters)
+2026-11-29 12:56:58   gemini-4-hydrogen: 503, waiting 20 s
+2026-11-29 12:58:45   answered by gemini-3.6-flash
+2026-11-29 12:58:45   pick: SKIP: No item meets the required bar today. The list consists of disallowed topics (lawsuits, funding, chip export controls, consumer gadgets, opinion
