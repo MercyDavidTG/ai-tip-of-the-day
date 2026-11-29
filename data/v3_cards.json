@@ -38,6 +38,45 @@
     "a": "NaN",
     "why": "NaN == NaN is False, so use isna() or math.isnan() to find missing values."
    }
+  },
+  {
+   "lane": "data",
+   "topic": "python",
+   "trust": "official",
+   "subject": "Your pandas merge might be duplicating rows",
+   "preheader": "One argument makes pandas shout when your join keys are not unique.",
+   "context": "Joining on a key that repeats silently multiplies rows, and every total after it is wrong.",
+   "sources": [
+    [
+     "pandas docs: merge",
+     "https://pandas.pydata.org/docs/reference/api/pandas.merge.html"
+    ]
+   ],
+   "steps": [
+    "Find a `pd.merge` in your current notebook",
+    "Add `validate=\"many_to_one\"` if the right table should have unique keys",
+    "Add `indicator=True` and check the `_merge` column for unmatched rows"
+   ],
+   "takeaways": [
+    "Prevents silent data errors in reports.",
+    "Keeps your metrics accurate and trustworthy.",
+    "Saves time in downstream debugging."
+   ],
+   "evergreen_id": "pandas-merge-validate",
+   "kind": "evergreen",
+   "date": "2026-11-30",
+   "no": 1,
+   "live": true,
+   "riddle": {
+    "topics": [
+     "data",
+     "python"
+    ],
+    "q": "I am a number, yet not a number, and I am not even equal to myself. What am I?",
+    "hint": "float('...') in Python",
+    "a": "NaN",
+    "why": "NaN == NaN is False, so use isna() or math.isnan() to find missing values."
+   }
   }
  ]
 }

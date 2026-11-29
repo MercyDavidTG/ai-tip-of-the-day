@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-11-30 00:12",
+ "last_run_ist": "2026-11-30 00:36",
  "send_day": "2026-11-30",
- "mode": "test",
+ "mode": "live",
  "state": "ready",
  "subject": "Your pandas merge might be duplicating rows",
  "kind": "evergreen",
  "candidates": 21,
- "rounds": 7,
+ "rounds": 1,
  "swaps": 0
 }
