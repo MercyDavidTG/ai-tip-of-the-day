@@ -421,16 +421,24 @@ def evergreen(sent: list[dict]) -> dict:
     return {**{k: v for k, v in t.items() if k != "id"}, "evergreen_id": t["id"], "kind": "evergreen"}
 
 
-def riddle_for(card: dict, sent: list[dict]) -> int:
+def riddle_of(c: dict) -> dict | None:
+    """The riddle stored in a mail (older mails stored only an index into the bank of that time)."""
+    if c.get("riddle"):
+        return c["riddle"]
+    i = c.get("riddle_index")
+    return RIDDLES[i] if isinstance(i, int) and 0 <= i < len(RIDDLES) else None
+
+
+def riddle_for(card: dict, sent: list[dict]) -> dict:
     """First unused riddle whose topics include the card's topic; else the first unused; else least recently used."""
-    used = [c["riddle_index"] for c in sent if "riddle_index" in c]
-    unused = [i for i in range(len(RIDDLES)) if i not in used]
-    match = [i for i in unused if card.get("topic") in RIDDLES[i]["topics"]]
+    used = [r["q"] for r in (riddle_of(c) for c in sent) if r]
+    unused = [r for r in RIDDLES if r["q"] not in used]
+    match = [r for r in unused if card.get("topic") in r["topics"]]
     if match:
         return match[0]
     if unused:
         return unused[0]
-    return min(range(len(RIDDLES)), key=lambda i: max(k for k, u in enumerate(used) if u == i))
+    return min(RIDDLES, key=lambda r: max(k for k, q in enumerate(used) if q == r["q"]))
 
 
 # ---------------------------------------------------------------- publishing
@@ -451,7 +459,8 @@ def reveal_for(card: dict, cards: list[dict]) -> dict | None:
     p = prev[-1]
     pday, day = dt.date.fromisoformat(p["date"]), dt.date.fromisoformat(card["date"])
     label = "YESTERDAY'S RIDDLE" if (day - pday).days == 1 else f"{pday:%A}'S RIDDLE".upper()
-    return {**RIDDLES[p["riddle_index"]], "label": label}
+    r = riddle_of(p)
+    return {**r, "label": label} if r else None
 
 
 def publish(card: dict, cards: list[dict], live: bool) -> str:
@@ -533,9 +542,9 @@ def run(now: dt.datetime) -> int:
         card = evergreen(sent)
         log(f"No fresh insight ready - evergreen tip '{card['evergreen_id']}' is in place (later runs may replace it).")
 
-    card = {**{k: v for k, v in card.items() if k not in ("date", "no", "live", "riddle_index")},
+    card = {**{k: v for k, v in card.items() if k not in ("date", "no", "live", "riddle_index", "riddle")},
             "date": day.isoformat(), "no": len(sent) + 1, "live": live}
-    card["riddle_index"] = riddle_for(card, sent)
+    card["riddle"] = riddle_for(card, sent)
     arch = OUT / "archive" / f"{day}.html"
     changed = (json.dumps(card, sort_keys=True) != before or not arch.exists()
                or render_v3.DESIGN not in arch.read_text(encoding="utf-8"))  # new design: render again
@@ -545,7 +554,7 @@ def run(now: dt.datetime) -> int:
         jsave(CARDS, {"cards": cards})
         subject = publish(card, cards, live)
         log(f"Published #{card['no']} [{card['kind']}/{card.get('topic')}] {subject} "
-            f"({body_words(card)} words, riddle {card['riddle_index']}) to "
+            f"({body_words(card)} words, riddle: {card['riddle']['a']}) to "
             + ("the TEAM feed" if live else "the v3 test feed only"))
     jsave(STATE, state)
     jsave(STATUS, {**status, "state": "ready", "subject": card["subject"], "kind": card["kind"],
@@ -563,7 +572,7 @@ def main(argv: list[str] | None = None) -> int:
     if a.preview_evergreen:
         t = next(t for t in EVERGREEN if t["id"] == a.preview_evergreen)
         card = {**{k: v for k, v in t.items() if k != "id"}, "kind": "evergreen", "date": dt.date.today().isoformat(),
-                "no": 1, "live": False, "riddle_index": 0}
+                "no": 1, "live": False, "riddle": RIDDLES[0]}
         s, b = render_v3.render(card, {**RIDDLES[1], "label": "YESTERDAY'S RIDDLE"})
         OUT.mkdir(parents=True, exist_ok=True)
         (OUT / f"preview-{a.preview_evergreen}.html").write_text(b, encoding="utf-8")
