@@ -5,66 +5,66 @@
 <title>Your agent can upload files you told it to skip | Insights #2</title>
 <link>https://www.docker.com/blog/prove-your-ai-agent-guardrails-work/</link>
 <guid isPermaLink="false">tip-2026-11-29</guid>
-<pubDate>Sun, 29 Nov 2026 16:07:32 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:09:23 +0000</pubDate>
 <description><![CDATA[<!-- tip-2026-11-29 -->
 <!DOCTYPE html>
 <html lang="en" xmlns="http://www.w3.org/1999/xhtml"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="x-apple-disable-message-reformatting">
-<meta name="color-scheme" content="dark"><meta name="supported-color-schemes" content="dark">
+<meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light">
 <title>Your agent can upload files you told it to skip | Insights #2</title>
 <style>@media only screen and (max-width:620px){.wrap{width:100% !important;}.pad{padding:32px 22px !important;}.h1{font-size:28px !important;}}</style>
 </head>
-<body style="margin:0;padding:0;background:#131316;" bgcolor="#131316">
+<body style="margin:0;padding:0;background:#F6F2EA;" bgcolor="#F6F2EA">
 <!-- v3-design-3 -->
-<div style="display:none;max-height:0;overflow:hidden;mso-hide:all;font-size:1px;line-height:1px;color:#131316;">One agent blocked from rm tried unlink, find -delete and apply_patch instead.&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#131316" style="background:#131316;"><tr><td align="center">
+<div style="display:none;max-height:0;overflow:hidden;mso-hide:all;font-size:1px;line-height:1px;color:#F6F2EA;">One agent blocked from rm tried unlink, find -delete and apply_patch instead.&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F6F2EA" style="background:#F6F2EA;"><tr><td align="center">
 <table role="presentation" class="wrap" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;"><tr><td class="pad" style="padding:40px 40px 36px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
 
 <tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-<td style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:5px;font-weight:bold;color:#F2EFE8;">INSIGHTS</td>
-<td align="right" style="font-family:Consolas,'Courier New',monospace;font-size:11px;letter-spacing:1px;color:#7F7C76;">No. 2 &nbsp;/&nbsp; Mon 30 Nov</td>
+<td style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:5px;font-weight:bold;color:#1B1A17;">INSIGHTS</td>
+<td align="right" style="font-family:Consolas,'Courier New',monospace;font-size:11px;letter-spacing:1px;color:#8A857B;">No. 2 &nbsp;/&nbsp; Mon 30 Nov</td>
 </tr></table></td></tr>
 <tr><td style="padding:12px 0 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-<td width="44" height="2" bgcolor="#D9B46A" style="background:#D9B46A;font-size:0;line-height:0;">&nbsp;</td>
-<td height="2" bgcolor="#2D2C31" style="background:#2D2C31;font-size:0;line-height:0;">&nbsp;</td></tr></table></td></tr>
-<tr><td style="padding:14px 0 0;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12.5px;line-height:1.5;color:#7F7C76;">Friday&#x27;s riddle: <b style="color:#D9B46A;">NaN</b>. NaN == NaN is False, so use isna() or math.isnan() to find missing values.</td></tr>
+<td width="44" height="2" bgcolor="#A3332A" style="background:#A3332A;font-size:0;line-height:0;">&nbsp;</td>
+<td height="2" bgcolor="#DCD5C8" style="background:#DCD5C8;font-size:0;line-height:0;">&nbsp;</td></tr></table></td></tr>
+<tr><td style="padding:14px 0 0;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12.5px;line-height:1.5;color:#8A857B;">Friday&#x27;s riddle: <b style="color:#A3332A;">NaN</b>. NaN == NaN is False, so use isna() or math.isnan() to find missing values.</td></tr>
 <tr><td height="40" style="font-size:0;line-height:0;">&nbsp;</td></tr>
 
-<tr><td><div style="font-family:Consolas,'Courier New',monospace;font-size:10.5px;letter-spacing:3px;font-weight:bold;color:#D9B46A;padding-bottom:8px;">AI</div></td></tr>
-<tr><td class="h1" style="font-family:Georgia,'Times New Roman',serif;font-size:34px;line-height:1.16;letter-spacing:-0.3px;color:#F2EFE8;">Your agent can upload files you told it to skip</td></tr>
-<tr><td style="padding:16px 0 0;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;line-height:1.6;color:#ABA79F;">A coding agent includes its CLI and background processes, so access limits matter more than instructions.</td></tr>
+<tr><td><div style="font-family:Consolas,'Courier New',monospace;font-size:10.5px;letter-spacing:3px;font-weight:bold;color:#A3332A;padding-bottom:8px;">AI</div></td></tr>
+<tr><td class="h1" style="font-family:Georgia,'Times New Roman',serif;font-size:34px;line-height:1.16;letter-spacing:-0.3px;color:#1B1A17;">Your agent can upload files you told it to skip</td></tr>
+<tr><td style="padding:16px 0 0;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;line-height:1.6;color:#4E4A43;">A coding agent includes its CLI and background processes, so access limits matter more than instructions.</td></tr>
 <tr><td height="34" style="font-size:0;line-height:0;">&nbsp;</td></tr>
 
 <tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-<td width="2" bgcolor="#D9B46A" style="background:#D9B46A;font-size:0;">&nbsp;</td>
-<td style="padding:2px 0 2px 20px;"><div style="font-family:Consolas,'Courier New',monospace;font-size:10.5px;letter-spacing:3px;font-weight:bold;color:#D9B46A;padding-bottom:8px;">THE TIP</div>
-<div style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;line-height:1.42;font-weight:600;color:#F2EFE8;">Run your agent in Docker Sandboxes via <span style="font-family:Consolas,'Courier New',monospace;font-size:15px;background:#24232A;color:#F2EFE8;padding:1px 5px;">sbx</span>, share only the project, and allow only needed endpoints.</div>
-<div style="font-family:Georgia,'Times New Roman',serif;font-size:15.5px;line-height:1.55;font-style:italic;color:#CFCAC1;padding-top:12px;"><span style="font-style:normal;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:1px;font-weight:bold;color:#D9B46A;">IN PLAIN ENGLISH&nbsp;&nbsp;</span>Lock the drawer, rather than asking the cleaner not to open it.</div>
+<td width="2" bgcolor="#A3332A" style="background:#A3332A;font-size:0;">&nbsp;</td>
+<td style="padding:2px 0 2px 20px;"><div style="font-family:Consolas,'Courier New',monospace;font-size:10.5px;letter-spacing:3px;font-weight:bold;color:#A3332A;padding-bottom:8px;">THE TIP</div>
+<div style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;line-height:1.42;font-weight:600;color:#1B1A17;">Run your agent in Docker Sandboxes via <span style="font-family:Consolas,'Courier New',monospace;font-size:15px;background:#EAE3D6;color:#1B1A17;padding:1px 5px;">sbx</span>, share only the project, and allow only needed endpoints.</div>
+<div style="font-family:Georgia,'Times New Roman',serif;font-size:15.5px;line-height:1.55;font-style:italic;color:#3D3A34;padding-top:12px;"><span style="font-style:normal;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:1px;font-weight:bold;color:#A3332A;">IN PLAIN ENGLISH&nbsp;&nbsp;</span>Lock the drawer, rather than asking the cleaner not to open it.</div>
 </td></tr></table></td></tr>
 <tr><td height="26" style="font-size:0;line-height:0;">&nbsp;</td></tr>
 
-<tr><td style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.5;color:#F2EFE8;"><span style="font-family:Consolas,'Courier New',monospace;font-size:11px;letter-spacing:2px;font-weight:bold;color:#D9B46A;">TRY IT TODAY &rarr;&nbsp;&nbsp;</span>List the folders your coding agent can write to today.</td></tr>
+<tr><td style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.5;color:#1B1A17;"><span style="font-family:Consolas,'Courier New',monospace;font-size:11px;letter-spacing:2px;font-weight:bold;color:#A3332A;">TRY IT TODAY &rarr;&nbsp;&nbsp;</span>List the folders your coding agent can write to today.</td></tr>
 <tr><td height="36" style="font-size:0;line-height:0;">&nbsp;</td></tr>
 
 <tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-<td width="34" valign="top" style="font-family:Georgia,'Times New Roman',serif;font-size:54px;line-height:0.9;color:#D9B46A;">&ldquo;</td>
-<td valign="top" style="font-family:Georgia,'Times New Roman',serif;font-size:20px;line-height:1.45;font-style:italic;color:#F2EFE8;padding-top:4px;">If your agent ignored every instruction, what could it still reach?</td>
+<td width="34" valign="top" style="font-family:Georgia,'Times New Roman',serif;font-size:54px;line-height:0.9;color:#A3332A;">&ldquo;</td>
+<td valign="top" style="font-family:Georgia,'Times New Roman',serif;font-size:20px;line-height:1.45;font-style:italic;color:#1B1A17;padding-top:4px;">If your agent ignored every instruction, what could it still reach?</td>
 </tr></table></td></tr>
 <tr><td height="36" style="font-size:0;line-height:0;">&nbsp;</td></tr>
-<tr><td style="padding:0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td height="1" bgcolor="#2D2C31" style="background:#2D2C31;font-size:0;line-height:0;">&nbsp;</td></tr></table></td></tr>
+<tr><td style="padding:0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td height="1" bgcolor="#DCD5C8" style="background:#DCD5C8;font-size:0;line-height:0;">&nbsp;</td></tr></table></td></tr>
 
-<tr><td style="padding:28px 0 28px;"><div style="font-family:Consolas,'Courier New',monospace;font-size:10.5px;letter-spacing:3px;font-weight:bold;color:#D9B46A;padding-bottom:8px;">A RIDDLE FOR TOMORROW</div>
-<div style="font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.5;color:#F2EFE8;">I am how a language model counts your text, but I am not a word. A long word can be three of me. What am I?</div>
-<div style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12.5px;line-height:1.6;color:#7F7C76;padding-top:12px;">Hint, select to reveal:&nbsp;
-<span style="color:#131316;background:#131316;border-bottom:1px dashed #7F7C76;">&nbsp;Models read and bill in these&nbsp;</span></div>
-<div style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12.5px;line-height:1.6;color:#7F7C76;padding-top:4px;">The answer opens tomorrow's mail at 10:00 IST.</div>
+<tr><td style="padding:28px 0 28px;"><div style="font-family:Consolas,'Courier New',monospace;font-size:10.5px;letter-spacing:3px;font-weight:bold;color:#A3332A;padding-bottom:8px;">A RIDDLE FOR TOMORROW</div>
+<div style="font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.5;color:#1B1A17;">I am how a language model counts your text, but I am not a word. A long word can be three of me. What am I?</div>
+<div style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12.5px;line-height:1.6;color:#8A857B;padding-top:12px;">Hint, select to reveal:&nbsp;
+<span style="color:#F6F2EA;background:#F6F2EA;border-bottom:1px dashed #8A857B;">&nbsp;Models read and bill in these&nbsp;</span></div>
+<div style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12.5px;line-height:1.6;color:#8A857B;padding-top:4px;">The answer opens tomorrow's mail at 10:00 IST.</div>
 </td></tr>
-<tr><td style="padding:0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td height="1" bgcolor="#2D2C31" style="background:#2D2C31;font-size:0;line-height:0;">&nbsp;</td></tr></table></td></tr>
+<tr><td style="padding:0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td height="1" bgcolor="#DCD5C8" style="background:#DCD5C8;font-size:0;line-height:0;">&nbsp;</td></tr></table></td></tr>
 
-<tr><td style="padding:22px 0 0;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;line-height:1.9;color:#7F7C76;">
-Source: <a href="https://www.docker.com/blog/prove-your-ai-agent-guardrails-work/" style="color:#F2EFE8;text-decoration:underline;">Docker Blog</a> (official source)<br>
-<a href="mailto:?subject=Worth%2030%20seconds%3A%20Your%20agent%20can%20upload%20files%20you%20told%20it%20to%20skip&amp;body=From%20today%27s%20Insights%20of%20the%20Day%3A%0A%0ARun%20your%20agent%20in%20Docker%20Sandboxes%20via%20sbx%2C%20share%20only%20the%20project%2C%20and%20allow%20only%20needed%20endpoints.%0A%0Ahttps%3A%2F%2Fmercydavidtg.github.io%2Fai-tip-of-the-day%2Fv3%2Farchive%2F2026-11-30.html" style="color:#F2EFE8;text-decoration:underline;">Forward to a colleague</a> &nbsp;/&nbsp; <a href="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/" style="color:#7F7C76;text-decoration:underline;">All past insights</a> &nbsp;/&nbsp; <a href="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/archive/2026-11-30.html" style="color:#7F7C76;text-decoration:underline;">Open in browser</a><br>
+<tr><td style="padding:22px 0 0;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;line-height:1.9;color:#8A857B;">
+Source: <a href="https://www.docker.com/blog/prove-your-ai-agent-guardrails-work/" style="color:#1B1A17;text-decoration:underline;">Docker Blog</a> (official source)<br>
+<a href="mailto:?subject=Worth%2030%20seconds%3A%20Your%20agent%20can%20upload%20files%20you%20told%20it%20to%20skip&amp;body=From%20today%27s%20Insights%20of%20the%20Day%3A%0A%0ARun%20your%20agent%20in%20Docker%20Sandboxes%20via%20sbx%2C%20share%20only%20the%20project%2C%20and%20allow%20only%20needed%20endpoints.%0A%0Ahttps%3A%2F%2Fmercydavidtg.github.io%2Fai-tip-of-the-day%2Fv3%2Farchive%2F2026-11-30.html" style="color:#1B1A17;text-decoration:underline;">Forward to a colleague</a> &nbsp;/&nbsp; <a href="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/" style="color:#8A857B;text-decoration:underline;">All past insights</a> &nbsp;/&nbsp; <a href="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/archive/2026-11-30.html" style="color:#8A857B;text-decoration:underline;">Open in browser</a><br>
 <span style="font-size:11px;">Curated from trusted public sources, checked before sending. One idea, thirty seconds, every weekday.</span></td></tr>
 
 </table></td></tr></table></td></tr></table>
