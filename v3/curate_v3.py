@@ -59,7 +59,7 @@ LANES = {"frontier", "data", "agents", "open", "creative", "science", "plans", "
 TOPICS = {"ai", "prompting", "ml", "stats", "data", "python", "dev", "cloud", "security"}
 MAX_ROUNDS, MAX_SWAPS = 10, 3  # model rounds and swaps per send day
 PER_FEED, MAX_CANDIDATES = 6, 60
-MAX_WORDS = 135  # trend + tip + plain English + steps + angle: well under a minute
+MAX_WORDS = 85  # trend + tip + plain English + try + angle: a 30-second read
 UA = {"User-Agent": "Mozilla/5.0 (compatible; Insights-of-the-Day/3.0)"}
 BROWSER = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
@@ -274,36 +274,29 @@ def nwords(text: str | None) -> int:
 
 
 def body_words(c: dict) -> int:
-    return sum(nwords(c.get(k)) for k in ("context", "tip", "plain", "angle")) + sum(nwords(s) for s in c.get("steps") or [])
+    return sum(nwords(c.get(k)) for k in ("context", "tip", "plain", "try", "angle"))
 
 
 def problems(c: dict, source: str) -> list[str]:
-    p = [f"missing {k}" for k in ("subject", "preheader", "context", "tip", "plain", "steps", "angle") if not c.get(k)]
+    p = [f"missing {k}" for k in ("subject", "preheader", "context", "tip", "plain", "try", "angle") if not c.get(k)]
     if p:
         return p
-    if len(c["subject"]) > 60:
-        p.append(f"subject has {len(c['subject'])} characters, at most 55")
-    if len(c["preheader"]) > 95:
-        p.append(f"preheader has {len(c['preheader'])} characters, at most 85")
+    if len(c["subject"]) > 54:
+        p.append(f"subject has {len(c['subject'])} characters, at most 50")
+    if len(c["preheader"]) > 88:
+        p.append(f"preheader has {len(c['preheader'])} characters, at most 80")
     if "`" in c["subject"] + c["preheader"]:
         p.append("no backticks in subject or preheader")
     if "!" in c["subject"] + c["preheader"]:
         p.append("no exclamation marks")
     if c["subject"].strip().lower() == c["preheader"].strip().lower():
         p.append("preheader repeats the subject")
-    if not isinstance(c["steps"], list) or not 2 <= len(c["steps"]) <= 3:
-        p.append("steps must be a list of 2 or 3 items")
-    else:
-        p += [f"step has {nwords(s)} words, at most 10: {s}" for s in c["steps"] if nwords(s) > 12]
-    for name, limit in (("context", 28), ("tip", 24), ("plain", 32), ("angle", 18)):
-        if nwords(c[name]) > limit + 4:
+    for name, limit in (("context", 18), ("tip", 20), ("plain", 16), ("try", 12), ("angle", 12)):
+        if nwords(c[name]) > limit + 3:
             p.append(f"{name} has {nwords(c[name])} words, at most {limit}")
     if body_words(c) > MAX_WORDS:
         p.append(f"the mail has {body_words(c)} words, at most {MAX_WORDS} (30-second read)")
-    num = c.get("number")
-    if num and (not isinstance(num, list) or len(num) != 2 or len(str(num[0])) > 16 or len(str(num[1])) > 40):
-        p.append("number must be [value up to 14 characters, label up to 36 characters] or null")
-    blob = json.dumps({k: c.get(k) for k in ("subject", "preheader", "context", "tip", "plain", "steps", "angle", "number")},
+    blob = json.dumps({k: c.get(k) for k in ("subject", "preheader", "context", "tip", "plain", "try", "angle")},
                       ensure_ascii=False)
     if BAD.search(blob):
         p.append("has a long dash or an emoji: use only the plain hyphen and no emojis")
@@ -373,7 +366,7 @@ def write(day: dt.date, got: dict, chosen: list[dict]) -> dict | None:
         if isinstance(c, str):
             log(f"  writer answered {c[:100]}")
             return None
-        c = {k: c.get(k) for k in ("subject", "preheader", "context", "tip", "plain", "steps", "angle", "number")}
+        c = {k: c.get(k) for k in ("subject", "preheader", "context", "tip", "plain", "try", "angle")}
         c["subject"] = re.sub(r"\s+", " ", str(c.get("subject") or "").strip().rstrip("."))
         probs = problems(c, source)
         if not probs:
@@ -528,7 +521,8 @@ def run(now: dt.datetime) -> int:
     if card is not None and card.get("evergreen_id"):  # pick up edits to the evergreen bank (for example new fields)
         bank = next((x for x in EVERGREEN if x["id"] == card["evergreen_id"]), None)
         if bank:
-            card = {**card, **{k: v for k, v in bank.items() if k != "id"}}
+            card = {**{k: v for k, v in card.items() if k not in ("steps", "number")},
+                    **{k: v for k, v in bank.items() if k != "id"}}
     if card is None:
         card = evergreen(sent)
         log(f"No fresh insight ready - evergreen tip '{card['evergreen_id']}' is in place (later runs may replace it).")

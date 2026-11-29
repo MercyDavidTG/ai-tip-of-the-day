@@ -1,5 +1,5 @@
 {
- "note": "Evergreen fallback tips for Insights of the Day v3: used only when no good fresh insight is ready, so a weekday is never skipped. Each was checked against its official docs page on 28 Nov 2026. No admin, billing or IT-approval tips. Plain hyphens only.",
+ "note": "Evergreen fallback tips for Insights of the Day v3 (crisp format: context, tip, plain, try, angle). Used only when no good fresh insight is ready, so a weekday is never skipped. Checked against official docs on 28 Nov 2026. No admin, billing or IT-approval tips. Plain hyphens only.",
  "tips": [
   {
    "id": "pandas-merge-validate",
@@ -8,16 +8,11 @@
    "trust": "official",
    "subject": "Your pandas merge might be duplicating rows",
    "preheader": "One argument makes pandas shout when your join keys are not unique.",
-   "context": "A join on a key that is not unique quietly multiplies rows, and every total after it is wrong.",
-   "tip": "Add `validate=\"many_to_one\"` (or `\"one_to_one\"`) to `pd.merge` so pandas raises an error when the keys are not unique.",
-   "plain": "Joining two tables on a column with repeats is like seating guests when two share a seat number: everyone gets doubled. This setting stops and warns you instead.",
-   "steps": [
-    "Find a `pd.merge` in your current notebook",
-    "Add `validate=\"many_to_one\"` if the right table should have unique keys",
-    "Add `indicator=True` and check the `_merge` column for unmatched rows"
-   ],
-   "angle": "Catch silent row blow-ups before they reach a report.",
-   "number": null,
+   "context": "Joining on a key that repeats silently multiplies rows, and every total after it is wrong.",
+   "tip": "Add `validate=\"many_to_one\"` to `pd.merge` so pandas stops when keys repeat.",
+   "plain": "Like two guests sharing one seat number: pandas now refuses instead of doubling everyone.",
+   "try": "Add it to the next merge in your notebook.",
+   "angle": "How many reports have quietly double-counted something?",
    "sources": [
     [
      "pandas docs: merge",
@@ -33,15 +28,10 @@
    "subject": "Find out what your DataFrame really weighs",
    "preheader": "The default memory number hides your text columns. Here is the real one.",
    "context": "The memory figure pandas shows by default leaves out most of what text columns cost.",
-   "tip": "Run `df.info(memory_usage=\"deep\")` for the true size, then convert repeated text columns with `.astype(\"category\")`.",
-   "plain": "Your table can be much bigger in memory than it looks. This shows the real size, and storing repeated words once, like a short lookup list, shrinks it.",
-   "steps": [
-    "Run `df.info(memory_usage=\"deep\")` on your biggest DataFrame",
-    "Pick a text column with few unique values",
-    "Convert it with `.astype(\"category\")` and run info again"
-   ],
-   "angle": "Smaller DataFrames and fewer out-of-memory crashes.",
-   "number": null,
+   "tip": "Run `df.info(memory_usage=\"deep\")`, then store repeated text as `.astype(\"category\")`.",
+   "plain": "See the real size, then keep repeated words once, like a short lookup list.",
+   "try": "Check your largest DataFrame before and after.",
+   "angle": "What could you analyse if your data were half the size?",
    "sources": [
     [
      "pandas docs: DataFrame.info",
@@ -60,16 +50,11 @@
    "trust": "official",
    "subject": "Load only the CSV columns you need",
    "preheader": "Two arguments to read_csv that make big files load faster.",
-   "context": "Most notebooks read every column of a big CSV and then use five of them.",
-   "tip": "Pass `usecols=[...]` and `dtype={...}` to `pd.read_csv` so pandas skips unused columns and stops guessing types.",
-   "plain": "Instead of carrying the whole filing cabinet to your desk, you take only the folders you need. Loading fewer columns is faster and uses less memory.",
-   "steps": [
-    "List the columns you actually use",
-    "Add them as `usecols=[...]`",
-    "Add `dtype={...}` for ids and codes that should stay text"
-   ],
-   "angle": "Faster loads, less memory, and ids that keep their leading zeros.",
-   "number": null,
+   "context": "Most notebooks load every column of a big CSV, then use five of them.",
+   "tip": "Pass `usecols=[...]` and `dtype={...}` to `pd.read_csv` to load only what you need.",
+   "plain": "Take the folders you need, not the whole filing cabinet.",
+   "try": "List the columns your analysis really uses.",
+   "angle": "What else do we load just because it is there?",
    "sources": [
     [
      "pandas docs: read_csv",
@@ -84,18 +69,11 @@
    "trust": "official",
    "subject": "Print debugging, but with labels for free",
    "preheader": "Add one character to your print and never mix up which number is which.",
-   "context": "A wall of bare numbers in the console is how bugs hide in plain sight.",
-   "tip": "Write `print(f\"{total=}\")` and Python prints `total=` followed by the value.",
-   "plain": "Instead of printing a bare number, Python prints the name next to it, like total=42, so you always know which value you are looking at.",
-   "steps": [
-    "Replace a bare `print(x)` with `print(f\"{x=}\")`",
-    "Try an expression: `print(f\"{len(df)=}\")`"
-   ],
-   "angle": "Readable debug output in one character.",
-   "number": [
-    "3.8+",
-    "Python version needed"
-   ],
+   "context": "A console full of bare numbers is where bugs hide in plain sight.",
+   "tip": "Write `print(f\"{total=}\")` and Python prints the name together with the value.",
+   "plain": "Every printed number arrives with its label, so nothing gets mixed up.",
+   "try": "Swap one bare print in your code today.",
+   "angle": "Which small habit would save the most debugging time?",
    "sources": [
     [
      "Python 3.8: what's new",
@@ -110,19 +88,11 @@
    "trust": "official",
    "subject": "Stop guessing: pause your code mid-run",
    "preheader": "One built-in function beats ten print statements.",
-   "context": "Sprinkling print statements to find a bug takes many runs. Pausing takes one.",
-   "tip": "Put `breakpoint()` on the line before the bug; Python stops there and lets you inspect every variable.",
-   "plain": "It is a pause button for your code. The program stops at that line so you can look at every value, instead of guessing from printed messages.",
-   "steps": [
-    "Add `breakpoint()` above the suspect line",
-    "Run the script and type a variable name to see its value",
-    "Type `c` to continue or `q` to quit"
-   ],
-   "angle": "Find the bug in one run instead of ten.",
-   "number": [
-    "3.7+",
-    "Python version needed"
-   ],
+   "context": "Hunting a bug with print statements takes many runs. Pausing takes one.",
+   "tip": "Put `breakpoint()` above the suspect line to pause there and inspect every variable.",
+   "plain": "A pause button for your code: stop, look around, carry on.",
+   "try": "Type a variable name to see it, then `c` to continue.",
+   "angle": "Do we guess at problems, or stop and look?",
    "sources": [
     [
      "Python docs: built-in functions",
@@ -137,16 +107,11 @@
    "trust": "official",
    "subject": "Rerun only the tests that just failed",
    "preheader": "Stop waiting for the whole suite while you fix one test.",
-   "context": "Fixing one failing test should not mean waiting for the whole suite every time.",
-   "tip": "Run `pytest --lf` to rerun only the last run's failures, or `pytest --ff` to run them first and then the rest.",
-   "plain": "Like a teacher re-checking only the questions you got wrong, it reruns just the failed tests, so you get feedback in seconds instead of minutes.",
-   "steps": [
-    "Run your test suite once",
-    "Fix the first failure",
-    "Run `pytest --lf` until it is green, then run everything"
-   ],
-   "angle": "Faster fix-and-check loops.",
-   "number": null,
+   "context": "Rerunning a whole test suite to fix one test wastes minutes on every loop.",
+   "tip": "Run `pytest --lf` to rerun only the tests that failed last time.",
+   "plain": "Like re-marking only the questions you got wrong.",
+   "try": "Fix one failure, run `pytest --lf`, repeat.",
+   "angle": "Where else do we redo everything to check one thing?",
    "sources": [
     [
      "pytest docs: cache",
@@ -161,16 +126,11 @@
    "trust": "official",
    "subject": "The back button for Git branches",
    "preheader": "Toggle between two branches without typing their names.",
-   "context": "Typing long branch names to hop between a fix and a feature gets old fast.",
-   "tip": "`git switch -` takes you back to the branch you were on before, like a browser's back button.",
-   "plain": "It works like the back button in your browser: one short command takes you back to the branch you were just working on.",
-   "steps": [
-    "Switch to another branch",
-    "Run `git switch -` to come back",
-    "Run it again to toggle"
-   ],
-   "angle": "Hop between branches without typing names.",
-   "number": null,
+   "context": "Hopping between a fix and a feature means typing long branch names all day.",
+   "tip": "`git switch -` takes you straight back to the branch you were just on.",
+   "plain": "The back button, for Git branches.",
+   "try": "Switch away, then run `git switch -` to return.",
+   "angle": "Which shortcut would save ten seconds fifty times a day?",
    "sources": [
     [
      "Git docs: git switch",
@@ -185,16 +145,11 @@
    "trust": "official",
    "subject": "Commit half a file, not the whole mess",
    "preheader": "Stage only the lines that belong together, then commit.",
-   "context": "A fix and an unrelated tweak in the same file usually end up in one messy commit.",
-   "tip": "`git add -p` walks through each change and lets you stage only the pieces that belong in this commit.",
-   "plain": "Instead of saving every change in a file together, you choose which edits go into this save, like picking photos for an album.",
-   "steps": [
-    "Run `git add -p`",
-    "Press `y` to stage a piece, `n` to skip it",
-    "Run `git diff --staged` before you commit"
-   ],
-   "angle": "Clean commits that are easy to review and revert.",
-   "number": null,
+   "context": "A fix and an unrelated tweak in one file usually land in one messy commit.",
+   "tip": "`git add -p` lets you stage only the changes that belong together.",
+   "plain": "Choose which edits go into this save, like picking photos for an album.",
+   "try": "Run `git add -p` and answer `y` or `n` per change.",
+   "angle": "Would your history make sense to a teammate next year?",
    "sources": [
     [
      "Git docs: git add",
@@ -209,16 +164,11 @@
    "trust": "official",
    "subject": "That commit you just lost is still there",
    "preheader": "A bad reset or rebase is rarely the end. Here is the way back.",
-   "context": "After a bad reset or rebase, the work looks gone. Git usually still has it.",
-   "tip": "Run `git reflog` to find the commit from before the mistake and save it on a new branch.",
-   "plain": "Git keeps a diary of everywhere you have been. Even after a mistake, you can look up the diary and bring the old work back.",
-   "steps": [
-    "Run `git reflog` and find the line before the mistake",
-    "Copy its commit id",
-    "Run `git branch rescue <id>` to keep it safe"
-   ],
-   "angle": "Most lost work is one command away.",
-   "number": null,
+   "context": "After a bad reset or rebase, work looks gone. Git usually still has it.",
+   "tip": "Run `git reflog`, find the commit before the mistake, and branch from it.",
+   "plain": "Git keeps a diary of where you have been, so old work can come back.",
+   "try": "Save it with `git branch rescue <id>`.",
+   "angle": "How much do we lose by assuming it is lost?",
    "sources": [
     [
      "Git docs: git reflog",
@@ -233,16 +183,11 @@
    "trust": "official",
    "subject": "Find what is eating your disk in Docker",
    "preheader": "One command shows the space Docker uses and how much you can get back.",
-   "context": "Old images, stopped containers and build cache pile up until the disk is full.",
-   "tip": "Run `docker system df` to see how much space images, containers and volumes use, and how much is reclaimable.",
-   "plain": "It is like checking which apps fill up your phone storage. You see what takes the space and what is safe to clear.",
-   "steps": [
-    "Run `docker system df`",
-    "Look at the RECLAIMABLE column",
-    "Free build cache with `docker builder prune`"
-   ],
-   "angle": "Get disk space back without guessing what to delete.",
-   "number": null,
+   "context": "Old images and build cache quietly fill the disk until builds start failing.",
+   "tip": "Run `docker system df` to see what uses space and what you can reclaim.",
+   "plain": "Like checking which apps fill your phone before you delete anything.",
+   "try": "Then clear build cache with `docker builder prune`.",
+   "angle": "What else grows silently until it breaks?",
    "sources": [
     [
      "Docker docs: docker system df",
@@ -261,16 +206,11 @@
    "trust": "official",
    "subject": "Make your Docker builds start faster",
    "preheader": "Stop sending your data folder and .git to every build.",
-   "context": "Every build sends the whole folder to Docker first, including data and .git.",
-   "tip": "Add a `.dockerignore` file so data folders, `.git` and virtual environments are left out of the build context.",
-   "plain": "Like packing for a trip, you leave out what you do not need. Docker then carries less into every build and finishes sooner.",
-   "steps": [
-    "Create `.dockerignore` next to your Dockerfile",
-    "Add lines like `.git`, `data/` and `.venv/`",
-    "Rebuild and compare the context size"
-   ],
-   "angle": "Faster builds and no secrets copied into images by accident.",
-   "number": null,
+   "context": "Every build first sends the whole folder to Docker, data and .git included.",
+   "tip": "Add a `.dockerignore` listing `.git`, `data/` and `.venv/` so builds skip them.",
+   "plain": "Pack only what the trip needs, and you leave sooner.",
+   "try": "Create the file and compare your next build time.",
+   "angle": "Is the slow part the work, or what we carry to it?",
    "sources": [
     [
      "Docker docs: build context",
@@ -286,15 +226,10 @@
    "subject": "See exactly why your SQL query is slow",
    "preheader": "Two words in front of a query show where the time goes.",
    "context": "Guessing which part of a slow query hurts is slow too.",
-   "tip": "Put `EXPLAIN ANALYZE` before a PostgreSQL query to see the real plan, row counts and time for each step.",
-   "plain": "It shows the route the database takes to answer your question and how long each turn takes, so you fix the one slow turn.",
-   "steps": [
-    "Run `EXPLAIN ANALYZE` followed by your SELECT",
-    "Look for a Seq Scan on a big table",
-    "For UPDATE or DELETE, wrap it in `BEGIN` and `ROLLBACK`, because it really runs"
-   ],
-   "angle": "Fix the step that is slow instead of rewriting everything.",
-   "number": null,
+   "tip": "Put `EXPLAIN ANALYZE` before a PostgreSQL query to see the real time of every step.",
+   "plain": "It shows the route the database takes, and which turn is slow.",
+   "try": "Run it on a SELECT and look for a Seq Scan on a big table.",
+   "angle": "Do we measure before we optimise?",
    "sources": [
     [
      "PostgreSQL docs: EXPLAIN",
@@ -309,16 +244,11 @@
    "trust": "official",
    "subject": "Your cross-validation score may be too good",
    "preheader": "One wrapper stops test data from leaking into training.",
-   "context": "Scaling the whole dataset before cross-validation lets test data leak into training.",
-   "tip": "Put scaling and other preprocessing inside a scikit-learn `Pipeline`, so it is fitted only on the training folds.",
-   "plain": "If the exam answers sneak into practice, the score looks great but means nothing. Keeping each step inside a pipeline keeps the test truly unseen.",
-   "steps": [
-    "Wrap your steps: `make_pipeline(StandardScaler(), model)`",
-    "Pass the pipeline to `cross_val_score`",
-    "Compare the score with your old one"
-   ],
-   "angle": "Honest scores that hold up in production.",
-   "number": null,
+   "context": "Scaling all your data before cross-validation lets test data leak into training.",
+   "tip": "Put preprocessing inside a scikit-learn `Pipeline` so it is fitted only on training folds.",
+   "plain": "Keep the exam answers out of practice, or the score means nothing.",
+   "try": "Wrap `make_pipeline(StandardScaler(), model)` and score it again.",
+   "angle": "Is our best score honest, or just well prepared?",
    "sources": [
     [
      "scikit-learn: common pitfalls",
@@ -333,16 +263,11 @@
    "trust": "official",
    "subject": "Keep column names after scikit-learn transforms",
    "preheader": "Stop getting bare NumPy arrays back from your pipeline.",
-   "context": "After a transform, you get a bare array and lose track of which column is which.",
-   "tip": "Call `.set_output(transform=\"pandas\")` on a transformer or pipeline so it returns DataFrames with column names.",
-   "plain": "Your results keep their column names, like a spreadsheet with headers instead of a grid of unlabelled numbers.",
-   "steps": [
-    "Add `.set_output(transform=\"pandas\")` to your pipeline",
-    "Run `fit_transform` and look at the columns",
-    "Use the names when you inspect features"
-   ],
-   "angle": "Readable outputs and fewer column mix-ups.",
-   "number": null,
+   "context": "Transforms hand back bare arrays, and you lose track of which column is which.",
+   "tip": "Call `.set_output(transform=\"pandas\")` to keep column names after every transform.",
+   "plain": "Your results keep their headers, like a proper spreadsheet.",
+   "try": "Add it to your pipeline and run `fit_transform`.",
+   "angle": "How much time goes into re-labelling our own data?",
    "sources": [
     [
      "scikit-learn: set_output example",
@@ -357,16 +282,11 @@
    "trust": "official",
    "subject": "One argument keeps rare classes in your test set",
    "preheader": "A random split can leave your rare class out of the test set.",
-   "context": "With rare classes, a random split can leave almost none of them in the test set.",
-   "tip": "Pass `stratify=y` to `train_test_split` so train and test keep the same class balance.",
-   "plain": "If rare cases are only a sliver of your data, a random split can leave none in the test part. This keeps the same mix in both parts.",
-   "steps": [
-    "Find your `train_test_split` call",
-    "Add `stratify=y`",
-    "Compare `y_test.value_counts()` before and after"
-   ],
-   "angle": "Test scores you can trust on imbalanced data.",
-   "number": null,
+   "context": "With rare classes, a random split can leave almost none in the test set.",
+   "tip": "Pass `stratify=y` to `train_test_split` to keep the same class mix in both parts.",
+   "plain": "Both halves get the same mix, so rare cases get tested too.",
+   "try": "Compare `y_test.value_counts()` before and after.",
+   "angle": "Are we testing on the cases that matter most?",
    "sources": [
     [
      "scikit-learn: train_test_split",
@@ -382,15 +302,10 @@
    "subject": "Preview an S3 sync before it deletes anything",
    "preheader": "See every copy and delete first, then run it for real.",
    "context": "One wrong path in an S3 sync with delete can wipe the wrong folder.",
-   "tip": "Add `--dryrun` to `aws s3 sync` to list every copy and delete it would do, without doing it.",
-   "plain": "It is a rehearsal: it lists every file it would copy or delete without touching anything, so you can catch a wrong folder first.",
-   "steps": [
-    "Write your `aws s3 sync` command",
-    "Add `--dryrun` and read the output",
-    "Run it for real only when the list looks right"
-   ],
-   "angle": "No surprise deletes in shared buckets.",
-   "number": null,
+   "tip": "Add `--dryrun` to `aws s3 sync` to preview every copy and delete first.",
+   "plain": "A rehearsal: see what would happen before anything changes.",
+   "try": "Read the list, then run it for real.",
+   "angle": "Which risky jobs deserve a rehearsal?",
    "sources": [
     [
      "AWS CLI docs: s3 sync",
@@ -405,16 +320,11 @@
    "trust": "official",
    "subject": "Edit every copy of a word at once",
    "preheader": "A VS Code shortcut that turns ten edits into one.",
-   "context": "Changing the same word in ten places by hand is slow and easy to get wrong.",
-   "tip": "In VS Code, select a word and press `Ctrl+D` (`Cmd+D` on Mac) to add the next match, then type once to edit them all.",
-   "plain": "Instead of editing ten copies of the same word one by one, you select them all and type the change once.",
-   "steps": [
-    "Double-click a word",
-    "Press `Ctrl+D` for each next match, or `Ctrl+Shift+L` for all",
-    "Type the new text"
-   ],
-   "angle": "Ten edits in one go.",
-   "number": null,
+   "context": "Editing the same word in ten places by hand is slow and easy to get wrong.",
+   "tip": "In VS Code, press `Ctrl+D` to add each next match, then type once.",
+   "plain": "Select every copy, change them all at once.",
+   "try": "Try `Ctrl+Shift+L` to grab every match in the file.",
+   "angle": "What repetitive edit do you make every week?",
    "sources": [
     [
      "VS Code docs: basic editing",
@@ -429,16 +339,11 @@
    "trust": "official",
    "subject": "Settle the 'which is faster' debate in one line",
    "preheader": "Stop arguing about speed. Measure it in your notebook.",
-   "context": "Opinions about which pandas approach is faster are cheap. Measuring is cheaper.",
-   "tip": "In Jupyter, put `%timeit` before a line of code to time it over many runs and get a fair average.",
-   "plain": "Instead of arguing about which method is faster, you time both many times over and let the numbers decide.",
-   "steps": [
-    "Run `%timeit` on your current version",
-    "Run `%timeit` on the alternative",
-    "Keep the faster one"
-   ],
-   "angle": "Speed decisions based on numbers, not hunches.",
-   "number": null,
+   "context": "Debates about which approach is faster are cheap. Measuring is cheaper.",
+   "tip": "Put `%timeit` before a line in Jupyter to time it fairly over many runs.",
+   "plain": "Let a stopwatch settle the argument.",
+   "try": "Time your version, then the alternative.",
+   "angle": "Which of our habits have we never measured?",
    "sources": [
     [
      "IPython docs: magics",
@@ -453,16 +358,11 @@
    "trust": "official",
    "subject": "Stop Claude mixing up your instructions and data",
    "preheader": "A simple prompt habit from Anthropic's own guide.",
-   "context": "Long prompts with pasted documents blur where your instructions end and the data starts.",
-   "tip": "Wrap each document in tags like `<contract>` and `</contract>`, and refer to the tag name in your instructions.",
-   "plain": "Labelling parts of your message, like 'this is the contract', helps the AI tell your instructions apart from the material you pasted in.",
-   "steps": [
-    "Paste the document between tags",
-    "Write the task outside the tags",
-    "Ask for the answer inside tags like `<answer>`"
-   ],
-   "angle": "Clearer prompts and answers that are easy to pull out.",
-   "number": null,
+   "context": "In long prompts, your instructions and the pasted documents blur together.",
+   "tip": "Wrap each document in tags like `<contract>` and name the tag in your request.",
+   "plain": "Label which part is the material and which part is the question.",
+   "try": "Ask for the answer inside `<answer>` tags.",
+   "angle": "Is the AI confused, or is our prompt?",
    "sources": [
     [
      "Anthropic docs: use XML tags",
@@ -478,15 +378,10 @@
    "subject": "Make AI answers stick to your document",
    "preheader": "Three lines in your prompt cut made-up answers.",
    "context": "Ask a model about a long document and it may fill gaps with confident guesses.",
-   "tip": "Ask Claude to pull direct quotes from the document first, answer only from those quotes, and allow it to say it does not know.",
-   "plain": "Asking the AI to point to the exact sentences first is like asking a colleague to show you the page where they read it.",
-   "steps": [
-    "Add: First quote the relevant passages",
-    "Add: Answer only from those quotes",
-    "Add: If the document does not say, say you do not know"
-   ],
-   "angle": "Answers you can check against the source.",
-   "number": null,
+   "tip": "Ask for direct quotes first, then an answer built only from those quotes.",
+   "plain": "Like asking a colleague to show the page where they read it.",
+   "try": "Add: if the document does not say, say so.",
+   "angle": "Do we check where AI answers come from?",
    "sources": [
     [
      "Anthropic docs: reduce hallucinations",
@@ -502,15 +397,10 @@
    "subject": "Show Gemini an example instead of explaining",
    "preheader": "Google's own prompting guide recommends this for almost every prompt.",
    "context": "Long instructions about format often get ignored. A good example rarely does.",
-   "tip": "Add 2 or 3 examples of the exact output you want to your Gemini prompt; Google's guide recommends few-shot examples.",
-   "plain": "Showing an example of the result you want works better than describing it, just like handing a sample report to a new colleague.",
-   "steps": [
-    "Write the task in one line",
-    "Paste 2 or 3 example inputs with ideal outputs",
-    "Add your real input last"
-   ],
-   "angle": "Consistent format and tone with less instruction text.",
-   "number": null,
+   "tip": "Add 2 or 3 examples of the exact output you want to your Gemini prompt.",
+   "plain": "Show a sample report instead of describing one.",
+   "try": "Paste two ideal examples, then your real input.",
+   "angle": "Are we telling when we should be showing?",
    "sources": [
     [
      "Google AI docs: prompting strategies",
@@ -525,19 +415,11 @@
    "trust": "official",
    "subject": "Split a list into chunks without index maths",
    "preheader": "A Python 3.12 one-liner for APIs with batch limits.",
-   "context": "Chunking a list for an API with a batch limit usually means fiddly index maths.",
-   "tip": "`itertools.batched(items, 100)` gives you tuples of up to 100 items at a time, in order.",
-   "plain": "Like packing items into boxes of 100 for shipping, it splits a long list into fixed-size groups for you.",
-   "steps": [
-    "Check you are on Python 3.12 or newer",
-    "Loop: `for batch in batched(ids, 100):`",
-    "Send each batch to the API"
-   ],
-   "angle": "Cleaner loops and no off-by-one chunk bugs.",
-   "number": [
-    "3.12+",
-    "Python version needed"
-   ],
+   "context": "Splitting a list into API-sized chunks usually means fiddly index maths.",
+   "tip": "`itertools.batched(items, 100)` hands you chunks of up to 100, in order (Python 3.12+).",
+   "plain": "Pack items into boxes of 100, automatically.",
+   "try": "Loop with `for batch in batched(ids, 100):`.",
+   "angle": "What boilerplate could the standard library already handle?",
    "sources": [
     [
      "Python docs: itertools",
