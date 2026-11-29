@@ -11,6 +11,11 @@ on:
     # hourly trend check close to hourly in practice. Runs without changes commit nothing.
     - cron: "17,47 * * * *"
   workflow_dispatch:
+  # Power Automate's timer is punctual, GitHub's is not: the flow "Insights v3 - hourly trigger" sends this
+  # repository dispatch event every hour (GitHub connector, "Create a repository dispatch event"), and the run
+  # starts within seconds. Only accounts with write access can send it.
+  repository_dispatch:
+    types: [insights-v3-tick]
 
 permissions: {}
 
