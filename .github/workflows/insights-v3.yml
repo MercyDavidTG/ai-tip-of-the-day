@@ -2,13 +2,20 @@ name: Insights of the Day v3 (hourly)
 
 # Every hour, around the clock: read the trusted feeds, follow the day's trends and keep the next 10:00 IST
 # mail ready. Before 10:00 IST on a weekday the mail being prepared is today's (frozen from 09:15 IST);
-# from 10:00 IST it is the next weekday's. Runs at :17 UTC = :47 IST. Everything runs in GitHub's cloud.
+# from 10:00 IST it is the next weekday's. Runs at :17 and :47 UTC (:47 and :17 IST). Everything runs in GitHub's cloud.
 # Needs the repository secret GEMINI_API_KEY (free key from aistudio.google.com). Stand-alone: does not use
 # v0, v1 or v2. Does nothing unless v3/ACTIVE exists on the site branch.
 on:
   schedule:
-    - cron: "17 * * * *"
+    # Asked for twice an hour: GitHub often skips or delays scheduled runs, so a second slot keeps the
+    # hourly trend check close to hourly in practice. Runs without changes commit nothing.
+    - cron: "17,47 * * * *"
   workflow_dispatch:
+  # Power Automate's timer is punctual, GitHub's is not: the flow "Insights v3 - hourly trigger" sends this
+  # repository dispatch event every hour (GitHub connector, "Create a repository dispatch event"), and the run
+  # starts within seconds. Only accounts with write access can send it.
+  repository_dispatch:
+    types: [insights-v3-tick]
 
 permissions: {}
 
