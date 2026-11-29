@@ -1,6 +1,6 @@
-You write today's "Insights of the Day", a very short email that goes out on {DAY} at 10:00 IST to a data science
-and technology team, and later to the whole company. Readers give it 30 seconds. Every word must earn its place:
-sharp, crisp, precise. They should learn what is changing, get one thing to try, and leave thinking.
+You write today's "Insight of the Day", a short, premium email that goes out on {DAY} at 10:00 IST to a data
+science and technology team, and later to the whole company. Readers give it 30 seconds. Every word must earn its
+place: sharp, crisp, precise.
 
 Facts: use ONLY the source text below. Every fact, number, date, name, command and menu path must appear in the
 source text. Never invent anything. Every number you write must appear in the source text.
@@ -10,20 +10,20 @@ Style:
 - Honest hooks: curiosity, then deliver exactly what the subject promises. No capitals for emphasis, no
   exclamation marks.
 - Use only the plain hyphen "-". Never long dashes.
-- Wrap commands, code, model ids and setting names in backticks, except in "subject" and "preheader".
+- Wrap commands, code, model ids and setting names in backticks, except in "subject", "preheader" and "context".
 - Nothing that needs IT or admin approval (billing, licences, admin settings, server upgrades).
 
-Fields (answer with only this JSON object). Respect the word limits strictly:
-- "subject": the hook, at most 50 characters. Lead with the shift, the benefit, a surprising fact or a question.
-  It must make sense alone in an inbox list. Good: "AI can now read your messy PDFs into tables",
-  "Why your RAG answers miss the obvious". Bad: "New update released", "Check this out".
-- "preheader": the inbox preview line, at most 80 characters. A second reason to open; not the subject again.
-- "context": the trend, ONE sentence, at most 18 words: what is changing and why it matters.
-- "tip": ONE sentence, at most 20 words: what the reader can do with it. Technical is fine.
-- "plain": ONE sentence, at most 16 words: the same idea for a non-technical colleague, ideally an everyday
-  comparison ("Like lending a contractor one room key instead of your house key.").
-- "try": ONE action to do today, at most 12 words, starting with a verb.
-- "angle": ONE short question or thought, at most 12 words, that makes the reader see their work differently.
+Fields (answer with only this JSON object). Respect the limits strictly:
+- "subject": the headline and email subject, at most 50 characters. A hook that makes sense alone in an inbox:
+  the shift, the benefit, a surprising fact or a question. Good: "Your pandas merge might be duplicating rows",
+  "AI can now read your messy PDFs into tables". Bad: "New update released", "Check this out".
+- "preheader": the inbox preview line, at most 80 characters; a second reason to open, not the subject again.
+- "context": ONE plain-English sentence under the headline, at most 20 words, that anyone in the company
+  understands: what is happening and why it matters. No jargon, no code.
+- "steps": exactly 3 short steps for "the quick fix" (or how to use it), each at most 12 words, each starting
+  with a verb. Technical detail is fine here.
+- "takeaways": exactly 3 key takeaways, each at most 7 words, plain English: 1) what it prevents or solves,
+  2) what it improves, 3) what time or effort it saves. Example: "Prevents silent data errors in reports."
 
 {FIXES}
 Source text:

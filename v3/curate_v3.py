@@ -59,7 +59,7 @@ LANES = {"frontier", "data", "agents", "open", "creative", "science", "plans", "
 TOPICS = {"ai", "prompting", "ml", "stats", "data", "python", "dev", "cloud", "security"}
 MAX_ROUNDS, MAX_SWAPS = 10, 3  # model rounds and swaps per send day
 PER_FEED, MAX_CANDIDATES = 6, 60
-MAX_WORDS = 85  # trend + tip + plain English + try + angle: a 30-second read
+MAX_WORDS = 90  # context + 3 steps + 3 takeaways: a 30-second read
 UA = {"User-Agent": "Mozilla/5.0 (compatible; Insights-of-the-Day/3.0)"}
 BROWSER = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
@@ -274,11 +274,11 @@ def nwords(text: str | None) -> int:
 
 
 def body_words(c: dict) -> int:
-    return sum(nwords(c.get(k)) for k in ("context", "tip", "plain", "try", "angle"))
+    return nwords(c.get("context")) + sum(nwords(s) for s in (c.get("steps") or []) + (c.get("takeaways") or []))
 
 
 def problems(c: dict, source: str) -> list[str]:
-    p = [f"missing {k}" for k in ("subject", "preheader", "context", "tip", "plain", "try", "angle") if not c.get(k)]
+    p = [f"missing {k}" for k in ("subject", "preheader", "context", "steps", "takeaways") if not c.get(k)]
     if p:
         return p
     if len(c["subject"]) > 54:
@@ -291,12 +291,18 @@ def problems(c: dict, source: str) -> list[str]:
         p.append("no exclamation marks")
     if c["subject"].strip().lower() == c["preheader"].strip().lower():
         p.append("preheader repeats the subject")
-    for name, limit in (("context", 18), ("tip", 20), ("plain", 16), ("try", 12), ("angle", 12)):
-        if nwords(c[name]) > limit + 3:
-            p.append(f"{name} has {nwords(c[name])} words, at most {limit}")
+    if nwords(c["context"]) > 23:
+        p.append(f"context has {nwords(c['context'])} words, at most 20")
+    if "`" in c["context"]:
+        p.append("no code or backticks in context: it is the plain-English line")
+    for name, n, limit in (("steps", 3, 12), ("takeaways", 3, 7)):
+        if not isinstance(c[name], list) or len(c[name]) != n:
+            p.append(f"{name} must be a list of exactly {n} items")
+            continue
+        p += [f"{name[:-1]} has {nwords(s)} words, at most {limit}: {s}" for s in c[name] if nwords(s) > limit + 2]
     if body_words(c) > MAX_WORDS:
         p.append(f"the mail has {body_words(c)} words, at most {MAX_WORDS} (30-second read)")
-    blob = json.dumps({k: c.get(k) for k in ("subject", "preheader", "context", "tip", "plain", "try", "angle")},
+    blob = json.dumps({k: c.get(k) for k in ("subject", "preheader", "context", "steps", "takeaways")},
                       ensure_ascii=False)
     if BAD.search(blob):
         p.append("has a long dash or an emoji: use only the plain hyphen and no emojis")
@@ -366,7 +372,7 @@ def write(day: dt.date, got: dict, chosen: list[dict]) -> dict | None:
         if isinstance(c, str):
             log(f"  writer answered {c[:100]}")
             return None
-        c = {k: c.get(k) for k in ("subject", "preheader", "context", "tip", "plain", "try", "angle")}
+        c = {k: c.get(k) for k in ("subject", "preheader", "context", "steps", "takeaways")}
         c["subject"] = re.sub(r"\s+", " ", str(c.get("subject") or "").strip().rstrip("."))
         probs = problems(c, source)
         if not probs:
@@ -521,7 +527,7 @@ def run(now: dt.datetime) -> int:
     if card is not None and card.get("evergreen_id"):  # pick up edits to the evergreen bank (for example new fields)
         bank = next((x for x in EVERGREEN if x["id"] == card["evergreen_id"]), None)
         if bank:
-            card = {**{k: v for k, v in card.items() if k not in ("steps", "number")},
+            card = {**{k: v for k, v in card.items() if k not in ("tip", "plain", "try", "angle", "number")},
                     **{k: v for k, v in bank.items() if k != "id"}}
     if card is None:
         card = evergreen(sent)

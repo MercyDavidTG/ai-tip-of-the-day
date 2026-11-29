@@ -1,12 +1,13 @@
-"""Insights of the Day v3 - the email, design 3: editorial and minimal.
+"""Insights of the Day v3 - the email, design 4 (Mercy's reference, 30 Nov 2026).
 
-No boxes and no cards: typography, whitespace and hairlines carry the design, with one accent colour.
-About 75 words: one line on the trend, the tip, one plain-English line, one action, one closing question,
-and a riddle for tomorrow. Two themes share the same layout: "noir" (muted dark, champagne accent) and
-"paper" (warm ivory, oxblood accent).
+Dark masthead (Team Insights, date, issue) -> cinematic header image (Insight of the Day) -> cream card: topic
+pill, serif headline, one plain-English line -> THE QUICK FIX (3 gold numbered steps) | KEY TAKEAWAYS (3 gold
+icons) -> yesterday's answer -> dark riddle panel with a glass question mark -> footer (date, source, read time).
 
-Built for Outlook (desktop, web, mobile): tables, inline styles, bgcolor on coloured cells, no images, no web
-fonts (Georgia and Segoe UI are on every machine), no scripts. Plain hyphens only, no emojis.
+Images (header, question mark, badges, icons) are drawn by v3/make_assets.py and served from GitHub Pages
+(docs/v3/assets). Everything else is live text, so the mail still reads well if pictures are blocked.
+Built for Outlook: tables, inline styles, bgcolor on coloured cells; rounded corners show where supported.
+Plain hyphens only, no emojis.
 """
 from __future__ import annotations
 
@@ -21,22 +22,23 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 RIDDLES = json.loads((HERE / "riddles.json").read_text(encoding="utf-8"))["riddles"]
 SITE = "https://mercydavidtg.github.io/ai-tip-of-the-day/v3/"
+ASSETS = SITE + "assets/"
 MARK = "Curated from trusted public sources"
-DESIGN = "v3-design-3"  # change this when the design changes; the next run re-renders the open mail
-THEME = os.getenv("V3_THEME", "noir")
+DESIGN = "v3-design-4"  # change this when the design changes; the next run re-renders the open mail
+BRAND = os.getenv("V3_BRAND", "Team Insights")
+REPLY_TO = os.getenv("V3_REPLY_TO", "")  # where "Think & Reply" answers go; empty = link to the web page
 
-SANS = "'Segoe UI',Helvetica,Arial,sans-serif"
+NIGHT, CREAM, PAPER, PANEL = "#0D1411", "#FBF6EE", "#F0EBE2", "#101815"
+INK, BODY, MUTED, GOLD, GOLD_DARK, LINE = "#16130F", "#55504A", "#8A8276", "#C89A54", "#9C7434", "#E2D8C8"
 SERIF = "Georgia,'Times New Roman',serif"
+SANS = "'Segoe UI',Helvetica,Arial,sans-serif"
 MONO = "Consolas,'Courier New',monospace"
-THEMES = {
-    "noir": {"bg": "#131316", "ink": "#F2EFE8", "body": "#ABA79F", "muted": "#7F7C76", "line": "#2D2C31",
-             "accent": "#D9B46A", "code": "#24232A", "soft": "#CFCAC1", "scheme": "dark"},
-    "paper": {"bg": "#F6F2EA", "ink": "#1B1A17", "body": "#4E4A43", "muted": "#8A857B", "line": "#DCD5C8",
-              "accent": "#A3332A", "code": "#EAE3D6", "soft": "#3D3A34", "scheme": "light"},
+LANES = {  # pill label and icon, by the story's lane
+    "data": ("DATA ENGINEERING", "database"), "agents": ("AI AGENTS", "spark"), "frontier": ("FRONTIER AI", "spark"),
+    "open": ("OPEN MODELS", "code"), "creative": ("CREATIVE AI", "spark"), "science": ("AI FOR SCIENCE", "trend"),
+    "plans": ("AI TOOLS", "spark"), "aws": ("CLOUD", "cloud"), "docker": ("DEV TOOLS", "code"),
 }
-TOPICS = {"ai": "AI", "prompting": "PROMPTING", "ml": "MACHINE LEARNING", "stats": "STATISTICS", "data": "DATA",
-          "python": "PYTHON", "dev": "DEVELOPER TOOLS", "cloud": "CLOUD", "security": "SECURITY"}
-TRUST = {"official": "official source", "mixed": "official + press", "reported": "reported by 2+ outlets"}
+TAKEAWAY_ICONS = ["layers", "bars", "bolt"]
 
 
 def esc(t) -> str:
@@ -47,108 +49,137 @@ def plain(t: str) -> str:
     return re.sub(r"`([^`]+)`", r"\1", t or "")
 
 
+def rich(t: str, size: int) -> str:
+    out = html.escape(t or "", quote=False)
+    return re.sub(r"`([^`]+)`", lambda m: (
+        f'<span style="font-family:{MONO};font-size:{size - 1}px;background:#F1E6D4;color:{INK};padding:1px 6px;'
+        f'border-radius:4px;">{m.group(1)}</span>'), out)
+
+
+def img(name: str, w: int, alt: str = "", style: str = "") -> str:
+    return (f'<img src="{ASSETS}{name}" width="{w}" alt="{esc(alt)}" border="0" '
+            f'style="display:block;width:{w}px;max-width:{w}px;height:auto;border:0;outline:none;{style}">')
+
+
+def heading(text: str) -> str:
+    return (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>'
+            f'<td nowrap style="font-family:{SERIF};font-size:13px;letter-spacing:4px;font-weight:bold;color:{INK};'
+            f'padding-right:14px;">{text}</td>'
+            f'<td width="100%" valign="middle"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" '
+            f'border="0"><tr><td height="1" bgcolor="{GOLD}" style="background:{GOLD};font-size:0;line-height:0;">&nbsp;'
+            f'</td></tr></table></td></tr></table>')
+
+
 def render(card: dict, reveal: dict | None) -> tuple[str, str]:
-    c = THEMES.get(card.get("theme") or THEME, THEMES["noir"])
     day = dt.date.fromisoformat(card["date"])
     subject = f"{plain(card['subject'])} | Insights #{card['no']}"
     web = f"{SITE}archive/{day}.html"
-    topic = TOPICS.get(card.get("topic", ""), "AI")
+    pill, pill_icon = LANES.get(card.get("lane", ""), ("AI + TECH", "spark"))
     rid = RIDDLES[card["riddle_index"]]
-    nxt = "Monday's" if day.weekday() == 4 else "tomorrow's"
     src_name, src_url = card["sources"][0]
-    try_line = card.get("try") or (card.get("steps") or [""])[0]
+    steps = (card.get("steps") or [])[:3]
+    takeaways = (card.get("takeaways") or [])[:3]
     share = "mailto:?" + urllib.parse.urlencode(
         {"subject": f"Worth 30 seconds: {plain(card['subject'])}",
-         "body": f"From today's Insights of the Day:\n\n{plain(card['tip'])}\n\n{web}"}, quote_via=urllib.parse.quote)
+         "body": f"From today's Insight of the Day:\n\n{plain(card['subject'])}\n{card.get('context', '')}\n\n{web}"},
+        quote_via=urllib.parse.quote)
+    reply = (f"mailto:{REPLY_TO}?" + urllib.parse.urlencode({"subject": f"Riddle answer, Insights #{card['no']}"},
+                                                           quote_via=urllib.parse.quote)) if REPLY_TO else web
     filler = "&#847;&zwnj;&nbsp;" * 60
 
-    def rich(t: str, size: int) -> str:
-        out = html.escape(t or "", quote=False)
-        return re.sub(r"`([^`]+)`", lambda m: (
-            f'<span style="font-family:{MONO};font-size:{size - 2}px;background:{c["code"]};color:{c["ink"]};'
-            f'padding:1px 5px;">{m.group(1)}</span>'), out)
+    step_rows = "".join(
+        f'<tr><td width="44" valign="middle" style="padding:8px 0;">{img(f"n{i}.png", 40, f"{i:02d}")}</td>'
+        f'<td valign="middle" style="padding:8px 0 8px 14px;font-family:{SANS};font-size:15px;line-height:1.45;color:#2A2621;">'
+        f'{rich(s, 14)}</td></tr>' for i, s in enumerate(steps, 1))
+    take_rows = "".join(
+        f'<tr><td width="34" valign="middle" style="padding:10px 0;">{img(f"i-{TAKEAWAY_ICONS[i]}.png", 28)}</td>'
+        f'<td valign="middle" style="padding:10px 0 10px 14px;font-family:{SANS};font-size:15px;line-height:1.45;color:#2A2621;">'
+        f'{esc(s)}</td></tr>' for i, s in enumerate(takeaways))
 
-    def label(t: str) -> str:
-        return (f'<div style="font-family:{MONO};font-size:10.5px;letter-spacing:3px;font-weight:bold;'
-                f'color:{c["accent"]};padding-bottom:8px;">{t}</div>')
-
-    def rule(pad: str = "0") -> str:
-        return (f'<tr><td style="padding:{pad};"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" '
-                f'border="0"><tr><td height="1" bgcolor="{c["line"]}" style="background:{c["line"]};font-size:0;'
-                f'line-height:0;">&nbsp;</td></tr></table></td></tr>')
-
-    def gap(h: int) -> str:
-        return f'<tr><td height="{h}" style="font-size:0;line-height:0;">&nbsp;</td></tr>'
-
+    yesterday = ""
     if reveal:
-        yesterday = (f'<tr><td style="padding:14px 0 0;font-family:{SANS};font-size:12.5px;line-height:1.5;color:{c["muted"]};">'
-                     f'{esc(reveal["label"]).capitalize()}: <b style="color:{c["accent"]};">{esc(reveal["a"])}</b>. '
-                     f'{esc(reveal["why"])}</td></tr>')
-    else:
-        yesterday = (f'<tr><td style="padding:14px 0 0;font-family:{SANS};font-size:12.5px;line-height:1.5;color:{c["muted"]};">'
-                     f'One idea a day, in thirty seconds. Stay to the end: there is a riddle.</td></tr>')
+        yesterday = (f'<tr><td style="padding:22px 0 0;font-family:{SERIF};font-size:14px;line-height:1.55;font-style:italic;'
+                     f'color:{MUTED};">{esc(reveal["label"]).capitalize()}: <b style="font-style:normal;color:{GOLD_DARK};">'
+                     f'{esc(reveal["a"])}</b>. {esc(reveal["why"])}</td></tr>')
 
     body = f"""<!DOCTYPE html>
 <html lang="en" xmlns="http://www.w3.org/1999/xhtml"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="x-apple-disable-message-reformatting">
-<meta name="color-scheme" content="{c['scheme']}"><meta name="supported-color-schemes" content="{c['scheme']}">
+<meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light">
 <title>{esc(subject)}</title>
-<style>@media only screen and (max-width:620px){{.wrap{{width:100% !important;}}.pad{{padding:32px 22px !important;}}.h1{{font-size:28px !important;}}}}</style>
-</head>
-<body style="margin:0;padding:0;background:{c['bg']};" bgcolor="{c['bg']}">
+<style>
+@media only screen and (max-width:620px){{
+ .wrap{{width:100% !important;}} .pad{{padding-left:20px !important;padding-right:20px !important;}}
+ .stack{{display:block !important;width:100% !important;}} .hide{{display:none !important;}}
+ .h1{{font-size:28px !important;}} .gapc{{height:18px !important;}}
+}}
+</style></head>
+<body style="margin:0;padding:0;background:{PAPER};" bgcolor="{PAPER}">
 <!-- {DESIGN} -->
-<div style="display:none;max-height:0;overflow:hidden;mso-hide:all;font-size:1px;line-height:1px;color:{c['bg']};">{esc(card.get('preheader'))}{filler}</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{c['bg']}" style="background:{c['bg']};"><tr><td align="center">
-<table role="presentation" class="wrap" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;"><tr><td class="pad" style="padding:40px 40px 36px;">
+<div style="display:none;max-height:0;overflow:hidden;mso-hide:all;font-size:1px;line-height:1px;color:{PAPER};">{esc(card.get('preheader'))}{filler}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{PAPER}" style="background:{PAPER};"><tr><td align="center" style="padding:20px 8px 28px;">
+<table role="presentation" class="wrap" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;">
+
+<tr><td bgcolor="{NIGHT}" class="pad" style="background:{NIGHT};border-radius:18px 18px 0 0;padding:22px 32px 4px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td width="22" valign="middle">{img("i-logo.png", 18, "")}</td>
+<td nowrap valign="middle" style="padding-left:8px;font-family:{SERIF};font-size:18px;color:#F2EEE6;">{esc(BRAND)}</td>
+<td width="100%" valign="middle" class="hide" style="padding:0 16px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td height="1" bgcolor="#3F4743" style="background:#3F4743;font-size:0;line-height:0;">&nbsp;</td></tr></table></td>
+<td nowrap align="right" valign="middle" style="font-family:{SERIF};font-size:14px;color:#E6E0D4;">{day:%a}, {day.day} {day:%b %Y} &nbsp;|&nbsp; #{card['no']:03d}</td>
+</tr></table></td></tr>
+
+<tr><td bgcolor="{NIGHT}" style="background:{NIGHT};font-size:0;line-height:0;">{img("hero.jpg", 600, "Insight of the Day", f"width:100%;max-width:600px;color:#F2EEE6;font-family:{SERIF};font-size:30px;")}</td></tr>
+
+<tr><td bgcolor="{CREAM}" class="pad" style="background:{CREAM};border-radius:0 0 18px 18px;padding:0 32px 26px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
 
-<tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-<td style="font-family:{SANS};font-size:12px;letter-spacing:5px;font-weight:bold;color:{c['ink']};">INSIGHTS</td>
-<td align="right" style="font-family:{MONO};font-size:11px;letter-spacing:1px;color:{c['muted']};">No. {card['no']} &nbsp;/&nbsp; {day:%a %d %b}</td>
-</tr></table></td></tr>
-<tr><td style="padding:12px 0 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-<td width="44" height="2" bgcolor="{c['accent']}" style="background:{c['accent']};font-size:0;line-height:0;">&nbsp;</td>
-<td height="2" bgcolor="{c['line']}" style="background:{c['line']};font-size:0;line-height:0;">&nbsp;</td></tr></table></td></tr>
-{yesterday}
-{gap(40)}
-
-<tr><td>{label(topic)}</td></tr>
-<tr><td class="h1" style="font-family:{SERIF};font-size:34px;line-height:1.16;letter-spacing:-0.3px;color:{c['ink']};">{esc(plain(card['subject']))}</td></tr>
-<tr><td style="padding:16px 0 0;font-family:{SANS};font-size:16px;line-height:1.6;color:{c['body']};">{rich(card['context'], 15)}</td></tr>
-{gap(34)}
-
-<tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-<td width="2" bgcolor="{c['accent']}" style="background:{c['accent']};font-size:0;">&nbsp;</td>
-<td style="padding:2px 0 2px 20px;">{label("THE TIP")}
-<div style="font-family:{SANS};font-size:19px;line-height:1.42;font-weight:600;color:{c['ink']};">{rich(card['tip'], 17)}</div>
-<div style="font-family:{SERIF};font-size:15.5px;line-height:1.55;font-style:italic;color:{c['soft']};padding-top:12px;"><span style="font-style:normal;font-family:{SANS};font-size:12px;letter-spacing:1px;font-weight:bold;color:{c['accent']};">IN PLAIN ENGLISH&nbsp;&nbsp;</span>{rich(card.get('plain', ''), 15)}</div>
+<tr><td><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+<td bgcolor="#F3E6D1" style="background:#F3E6D1;border:1px solid #DCC198;border-radius:20px;padding:6px 16px 6px 12px;">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td valign="middle">{img(f"i-{pill_icon}.png", 16, "")}</td>
+<td valign="middle" style="padding-left:9px;font-family:{SANS};font-size:11px;letter-spacing:3px;font-weight:bold;color:#3A2E1E;">{pill}</td></tr></table>
 </td></tr></table></td></tr>
-{gap(26)}
 
-<tr><td style="font-family:{SANS};font-size:15px;line-height:1.5;color:{c['ink']};"><span style="font-family:{MONO};font-size:11px;letter-spacing:2px;font-weight:bold;color:{c['accent']};">TRY IT TODAY &rarr;&nbsp;&nbsp;</span>{rich(try_line, 14)}</td></tr>
-{gap(36)}
+<tr><td class="h1" style="padding:16px 0 0;font-family:{SERIF};font-size:34px;line-height:1.12;font-weight:bold;letter-spacing:-0.6px;color:{INK};">{esc(plain(card['subject']))}</td></tr>
+<tr><td style="padding:12px 0 0;font-family:{SANS};font-size:16.5px;line-height:1.5;color:{BODY};">{esc(card.get('context'))}</td></tr>
 
-<tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-<td width="34" valign="top" style="font-family:{SERIF};font-size:54px;line-height:0.9;color:{c['accent']};">&ldquo;</td>
-<td valign="top" style="font-family:{SERIF};font-size:20px;line-height:1.45;font-style:italic;color:{c['ink']};padding-top:4px;">{rich(card['angle'], 17)}</td>
+<tr><td style="padding:28px 0 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td class="stack" width="53%" valign="top">{heading("THE QUICK FIX")}
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:8px;">{step_rows}</table></td>
+<td class="hide" width="22" style="font-size:0;">&nbsp;</td>
+<td class="hide" width="1" bgcolor="#CFC5B5" style="background:#CFC5B5;font-size:0;">&nbsp;</td>
+<td class="hide" width="22" style="font-size:0;">&nbsp;</td>
+<td class="stack" valign="top"><div class="gapc" style="height:0;font-size:0;line-height:0;">&nbsp;</div>{heading("KEY TAKEAWAYS")}
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:8px;">{take_rows}</table></td>
 </tr></table></td></tr>
-{gap(36)}
-{rule()}
+{yesterday}
 
-<tr><td style="padding:28px 0 28px;">{label("A RIDDLE FOR TOMORROW")}
-<div style="font-family:{SERIF};font-size:18px;line-height:1.5;color:{c['ink']};">{esc(rid['q'])}</div>
-<div style="font-family:{SANS};font-size:12.5px;line-height:1.6;color:{c['muted']};padding-top:12px;">Hint, select to reveal:&nbsp;
-<span style="color:{c['bg']};background:{c['bg']};border-bottom:1px dashed {c['muted']};">&nbsp;{esc(rid['hint'])}&nbsp;</span></div>
-<div style="font-family:{SANS};font-size:12.5px;line-height:1.6;color:{c['muted']};padding-top:4px;">The answer opens {nxt} mail at 10:00 IST.</div>
-</td></tr>
-{rule()}
+<tr><td style="padding:22px 0 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td bgcolor="{PANEL}" style="background:{PANEL};border-radius:16px;padding:14px 20px 14px 10px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td class="hide" width="96" valign="middle">{img("qmark.png", 92, "?")}</td>
+<td class="hide" width="1" valign="middle" style="padding:0 0 0 6px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="1" height="64" bgcolor="#3A433F" style="background:#3A433F;font-size:0;line-height:0;">&nbsp;</td></tr></table></td>
+<td valign="middle" style="padding:6px 16px 6px 20px;">
+<div style="font-family:{SANS};font-size:11px;letter-spacing:4px;font-weight:bold;color:#EDE6D8;">RIDDLE <span style="color:{GOLD};">OF THE DAY</span></div>
+<div style="font-family:{SERIF};font-size:17.5px;line-height:1.45;font-style:italic;color:#EDE6D8;padding-top:8px;">{esc(rid['q'])}</div></td>
+<td width="1%" nowrap valign="middle" class="stack" style="padding:6px 0;">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="border:1px solid {GOLD};border-radius:6px;padding:9px 16px;">
+<a href="{esc(reply)}" style="font-family:{SERIF};font-size:14px;color:#E9C98D;text-decoration:none;">Think &amp; Reply &rarr;</a></td></tr></table></td>
+</tr></table></td></tr></table></td></tr>
 
-<tr><td style="padding:22px 0 0;font-family:{SANS};font-size:12px;line-height:1.9;color:{c['muted']};">
-Source: <a href="{esc(src_url)}" style="color:{c['ink']};text-decoration:underline;">{esc(src_name)}</a> ({TRUST.get(card.get('trust'), 'checked source')})<br>
-<a href="{esc(share)}" style="color:{c['ink']};text-decoration:underline;">Forward to a colleague</a> &nbsp;/&nbsp; <a href="{SITE}" style="color:{c['muted']};text-decoration:underline;">All past insights</a> &nbsp;/&nbsp; <a href="{web}" style="color:{c['muted']};text-decoration:underline;">Open in browser</a><br>
-<span style="font-size:11px;">{MARK}, checked before sending. One idea, thirty seconds, every weekday.</span></td></tr>
+<tr><td style="padding:22px 0 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td height="1" bgcolor="{LINE}" style="background:{LINE};font-size:0;line-height:0;">&nbsp;</td></tr></table></td></tr>
+<tr><td style="padding:16px 0 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td class="stack" valign="middle" style="padding:4px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td>{img("i-calendar.png", 20, "")}</td><td style="padding-left:10px;font-family:{SERIF};font-size:13.5px;color:#3A342C;">{day:%a}, {day.day} {day:%b %Y}</td></tr></table></td>
+<td class="stack" valign="middle" align="center" style="padding:4px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td>{img("i-link.png", 20, "")}</td><td style="padding-left:10px;font-family:{SERIF};font-size:13.5px;color:#3A342C;">Source: <a href="{esc(src_url)}" style="color:{GOLD_DARK};text-decoration:underline;">{esc(src_name)}</a></td></tr></table></td>
+<td class="stack" valign="middle" align="right" style="padding:4px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td>{img("i-clock.png", 20, "")}</td><td style="padding-left:10px;font-family:{SERIF};font-size:13.5px;color:#3A342C;">Read time: 30 seconds</td></tr></table></td>
+</tr></table></td></tr>
 
-</table></td></tr></table></td></tr></table>
+</table></td></tr>
+
+<tr><td align="center" style="padding:16px 8px 0;font-family:{SANS};font-size:12px;line-height:1.8;color:{MUTED};">
+<a href="{esc(share)}" style="color:#3A342C;text-decoration:underline;">Forward to a colleague</a> &nbsp;/&nbsp; <a href="{SITE}" style="color:{MUTED};text-decoration:underline;">All past insights</a> &nbsp;/&nbsp; <a href="{web}" style="color:{MUTED};text-decoration:underline;">Open in browser</a><br>
+<span style="font-size:11px;">{MARK}, checked before sending. The riddle's answer opens the next mail.</span></td></tr>
+
+</table></td></tr></table>
 </body></html>
 """
     return subject, body

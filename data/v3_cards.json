@@ -7,8 +7,6 @@
    "subject": "Your pandas merge might be duplicating rows",
    "preheader": "One argument makes pandas shout when your join keys are not unique.",
    "context": "Joining on a key that repeats silently multiplies rows, and every total after it is wrong.",
-   "tip": "Add `validate=\"many_to_one\"` to `pd.merge` so pandas stops when keys repeat.",
-   "angle": "How many reports have quietly double-counted something?",
    "sources": [
     [
      "pandas docs: merge",
@@ -17,8 +15,16 @@
    ],
    "evergreen_id": "pandas-merge-validate",
    "kind": "evergreen",
-   "plain": "Like two guests sharing one seat number: pandas now refuses instead of doubling everyone.",
-   "try": "Add it to the next merge in your notebook.",
+   "steps": [
+    "Find a `pd.merge` in your current notebook",
+    "Add `validate=\"many_to_one\"` if the right table should have unique keys",
+    "Add `indicator=True` and check the `_merge` column for unmatched rows"
+   ],
+   "takeaways": [
+    "Prevents silent data errors in reports.",
+    "Keeps your metrics accurate and trustworthy.",
+    "Saves time in downstream debugging."
+   ],
    "date": "2026-11-30",
    "no": 1,
    "live": false,

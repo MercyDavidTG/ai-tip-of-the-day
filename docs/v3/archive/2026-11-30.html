@@ -1,62 +1,79 @@
 <!DOCTYPE html>
 <html lang="en" xmlns="http://www.w3.org/1999/xhtml"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="x-apple-disable-message-reformatting">
-<meta name="color-scheme" content="dark"><meta name="supported-color-schemes" content="dark">
+<meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light">
 <title>Your pandas merge might be duplicating rows | Insights #1</title>
-<style>@media only screen and (max-width:620px){.wrap{width:100% !important;}.pad{padding:32px 22px !important;}.h1{font-size:28px !important;}}</style>
-</head>
-<body style="margin:0;padding:0;background:#131316;" bgcolor="#131316">
-<!-- v3-design-3 -->
-<div style="display:none;max-height:0;overflow:hidden;mso-hide:all;font-size:1px;line-height:1px;color:#131316;">One argument makes pandas shout when your join keys are not unique.&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#131316" style="background:#131316;"><tr><td align="center">
-<table role="presentation" class="wrap" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;"><tr><td class="pad" style="padding:40px 40px 36px;">
+<style>
+@media only screen and (max-width:620px){
+ .wrap{width:100% !important;} .pad{padding-left:20px !important;padding-right:20px !important;}
+ .stack{display:block !important;width:100% !important;} .hide{display:none !important;}
+ .h1{font-size:28px !important;} .gapc{height:18px !important;}
+}
+</style></head>
+<body style="margin:0;padding:0;background:#F0EBE2;" bgcolor="#F0EBE2">
+<!-- v3-design-4 -->
+<div style="display:none;max-height:0;overflow:hidden;mso-hide:all;font-size:1px;line-height:1px;color:#F0EBE2;">One argument makes pandas shout when your join keys are not unique.&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F0EBE2" style="background:#F0EBE2;"><tr><td align="center" style="padding:20px 8px 28px;">
+<table role="presentation" class="wrap" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;">
+
+<tr><td bgcolor="#0D1411" class="pad" style="background:#0D1411;border-radius:18px 18px 0 0;padding:22px 32px 4px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td width="22" valign="middle"><img src="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/assets/i-logo.png" width="18" alt="" border="0" style="display:block;width:18px;max-width:18px;height:auto;border:0;outline:none;"></td>
+<td nowrap valign="middle" style="padding-left:8px;font-family:Georgia,'Times New Roman',serif;font-size:18px;color:#F2EEE6;">Team Insights</td>
+<td width="100%" valign="middle" class="hide" style="padding:0 16px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td height="1" bgcolor="#3F4743" style="background:#3F4743;font-size:0;line-height:0;">&nbsp;</td></tr></table></td>
+<td nowrap align="right" valign="middle" style="font-family:Georgia,'Times New Roman',serif;font-size:14px;color:#E6E0D4;">Mon, 30 Nov 2026 &nbsp;|&nbsp; #001</td>
+</tr></table></td></tr>
+
+<tr><td bgcolor="#0D1411" style="background:#0D1411;font-size:0;line-height:0;"><img src="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/assets/hero.jpg" width="600" alt="Insight of the Day" border="0" style="display:block;width:600px;max-width:600px;height:auto;border:0;outline:none;width:100%;max-width:600px;color:#F2EEE6;font-family:Georgia,'Times New Roman',serif;font-size:30px;"></td></tr>
+
+<tr><td bgcolor="#FBF6EE" class="pad" style="background:#FBF6EE;border-radius:0 0 18px 18px;padding:0 32px 26px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
 
-<tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-<td style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:5px;font-weight:bold;color:#F2EFE8;">INSIGHTS</td>
-<td align="right" style="font-family:Consolas,'Courier New',monospace;font-size:11px;letter-spacing:1px;color:#7F7C76;">No. 1 &nbsp;/&nbsp; Mon 30 Nov</td>
-</tr></table></td></tr>
-<tr><td style="padding:12px 0 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-<td width="44" height="2" bgcolor="#D9B46A" style="background:#D9B46A;font-size:0;line-height:0;">&nbsp;</td>
-<td height="2" bgcolor="#2D2C31" style="background:#2D2C31;font-size:0;line-height:0;">&nbsp;</td></tr></table></td></tr>
-<tr><td style="padding:14px 0 0;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12.5px;line-height:1.5;color:#7F7C76;">One idea a day, in thirty seconds. Stay to the end: there is a riddle.</td></tr>
-<tr><td height="40" style="font-size:0;line-height:0;">&nbsp;</td></tr>
-
-<tr><td><div style="font-family:Consolas,'Courier New',monospace;font-size:10.5px;letter-spacing:3px;font-weight:bold;color:#D9B46A;padding-bottom:8px;">PYTHON</div></td></tr>
-<tr><td class="h1" style="font-family:Georgia,'Times New Roman',serif;font-size:34px;line-height:1.16;letter-spacing:-0.3px;color:#F2EFE8;">Your pandas merge might be duplicating rows</td></tr>
-<tr><td style="padding:16px 0 0;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;line-height:1.6;color:#ABA79F;">Joining on a key that repeats silently multiplies rows, and every total after it is wrong.</td></tr>
-<tr><td height="34" style="font-size:0;line-height:0;">&nbsp;</td></tr>
-
-<tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-<td width="2" bgcolor="#D9B46A" style="background:#D9B46A;font-size:0;">&nbsp;</td>
-<td style="padding:2px 0 2px 20px;"><div style="font-family:Consolas,'Courier New',monospace;font-size:10.5px;letter-spacing:3px;font-weight:bold;color:#D9B46A;padding-bottom:8px;">THE TIP</div>
-<div style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px;line-height:1.42;font-weight:600;color:#F2EFE8;">Add <span style="font-family:Consolas,'Courier New',monospace;font-size:15px;background:#24232A;color:#F2EFE8;padding:1px 5px;">validate="many_to_one"</span> to <span style="font-family:Consolas,'Courier New',monospace;font-size:15px;background:#24232A;color:#F2EFE8;padding:1px 5px;">pd.merge</span> so pandas stops when keys repeat.</div>
-<div style="font-family:Georgia,'Times New Roman',serif;font-size:15.5px;line-height:1.55;font-style:italic;color:#CFCAC1;padding-top:12px;"><span style="font-style:normal;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:1px;font-weight:bold;color:#D9B46A;">IN PLAIN ENGLISH&nbsp;&nbsp;</span>Like two guests sharing one seat number: pandas now refuses instead of doubling everyone.</div>
+<tr><td><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+<td bgcolor="#F3E6D1" style="background:#F3E6D1;border:1px solid #DCC198;border-radius:20px;padding:6px 16px 6px 12px;">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td valign="middle"><img src="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/assets/i-database.png" width="16" alt="" border="0" style="display:block;width:16px;max-width:16px;height:auto;border:0;outline:none;"></td>
+<td valign="middle" style="padding-left:9px;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:3px;font-weight:bold;color:#3A2E1E;">DATA ENGINEERING</td></tr></table>
 </td></tr></table></td></tr>
-<tr><td height="26" style="font-size:0;line-height:0;">&nbsp;</td></tr>
 
-<tr><td style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.5;color:#F2EFE8;"><span style="font-family:Consolas,'Courier New',monospace;font-size:11px;letter-spacing:2px;font-weight:bold;color:#D9B46A;">TRY IT TODAY &rarr;&nbsp;&nbsp;</span>Add it to the next merge in your notebook.</td></tr>
-<tr><td height="36" style="font-size:0;line-height:0;">&nbsp;</td></tr>
+<tr><td class="h1" style="padding:16px 0 0;font-family:Georgia,'Times New Roman',serif;font-size:34px;line-height:1.12;font-weight:bold;letter-spacing:-0.6px;color:#16130F;">Your pandas merge might be duplicating rows</td></tr>
+<tr><td style="padding:12px 0 0;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:16.5px;line-height:1.5;color:#55504A;">Joining on a key that repeats silently multiplies rows, and every total after it is wrong.</td></tr>
 
-<tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-<td width="34" valign="top" style="font-family:Georgia,'Times New Roman',serif;font-size:54px;line-height:0.9;color:#D9B46A;">&ldquo;</td>
-<td valign="top" style="font-family:Georgia,'Times New Roman',serif;font-size:20px;line-height:1.45;font-style:italic;color:#F2EFE8;padding-top:4px;">How many reports have quietly double-counted something?</td>
+<tr><td style="padding:28px 0 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td class="stack" width="53%" valign="top"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td nowrap style="font-family:Georgia,'Times New Roman',serif;font-size:13px;letter-spacing:4px;font-weight:bold;color:#16130F;padding-right:14px;">THE QUICK FIX</td><td width="100%" valign="middle"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td height="1" bgcolor="#C89A54" style="background:#C89A54;font-size:0;line-height:0;">&nbsp;</td></tr></table></td></tr></table>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:8px;"><tr><td width="44" valign="middle" style="padding:8px 0;"><img src="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/assets/n1.png" width="40" alt="01" border="0" style="display:block;width:40px;max-width:40px;height:auto;border:0;outline:none;"></td><td valign="middle" style="padding:8px 0 8px 14px;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.45;color:#2A2621;">Find a <span style="font-family:Consolas,'Courier New',monospace;font-size:13px;background:#F1E6D4;color:#16130F;padding:1px 6px;border-radius:4px;">pd.merge</span> in your current notebook</td></tr><tr><td width="44" valign="middle" style="padding:8px 0;"><img src="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/assets/n2.png" width="40" alt="02" border="0" style="display:block;width:40px;max-width:40px;height:auto;border:0;outline:none;"></td><td valign="middle" style="padding:8px 0 8px 14px;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.45;color:#2A2621;">Add <span style="font-family:Consolas,'Courier New',monospace;font-size:13px;background:#F1E6D4;color:#16130F;padding:1px 6px;border-radius:4px;">validate="many_to_one"</span> if the right table should have unique keys</td></tr><tr><td width="44" valign="middle" style="padding:8px 0;"><img src="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/assets/n3.png" width="40" alt="03" border="0" style="display:block;width:40px;max-width:40px;height:auto;border:0;outline:none;"></td><td valign="middle" style="padding:8px 0 8px 14px;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.45;color:#2A2621;">Add <span style="font-family:Consolas,'Courier New',monospace;font-size:13px;background:#F1E6D4;color:#16130F;padding:1px 6px;border-radius:4px;">indicator=True</span> and check the <span style="font-family:Consolas,'Courier New',monospace;font-size:13px;background:#F1E6D4;color:#16130F;padding:1px 6px;border-radius:4px;">_merge</span> column for unmatched rows</td></tr></table></td>
+<td class="hide" width="22" style="font-size:0;">&nbsp;</td>
+<td class="hide" width="1" bgcolor="#CFC5B5" style="background:#CFC5B5;font-size:0;">&nbsp;</td>
+<td class="hide" width="22" style="font-size:0;">&nbsp;</td>
+<td class="stack" valign="top"><div class="gapc" style="height:0;font-size:0;line-height:0;">&nbsp;</div><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td nowrap style="font-family:Georgia,'Times New Roman',serif;font-size:13px;letter-spacing:4px;font-weight:bold;color:#16130F;padding-right:14px;">KEY TAKEAWAYS</td><td width="100%" valign="middle"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td height="1" bgcolor="#C89A54" style="background:#C89A54;font-size:0;line-height:0;">&nbsp;</td></tr></table></td></tr></table>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:8px;"><tr><td width="34" valign="middle" style="padding:10px 0;"><img src="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/assets/i-layers.png" width="28" alt="" border="0" style="display:block;width:28px;max-width:28px;height:auto;border:0;outline:none;"></td><td valign="middle" style="padding:10px 0 10px 14px;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.45;color:#2A2621;">Prevents silent data errors in reports.</td></tr><tr><td width="34" valign="middle" style="padding:10px 0;"><img src="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/assets/i-bars.png" width="28" alt="" border="0" style="display:block;width:28px;max-width:28px;height:auto;border:0;outline:none;"></td><td valign="middle" style="padding:10px 0 10px 14px;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.45;color:#2A2621;">Keeps your metrics accurate and trustworthy.</td></tr><tr><td width="34" valign="middle" style="padding:10px 0;"><img src="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/assets/i-bolt.png" width="28" alt="" border="0" style="display:block;width:28px;max-width:28px;height:auto;border:0;outline:none;"></td><td valign="middle" style="padding:10px 0 10px 14px;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.45;color:#2A2621;">Saves time in downstream debugging.</td></tr></table></td>
 </tr></table></td></tr>
-<tr><td height="36" style="font-size:0;line-height:0;">&nbsp;</td></tr>
-<tr><td style="padding:0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td height="1" bgcolor="#2D2C31" style="background:#2D2C31;font-size:0;line-height:0;">&nbsp;</td></tr></table></td></tr>
 
-<tr><td style="padding:28px 0 28px;"><div style="font-family:Consolas,'Courier New',monospace;font-size:10.5px;letter-spacing:3px;font-weight:bold;color:#D9B46A;padding-bottom:8px;">A RIDDLE FOR TOMORROW</div>
-<div style="font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.5;color:#F2EFE8;">I am a number, yet not a number, and I am not even equal to myself. What am I?</div>
-<div style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12.5px;line-height:1.6;color:#7F7C76;padding-top:12px;">Hint, select to reveal:&nbsp;
-<span style="color:#131316;background:#131316;border-bottom:1px dashed #7F7C76;">&nbsp;float(&#x27;...&#x27;) in Python&nbsp;</span></div>
-<div style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12.5px;line-height:1.6;color:#7F7C76;padding-top:4px;">The answer opens tomorrow's mail at 10:00 IST.</div>
-</td></tr>
-<tr><td style="padding:0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td height="1" bgcolor="#2D2C31" style="background:#2D2C31;font-size:0;line-height:0;">&nbsp;</td></tr></table></td></tr>
 
-<tr><td style="padding:22px 0 0;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;line-height:1.9;color:#7F7C76;">
-Source: <a href="https://pandas.pydata.org/docs/reference/api/pandas.merge.html" style="color:#F2EFE8;text-decoration:underline;">pandas docs: merge</a> (official source)<br>
-<a href="mailto:?subject=Worth%2030%20seconds%3A%20Your%20pandas%20merge%20might%20be%20duplicating%20rows&amp;body=From%20today%27s%20Insights%20of%20the%20Day%3A%0A%0AAdd%20validate%3D%22many_to_one%22%20to%20pd.merge%20so%20pandas%20stops%20when%20keys%20repeat.%0A%0Ahttps%3A%2F%2Fmercydavidtg.github.io%2Fai-tip-of-the-day%2Fv3%2Farchive%2F2026-11-30.html" style="color:#F2EFE8;text-decoration:underline;">Forward to a colleague</a> &nbsp;/&nbsp; <a href="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/" style="color:#7F7C76;text-decoration:underline;">All past insights</a> &nbsp;/&nbsp; <a href="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/archive/2026-11-30.html" style="color:#7F7C76;text-decoration:underline;">Open in browser</a><br>
-<span style="font-size:11px;">Curated from trusted public sources, checked before sending. One idea, thirty seconds, every weekday.</span></td></tr>
+<tr><td style="padding:22px 0 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td bgcolor="#101815" style="background:#101815;border-radius:16px;padding:14px 20px 14px 10px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td class="hide" width="96" valign="middle"><img src="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/assets/qmark.png" width="92" alt="?" border="0" style="display:block;width:92px;max-width:92px;height:auto;border:0;outline:none;"></td>
+<td class="hide" width="1" valign="middle" style="padding:0 0 0 6px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="1" height="64" bgcolor="#3A433F" style="background:#3A433F;font-size:0;line-height:0;">&nbsp;</td></tr></table></td>
+<td valign="middle" style="padding:6px 16px 6px 20px;">
+<div style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:4px;font-weight:bold;color:#EDE6D8;">RIDDLE <span style="color:#C89A54;">OF THE DAY</span></div>
+<div style="font-family:Georgia,'Times New Roman',serif;font-size:17.5px;line-height:1.45;font-style:italic;color:#EDE6D8;padding-top:8px;">I am a number, yet not a number, and I am not even equal to myself. What am I?</div></td>
+<td width="1%" nowrap valign="middle" class="stack" style="padding:6px 0;">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="border:1px solid #C89A54;border-radius:6px;padding:9px 16px;">
+<a href="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/archive/2026-11-30.html" style="font-family:Georgia,'Times New Roman',serif;font-size:14px;color:#E9C98D;text-decoration:none;">Think &amp; Reply &rarr;</a></td></tr></table></td>
+</tr></table></td></tr></table></td></tr>
 
-</table></td></tr></table></td></tr></table>
+<tr><td style="padding:22px 0 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td height="1" bgcolor="#E2D8C8" style="background:#E2D8C8;font-size:0;line-height:0;">&nbsp;</td></tr></table></td></tr>
+<tr><td style="padding:16px 0 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td class="stack" valign="middle" style="padding:4px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td><img src="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/assets/i-calendar.png" width="20" alt="" border="0" style="display:block;width:20px;max-width:20px;height:auto;border:0;outline:none;"></td><td style="padding-left:10px;font-family:Georgia,'Times New Roman',serif;font-size:13.5px;color:#3A342C;">Mon, 30 Nov 2026</td></tr></table></td>
+<td class="stack" valign="middle" align="center" style="padding:4px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td><img src="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/assets/i-link.png" width="20" alt="" border="0" style="display:block;width:20px;max-width:20px;height:auto;border:0;outline:none;"></td><td style="padding-left:10px;font-family:Georgia,'Times New Roman',serif;font-size:13.5px;color:#3A342C;">Source: <a href="https://pandas.pydata.org/docs/reference/api/pandas.merge.html" style="color:#9C7434;text-decoration:underline;">pandas docs: merge</a></td></tr></table></td>
+<td class="stack" valign="middle" align="right" style="padding:4px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td><img src="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/assets/i-clock.png" width="20" alt="" border="0" style="display:block;width:20px;max-width:20px;height:auto;border:0;outline:none;"></td><td style="padding-left:10px;font-family:Georgia,'Times New Roman',serif;font-size:13.5px;color:#3A342C;">Read time: 30 seconds</td></tr></table></td>
+</tr></table></td></tr>
+
+</table></td></tr>
+
+<tr><td align="center" style="padding:16px 8px 0;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;line-height:1.8;color:#8A8276;">
+<a href="mailto:?subject=Worth%2030%20seconds%3A%20Your%20pandas%20merge%20might%20be%20duplicating%20rows&amp;body=From%20today%27s%20Insight%20of%20the%20Day%3A%0A%0AYour%20pandas%20merge%20might%20be%20duplicating%20rows%0AJoining%20on%20a%20key%20that%20repeats%20silently%20multiplies%20rows%2C%20and%20every%20total%20after%20it%20is%20wrong.%0A%0Ahttps%3A%2F%2Fmercydavidtg.github.io%2Fai-tip-of-the-day%2Fv3%2Farchive%2F2026-11-30.html" style="color:#3A342C;text-decoration:underline;">Forward to a colleague</a> &nbsp;/&nbsp; <a href="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/" style="color:#8A8276;text-decoration:underline;">All past insights</a> &nbsp;/&nbsp; <a href="https://mercydavidtg.github.io/ai-tip-of-the-day/v3/archive/2026-11-30.html" style="color:#8A8276;text-decoration:underline;">Open in browser</a><br>
+<span style="font-size:11px;">Curated from trusted public sources, checked before sending. The riddle's answer opens the next mail.</span></td></tr>
+
+</table></td></tr></table>
 </body></html>
