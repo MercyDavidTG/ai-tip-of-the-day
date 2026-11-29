@@ -23,6 +23,7 @@
    ],
    "evergreen_id": "pandas-merge-validate",
    "kind": "evergreen",
+   "plain": "Joining two tables on a column with repeats is like seating guests when two share a seat number: everyone gets doubled. This setting stops and warns you instead.",
    "date": "2026-11-30",
    "no": 1,
    "live": false,

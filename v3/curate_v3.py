@@ -59,7 +59,7 @@ LANES = {"frontier", "data", "agents", "open", "creative", "science", "plans", "
 TOPICS = {"ai", "prompting", "ml", "stats", "data", "python", "dev", "cloud", "security"}
 MAX_ROUNDS, MAX_SWAPS = 10, 3  # model rounds and swaps per send day
 PER_FEED, MAX_CANDIDATES = 6, 60
-MAX_WORDS = 100
+MAX_WORDS = 135  # trend + tip + plain English + steps + angle: well under a minute
 UA = {"User-Agent": "Mozilla/5.0 (compatible; Insights-of-the-Day/3.0)"}
 BROWSER = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
@@ -274,11 +274,11 @@ def nwords(text: str | None) -> int:
 
 
 def body_words(c: dict) -> int:
-    return sum(nwords(c.get(k)) for k in ("context", "tip", "angle")) + sum(nwords(s) for s in c.get("steps") or [])
+    return sum(nwords(c.get(k)) for k in ("context", "tip", "plain", "angle")) + sum(nwords(s) for s in c.get("steps") or [])
 
 
 def problems(c: dict, source: str) -> list[str]:
-    p = [f"missing {k}" for k in ("subject", "preheader", "context", "tip", "steps", "angle") if not c.get(k)]
+    p = [f"missing {k}" for k in ("subject", "preheader", "context", "tip", "plain", "steps", "angle") if not c.get(k)]
     if p:
         return p
     if len(c["subject"]) > 60:
@@ -294,8 +294,8 @@ def problems(c: dict, source: str) -> list[str]:
     if not isinstance(c["steps"], list) or not 2 <= len(c["steps"]) <= 3:
         p.append("steps must be a list of 2 or 3 items")
     else:
-        p += [f"step has {nwords(s)} words, at most 12: {s}" for s in c["steps"] if nwords(s) > 14]
-    for name, limit in (("context", 30), ("tip", 26), ("angle", 20)):
+        p += [f"step has {nwords(s)} words, at most 10: {s}" for s in c["steps"] if nwords(s) > 12]
+    for name, limit in (("context", 28), ("tip", 24), ("plain", 32), ("angle", 18)):
         if nwords(c[name]) > limit + 4:
             p.append(f"{name} has {nwords(c[name])} words, at most {limit}")
     if body_words(c) > MAX_WORDS:
@@ -303,7 +303,7 @@ def problems(c: dict, source: str) -> list[str]:
     num = c.get("number")
     if num and (not isinstance(num, list) or len(num) != 2 or len(str(num[0])) > 16 or len(str(num[1])) > 40):
         p.append("number must be [value up to 14 characters, label up to 36 characters] or null")
-    blob = json.dumps({k: c.get(k) for k in ("subject", "preheader", "context", "tip", "steps", "angle", "number")},
+    blob = json.dumps({k: c.get(k) for k in ("subject", "preheader", "context", "tip", "plain", "steps", "angle", "number")},
                       ensure_ascii=False)
     if BAD.search(blob):
         p.append("has a long dash or an emoji: use only the plain hyphen and no emojis")
@@ -373,7 +373,7 @@ def write(day: dt.date, got: dict, chosen: list[dict]) -> dict | None:
         if isinstance(c, str):
             log(f"  writer answered {c[:100]}")
             return None
-        c = {k: c.get(k) for k in ("subject", "preheader", "context", "tip", "steps", "angle", "number")}
+        c = {k: c.get(k) for k in ("subject", "preheader", "context", "tip", "plain", "steps", "angle", "number")}
         c["subject"] = re.sub(r"\s+", " ", str(c.get("subject") or "").strip().rstrip("."))
         probs = problems(c, source)
         if not probs:
@@ -386,11 +386,15 @@ def write(day: dt.date, got: dict, chosen: list[dict]) -> dict | None:
     return None
 
 
+FAILED: list[str] = []  # set when the model or a page failed (not when it simply found nothing good)
+
+
 def fresh_insight(day: dt.date, cands: list[dict], recent: str, incumbent: dict | None) -> dict | None:
     try:
         got = pick(day, cands, recent, incumbent)
     except Exception as exc:
         log(f"  pick failed: {str(exc)[:200]}")
+        FAILED.append("pick")
         return None
     if isinstance(got, str):
         log(f"  pick: {got[:150]}")
@@ -407,6 +411,7 @@ def fresh_insight(day: dt.date, cands: list[dict], recent: str, incumbent: dict 
         return write(day, meta, chosen)
     except Exception as exc:
         log(f"  write failed: {str(exc)[:200]}")
+        FAILED.append("write")
         return None
 
 
@@ -507,16 +512,23 @@ def run(now: dt.datetime) -> int:
         + (f", current: [{card['kind']}] {card['subject']}" if card else ", no mail yet"))
 
     before = json.dumps(card, sort_keys=True) if card else ""
+    retry = state.get("last_failed", False)  # the model was busy or broken last time
     want = cands and state["rounds"] < MAX_ROUNDS and (
-        card is None or card["kind"] == "evergreen" or (new and state["swaps"] < MAX_SWAPS))
+        card is None or (card["kind"] == "evergreen" and (new or retry)) or (new and state["swaps"] < MAX_SWAPS))
     if want and not (now.date() == day and now.time() >= FREEZE_AT):
         state["rounds"] += 1
+        FAILED.clear()
         got = fresh_insight(day, cands, recent, card if card and card["kind"] == "news" else None)
+        state["last_failed"] = bool(FAILED)
         if got:
             if card and card["kind"] == "news":
                 state["swaps"] += 1
                 log(f"Swapped the insight for a better one: {got['subject']}")
             card = {**got, "kind": "news"}
+    if card is not None and card.get("evergreen_id"):  # pick up edits to the evergreen bank (for example new fields)
+        bank = next((x for x in EVERGREEN if x["id"] == card["evergreen_id"]), None)
+        if bank:
+            card = {**card, **{k: v for k, v in bank.items() if k != "id"}}
     if card is None:
         card = evergreen(sent)
         log(f"No fresh insight ready - evergreen tip '{card['evergreen_id']}' is in place (later runs may replace it).")
@@ -524,7 +536,9 @@ def run(now: dt.datetime) -> int:
     card = {**{k: v for k, v in card.items() if k not in ("date", "no", "live", "riddle_index")},
             "date": day.isoformat(), "no": len(sent) + 1, "live": live}
     card["riddle_index"] = riddle_for(card, sent)
-    changed = json.dumps(card, sort_keys=True) != before or not (OUT / "archive" / f"{day}.html").exists()
+    arch = OUT / "archive" / f"{day}.html"
+    changed = (json.dumps(card, sort_keys=True) != before or not arch.exists()
+               or render_v3.DESIGN not in arch.read_text(encoding="utf-8"))  # new design: render again
     if changed:
         cards = [c for c in cards if not (c["date"] == day.isoformat() and c.get("live") == live)] + [card]
         cards.sort(key=lambda c: (c["date"], c.get("live", False)))

@@ -20,10 +20,14 @@ Fields (answer with only this JSON object):
   Good: "AI can now read your messy PDFs into tables", "Why your RAG answers miss the obvious",
   "One prompt pattern that halves rework". Bad: "New update released", "Check this out", "Insights of the Day".
 - "preheader": the grey inbox preview line, at most 85 characters. A second reason to open; not the subject again.
-- "context": THE TREND, 1 or 2 sentences, at most 30 words: what is happening in the world and why it is notable.
-- "tip": TRY THIS, one sentence, at most 26 words: what the reader can do with it in their own work.
-- "steps": 2 or 3 short steps, each at most 12 words, each starting with a verb.
-- "angle": THINK ABOUT IT, one sentence, at most 20 words: the new perspective, the question it raises for how
+- "context": THE TREND, 1 or 2 sentences, at most 28 words: what is happening in the world and why it is notable.
+- "tip": THE TIP, one sentence, at most 24 words: what the reader can do with it in their own work. Technical
+  is fine here.
+- "plain": IN PLAIN ENGLISH, 1 or 2 sentences, at most 32 words: explain the tip to a colleague who is not
+  technical (sales, finance, HR). No jargon, no code; use an everyday comparison where it helps. It must stay
+  true to the source.
+- "steps": 2 or 3 short steps, each at most 10 words, each starting with a verb.
+- "angle": THINK ABOUT IT, one sentence, at most 18 words: the new perspective, the question it raises for how
   we work.
 - "number": OPTIONAL ["value", "label"]: the single most striking figure in the source (value at most 14
   characters, label at most 36 characters), or null.
