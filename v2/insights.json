@@ -713,6 +713,41 @@
           "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization"
         ]
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "lane": "aws",
+      "trust": "official",
+      "read_min": 2,
+      "headline": "Check column dependencies and trace models in AWS Glue Data Catalog",
+      "buzz": "You can now inspect automatic column-level lineage for your data and AI assets in AWS Glue Data Catalog (GDC). Posted 29 Nov, built-in lineage is on by default for Amazon SageMaker AI and supported versions of Amazon EMR and AWS Glue. Jobs record reads and outputs as OpenLineage events into a dependency graph for your account.",
+      "stats": [
+        [
+          "29 Nov",
+          "AWS What's New date"
+        ],
+        [
+          "On by default",
+          "SageMaker AI, supported EMR/Glue"
+        ],
+        [
+          "All GDC regions",
+          "AWS Regions with GDC available"
+        ]
+      ],
+      "why": "You can evaluate data dependencies before making changes so you do not disrupt production applications. It also helps you troubleshoot pipeline issues, trace models back to their training data, and analyze pipeline history with SQL using engines such as DuckDB and Amazon Athena.",
+      "try": "Open the AWS Glue console and inspect the dependency graph for a job to check what it read and produced down to the column. To query pipeline history and data provenance with SQL, enable the read-only catalog system tables for lineage and connect an Iceberg-compatible engine like DuckDB or Amazon Athena.",
+      "watch": [
+        "Automatic lineage is on by default only for Amazon SageMaker AI and supported versions of Amazon EMR and AWS Glue.",
+        "To query lineage history with SQL, you must enable read-only catalog system tables for lineage and use an Iceberg-compatible analytics engine."
+      ],
+      "also": "You can also retrieve the lineage dependency graph through the GDC APIs, AWS CLI, or AWS SDKs.",
+      "sources": [
+        [
+          "AWS What's New",
+          "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/"
+        ]
+      ]
     }
   ]
 }
