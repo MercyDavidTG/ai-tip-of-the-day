@@ -79,46 +79,41 @@
    }
   },
   {
-   "lane": "data",
-   "topic": "python",
-   "trust": "official",
-   "subject": "Find out what your DataFrame really weighs",
-   "preheader": "The default memory number hides your text columns. Here is the real one.",
-   "context": "The memory figure pandas shows by default leaves out most of what text columns cost.",
-   "sources": [
-    [
-     "pandas docs: DataFrame.info",
-     "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.info.html"
-    ],
-    [
-     "pandas docs: Series.astype",
-     "https://pandas.pydata.org/docs/reference/api/pandas.Series.astype.html"
-    ]
-   ],
+   "subject": "Match your AI code review tier to your PR",
+   "preheader": "Use Lite while iterating and Max for high-stakes pull requests before merging.",
+   "context": "GitHub updated Copilot code review with three tiers to catch more bugs using multiple AI models.",
    "steps": [
-    "Run `df.info(memory_usage=\"deep\")` on your biggest DataFrame",
-    "Pick a text column with few unique values",
-    "Convert it with `.astype(\"category\")` and run info again"
+    "Use Lite tier with `GPT-5.6 Luna` for quick iterative reviews.",
+    "Select Balanced tier with `GPT-6 Astra` for middle ground checks.",
+    "Try Max tier with `Claude Opus 5.5` for high-stakes pull requests."
    ],
    "takeaways": [
-    "Shows what your data really costs.",
-    "Fits bigger datasets in the same memory.",
-    "Fewer out-of-memory crashes mid-analysis."
+    "Prevents false alarms and missed bugs.",
+    "Improves accuracy on critical code issues.",
+    "Saves time sorting through review findings."
    ],
-   "evergreen_id": "pandas-memory-deep",
-   "kind": "evergreen",
+   "lane": "agents",
+   "topic": "dev",
+   "trust": "official",
+   "sources": [
+    [
+     "GitHub Blog AI and ML",
+     "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    ]
+   ],
+   "kind": "news",
    "date": "2026-12-01",
    "no": 2,
    "live": true,
    "riddle": {
     "topics": [
-     "data",
-     "python"
+     "python",
+     "dev"
     ],
-    "q": "A column holds '007', but after loading the CSV it shows 7. What was lost, and why?",
-    "hint": "The type was guessed",
-    "a": "The leading zeros, because it was read as a number",
-    "why": "Read ids and codes as text, for example dtype={'code': str} in pandas."
+    "q": "What is the average time to look up a key in a Python dict, however big it gets?",
+    "hint": "Big O",
+    "a": "O(1)",
+    "why": "Dicts use hashing, so lookups stay fast. Searching a list is O(n)."
    }
   }
  ]

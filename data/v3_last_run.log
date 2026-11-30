@@ -1,8 +1,8 @@
-2026-11-30 16:08:39 Send day Tue 01 Dec (LIVE): 7 candidates, 7 new since last run, no mail yet
-2026-11-30 16:08:39   asking the model (4719 characters)
-2026-11-30 16:08:43   gemini-3.6-flash: 503, waiting 20 s
-2026-11-30 16:10:20   gemini-3.8-flash: 503, waiting 20 s
-2026-11-30 16:11:01   answered by gemini-4-hydrogen
-2026-11-30 16:11:01   pick: SKIP: No item meets the trust rule (none are from an official source or covered by multiple items in the list) and most are off-topic noise, speculati
-2026-11-30 16:11:01 No fresh insight ready - evergreen tip 'pandas-memory-deep' is in place (later runs may replace it).
-2026-11-30 16:11:01 Published #2 [evergreen/python] Find out what your DataFrame really weighs | Insights #2 (54 words, riddle: The leading zeros, because it was read as a number) to the TEAM feed
+2026-12-01 05:13:31 Send day Tue 01 Dec (LIVE): 57 candidates, 54 new since last run, current: [evergreen] Find out what your DataFrame really weighs
+2026-12-01 05:13:31   asking the model (17631 characters)
+2026-12-01 05:14:48   gemini-3.8-flash: 503, waiting 20 s
+2026-12-01 05:15:23   answered by gemini-3.6-flash
+2026-12-01 05:15:23   picked [agents/dev] GitHub Blog AI and ML: More agents, fewer blind spots: Inside GitHub Copilot code review
+2026-12-01 05:15:23   asking the model (15900 characters)
+2026-12-01 05:15:41   answered by gemini-3.6-flash
+2026-12-01 05:15:41 Published #2 [news/dev] Match your AI code review tier to your PR | Insights #2 (65 words, riddle: O(1)) to the TEAM feed
