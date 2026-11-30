@@ -1,5 +1,4 @@
-2026-11-29 22:27:29 Send day Mon 30 Nov (test): 21 candidates, 2 new since last run, current: [evergreen] Your pandas merge might be duplicating rows
-2026-11-29 22:27:29   asking the model (8142 characters)
-2026-11-29 22:27:53   answered by gemini-3.6-flash
-2026-11-29 22:27:53   pick: SKIP: No items meet the criteria. The multi-sourced items (1 & 2) cover corporate PR disputes rather than actionable techniques, the official item (3)
-2026-11-29 22:27:53 Published #1 [evergreen/python] Your pandas merge might be duplicating rows | Insights #1 (56 words, riddle 39) to the v3 test feed only
+2026-11-30 07:08:49 Send day Mon 30 Nov (LIVE): 25 candidates, 6 new since last run, current: [evergreen] Your pandas merge might be duplicating rows
+2026-11-30 07:08:49   asking the model (9311 characters)
+2026-11-30 07:08:59   answered by gemini-3.6-flash
+2026-11-30 07:08:59   pick: SKIP: No items meet the quality and trust criteria: press items lack multi-source verification, community items are single-source, and official/multi-

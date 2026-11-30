@@ -7,11 +7,16 @@
   "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
   "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
   "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+  "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+  "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+  "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
   "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
   "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
   "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
   "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+  "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
   "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+  "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
   "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
   "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
   "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
@@ -21,10 +26,11 @@
   "https://tldr.tech/ai/2026-11-27",
   "https://www.kdnuggets.com/10-github-repositories-to-master-ai-decision-models",
   "https://www.kdnuggets.com/blending-unsupervised-clustering-tasks-with-scikit-llm",
+  "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
   "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
   "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
  ],
- "rounds": 1,
+ "rounds": 2,
  "swaps": 0,
- "last_failed": true
+ "last_failed": false
 }
