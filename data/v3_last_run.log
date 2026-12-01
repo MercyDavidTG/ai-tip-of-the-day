@@ -1,8 +1,8 @@
-2026-12-01 05:13:31 Send day Tue 01 Dec (LIVE): 57 candidates, 54 new since last run, current: [evergreen] Find out what your DataFrame really weighs
-2026-12-01 05:13:31   asking the model (17631 characters)
-2026-12-01 05:14:48   gemini-3.8-flash: 503, waiting 20 s
-2026-12-01 05:15:23   answered by gemini-3.6-flash
-2026-12-01 05:15:23   picked [agents/dev] GitHub Blog AI and ML: More agents, fewer blind spots: Inside GitHub Copilot code review
-2026-12-01 05:15:23   asking the model (15900 characters)
-2026-12-01 05:15:41   answered by gemini-3.6-flash
-2026-12-01 05:15:41 Published #2 [news/dev] Match your AI code review tier to your PR | Insights #2 (65 words, riddle: O(1)) to the TEAM feed
+2026-12-01 17:48:12 Send day Wed 02 Dec (LIVE): 25 candidates, 25 new since last run, no mail yet
+2026-12-01 17:48:12   asking the model (9669 characters)
+2026-12-01 17:49:03   gemini-3.6-flash: 503, waiting 20 s
+2026-12-01 17:49:41   answered by gemini-3.6-flash
+2026-12-01 17:49:41   picked [aws/ml] AWS Machine Learning Blog: Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI
+2026-12-01 17:49:41   asking the model (16279 characters)
+2026-12-01 17:50:38   answered by gemini-3.6-flash
+2026-12-01 17:50:38 Published #3 [news/ml] Track EU AI Act compute limits in SageMaker | Insights #3 (62 words, riddle: An embedding) to the TEAM feed

@@ -115,6 +115,44 @@
     "a": "O(1)",
     "why": "Dicts use hashing, so lookups stay fast. Searching a list is O(n)."
    }
+  },
+  {
+   "subject": "Track EU AI Act compute limits in SageMaker",
+   "preheader": "Use open source FLOPs tracking on Amazon SageMaker AI for EU AI Act rules.",
+   "context": "Amazon SageMaker AI now offers built-in tracking to help fine-tuned models meet EU AI Act compute guidelines.",
+   "steps": [
+    "Run `estimate_flops.py` to compare expected compute before launching training.",
+    "Add `compute_flops: true` to your recipe YAML to activate tracking.",
+    "Check `/opt/ml/output/` for the automatically generated `flops_meter.json` audit file."
+   ],
+   "takeaways": [
+    "Prevents unknown regulatory threshold breaches.",
+    "Improves audit visibility for model compliance.",
+    "Saves hours of manual compute calculations."
+   ],
+   "lane": "aws",
+   "topic": "ml",
+   "trust": "official",
+   "sources": [
+    [
+     "AWS Machine Learning Blog",
+     "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/"
+    ]
+   ],
+   "kind": "news",
+   "date": "2026-12-02",
+   "no": 3,
+   "live": true,
+   "riddle": {
+    "topics": [
+     "ai",
+     "ml"
+    ],
+    "q": "I turn words into long lists of numbers, so that 'invoice' and 'bill' end up close together. What am I?",
+    "hint": "Powers semantic search",
+    "a": "An embedding",
+    "why": "Embeddings let you search by meaning, cluster feedback or find duplicates without exact keyword matches."
+   }
   }
  ]
 }
