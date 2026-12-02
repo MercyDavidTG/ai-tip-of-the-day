@@ -153,6 +153,49 @@
     "a": "An embedding",
     "why": "Embeddings let you search by meaning, cluster feedback or find duplicates without exact keyword matches."
    }
+  },
+  {
+   "lane": "data",
+   "topic": "python",
+   "trust": "official",
+   "subject": "Find out what your DataFrame really weighs",
+   "preheader": "The default memory number hides your text columns. Here is the real one.",
+   "context": "The memory figure pandas shows by default leaves out most of what text columns cost.",
+   "sources": [
+    [
+     "pandas docs: DataFrame.info",
+     "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.info.html"
+    ],
+    [
+     "pandas docs: Series.astype",
+     "https://pandas.pydata.org/docs/reference/api/pandas.Series.astype.html"
+    ]
+   ],
+   "steps": [
+    "Run `df.info(memory_usage=\"deep\")` on your biggest DataFrame",
+    "Pick a text column with few unique values",
+    "Convert it with `.astype(\"category\")` and run info again"
+   ],
+   "takeaways": [
+    "Shows what your data really costs.",
+    "Fits bigger datasets in the same memory.",
+    "Fewer out-of-memory crashes mid-analysis."
+   ],
+   "evergreen_id": "pandas-memory-deep",
+   "kind": "evergreen",
+   "date": "2026-12-03",
+   "no": 4,
+   "live": true,
+   "riddle": {
+    "topics": [
+     "data",
+     "python"
+    ],
+    "q": "A column holds '007', but after loading the CSV it shows 7. What was lost, and why?",
+    "hint": "The type was guessed",
+    "a": "The leading zeros, because it was read as a number",
+    "why": "Read ids and codes as text, for example dtype={'code': str} in pandas."
+   }
   }
  ]
 }
