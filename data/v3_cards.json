@@ -196,6 +196,44 @@
     "a": "The leading zeros, because it was read as a number",
     "why": "Read ids and codes as text, for example dtype={'code': str} in pandas."
    }
+  },
+  {
+   "subject": "Rewind entire data pipelines to fix bad results",
+   "preheader": "Scroll back in time to inspect data and replay streaming pipelines.",
+   "context": "New rewind functionality in Spark Declarative Pipelines rolls back table state and streaming processes together.",
+   "steps": [
+    "Choose a rewind point from before the problem started.",
+    "Execute the rewind to bring the pipeline state back in time.",
+    "Resume processing as though nothing ever went wrong."
+   ],
+   "takeaways": [
+    "Prevents complex and difficult backfills.",
+    "Improves data pipeline recovery time.",
+    "Saves manual effort on ad hoc corrections."
+   ],
+   "lane": "data",
+   "topic": "data",
+   "trust": "official",
+   "sources": [
+    [
+     "Databricks Blog",
+     "https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines"
+    ]
+   ],
+   "kind": "news",
+   "date": "2026-12-04",
+   "no": 5,
+   "live": true,
+   "riddle": {
+    "topics": [
+     "ai",
+     "data"
+    ],
+    "q": "I am a database that finds rows by meaning, not by exact words. What am I?",
+    "hint": "Stores embeddings",
+    "a": "A vector database",
+    "why": "It stores embeddings and returns the nearest ones, the search engine behind most RAG systems."
+   }
   }
  ]
 }
