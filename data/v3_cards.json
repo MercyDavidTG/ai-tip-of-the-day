@@ -234,6 +234,43 @@
     "a": "A vector database",
     "why": "It stores embeddings and returns the nearest ones, the search engine behind most RAG systems."
    }
+  },
+  {
+   "subject": "Connect Azure DevOps and Trello to Copilot",
+   "preheader": "Seventeen new services are now available in public preview for Copilot.",
+   "context": "You can now connect seventeen new services like Azure DevOps and Trello to GitHub Copilot.",
+   "steps": [
+    "Open Customize in the Copilot app.",
+    "Run `/mcp` in the Copilot CLI.",
+    "Go to Customizations in the VS Code Agents window."
+   ],
+   "takeaways": [
+    "Solves tool switching during coding sessions.",
+    "Improves workflow across seventeen new services.",
+    "Saves time during daily development tasks."
+   ],
+   "lane": "agents",
+   "topic": "dev",
+   "trust": "official",
+   "sources": [
+    [
+     "GitHub Changelog",
+     "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/"
+    ]
+   ],
+   "kind": "news",
+   "date": "2026-12-07",
+   "no": 6,
+   "live": true,
+   "riddle": {
+    "topics": [
+     "dev"
+    ],
+    "q": "I remember every change you ever made and can take you back to any moment, but I am happiest when you commit. What am I?",
+    "hint": "Three letters",
+    "a": "Git",
+    "why": "Every commit is a save point you can return to."
+   }
   }
  ]
 }

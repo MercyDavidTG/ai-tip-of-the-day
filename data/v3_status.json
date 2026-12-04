@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-03 19:22",
- "send_day": "2026-12-04",
+ "last_run_ist": "2026-12-04 14:08",
+ "send_day": "2026-12-07",
  "mode": "live",
  "state": "ready",
- "subject": "Rewind entire data pipelines to fix bad results",
+ "subject": "Connect Azure DevOps and Trello to Copilot",
  "kind": "news",
- "candidates": 20,
+ "candidates": 25,
  "rounds": 1,
  "swaps": 0
 }
