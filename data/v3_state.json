@@ -28,6 +28,8 @@
   "https://simonwillison.net/2026/Dec/4/datasette-lite/",
   "https://simonwillison.net/2026/Dec/4/november/",
   "https://simonwillison.net/2026/Dec/4/talk-python/",
+  "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+  "https://simonwillison.net/2026/Dec/5/datasette-llm/",
   "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
   "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
   "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
@@ -86,7 +88,7 @@
   "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
   "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
  ],
- "rounds": 6,
+ "rounds": 7,
  "swaps": 0,
  "last_failed": false
 }

@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-06 04:46",
+ "last_run_ist": "2026-12-06 09:31",
  "send_day": "2026-12-07",
  "mode": "live",
  "state": "ready",
  "subject": "Connect Azure DevOps and Trello to Copilot",
  "kind": "news",
  "candidates": 53,
- "rounds": 6,
+ "rounds": 7,
  "swaps": 0
 }
