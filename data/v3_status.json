@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-07 08:24",
- "send_day": "2026-12-07",
+ "last_run_ist": "2026-12-07 18:59",
+ "send_day": "2026-12-08",
  "mode": "live",
  "state": "ready",
- "subject": "OpenAI and Anthropic find internet crypto flaws",
- "kind": "news",
- "candidates": 53,
- "rounds": 10,
- "swaps": 1
+ "subject": "Load only the CSV columns you need",
+ "kind": "evergreen",
+ "candidates": 13,
+ "rounds": 1,
+ "swaps": 0
 }
