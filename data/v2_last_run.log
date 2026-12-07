@@ -1,13 +1,6 @@
-2026-11-30 13:54:49 Curating the insight for Tue 01 Dec 2026
-2026-11-30 13:55:00 18 fresh candidates from the feeds
-2026-11-30 13:55:00   asking the model (9228 characters, about 2307 tokens)
-2026-11-30 13:56:41   gemini-3.8-flash: 503, waiting 30 s and trying again
-2026-11-30 13:57:15   model gemini-3.8-flash: 503 '{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
-2026-11-30 13:57:24   answered by gemini-4-hydrogen
-2026-11-30 13:57:24 Picked #5 [aws] AWS What's New: AWS Glue Data Catalog now supports built-in lineage for data and AI assets
-2026-11-30 13:57:24   asking the model (5563 characters, about 1390 tokens)
-2026-11-30 14:01:24   model gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)
-2026-11-30 14:01:28   gemini-4-hydrogen: 503, waiting 30 s and trying again
-2026-11-30 14:03:28   answered by gemini-4-hydrogen
-2026-11-30 14:03:28 Picked [aws/official] Check column dependencies and trace models in AWS Glue Data Catalog
-2026-11-30 14:03:28 HOLD is on (v2/HOLD): 2026-12-01 is saved to the v2 test page only, the team feed is not touched.
+2026-12-07 13:44:16 Curating the insight for Tue 08 Dec 2026
+2026-12-07 13:44:28 10 fresh candidates from the feeds
+2026-12-07 13:44:28   asking the model (6471 characters, about 1617 tokens)
+2026-12-07 13:48:29   model gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)
+2026-12-07 13:48:34   answered by gemini-4-hydrogen
+2026-12-07 13:48:34 Skipped the day: SKIP: None of the items meet the criteria—all press items are pure news or speculation without an actionable tip, and all community items lack corroboration from another source in the list.
