@@ -1,6 +1,7 @@
-2026-12-07 13:44:16 Curating the insight for Tue 08 Dec 2026
-2026-12-07 13:44:28 10 fresh candidates from the feeds
-2026-12-07 13:44:28   asking the model (6471 characters, about 1617 tokens)
-2026-12-07 13:48:29   model gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)
-2026-12-07 13:48:34   answered by gemini-4-hydrogen
-2026-12-07 13:48:34 Skipped the day: SKIP: None of the items meet the criteria—all press items are pure news or speculation without an actionable tip, and all community items lack corroboration from another source in the list.
+2026-12-07 15:22:37 Curating the insight for Tue 08 Dec 2026
+2026-12-07 15:22:48 12 fresh candidates from the feeds
+2026-12-07 15:22:48   asking the model (7159 characters, about 1789 tokens)
+2026-12-07 15:22:50   gemini-3.8-flash: 503, waiting 30 s and trying again
+2026-12-07 15:27:20   model gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)
+2026-12-07 15:27:36   answered by gemini-4-hydrogen
+2026-12-07 15:27:36 Skipped the day: SKIP: No item is both an actionable work tip and from an official or multi-source story (the only multi-source story is general NSA/crypto policy news, and the practical items are single community posts).
