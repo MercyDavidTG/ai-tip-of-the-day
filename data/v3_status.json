@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-07 03:00",
+ "last_run_ist": "2026-12-07 08:24",
  "send_day": "2026-12-07",
  "mode": "live",
  "state": "ready",
  "subject": "OpenAI and Anthropic find internet crypto flaws",
  "kind": "news",
  "candidates": 53,
- "rounds": 9,
+ "rounds": 10,
  "swaps": 1
 }

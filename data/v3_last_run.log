@@ -1,8 +1,4 @@
-2026-12-07 03:00:31 Send day Mon 07 Dec (LIVE): 53 candidates, 7 new since last run, current: [news] Connect Azure DevOps and Trello to Copilot
-2026-12-07 03:00:31   asking the model (16821 characters)
-2026-12-07 03:00:32   answered by gemini-3.5-flash-lite
-2026-12-07 03:00:32   picked [frontier/security] OpenAI News: Joint statement from OpenAI and Anthropic on recent advances in cryptography
-2026-12-07 03:00:33   asking the model (14742 characters)
-2026-12-07 03:00:34   answered by gemini-3.5-flash-lite
-2026-12-07 03:00:34 Swapped the insight for a better one: OpenAI and Anthropic find internet crypto flaws
-2026-12-07 03:00:34 Published #6 [news/security] OpenAI and Anthropic find internet crypto flaws | Insights #6 (42 words, riddle: Prompt injection) to the TEAM feed
+2026-12-07 08:24:21 Send day Mon 07 Dec (LIVE): 53 candidates, 2 new since last run, current: [news] OpenAI and Anthropic find internet crypto flaws
+2026-12-07 08:24:21   asking the model (16798 characters)
+2026-12-07 08:24:22   answered by gemini-3.5-flash-lite
+2026-12-07 08:24:22   pick: keeping the current insight

@@ -32,6 +32,7 @@
   "https://simonwillison.net/2026/Dec/5/datasette-llm/",
   "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
   "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+  "https://simonwillison.net/2026/Dec/6/datasette-apps/",
   "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
   "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
   "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
@@ -49,6 +50,7 @@
   "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
   "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
   "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+  "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
   "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
   "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
   "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
@@ -100,7 +102,7 @@
   "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
   "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
  ],
- "rounds": 9,
+ "rounds": 10,
  "swaps": 1,
  "last_failed": false
 }
