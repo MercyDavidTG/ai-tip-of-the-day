@@ -1,7 +1,9 @@
-2026-12-08 08:42:16 Send day Tue 08 Dec (LIVE): 50 candidates, 43 new since last run, current: [evergreen] Load only the CSV columns you need
-2026-12-08 08:42:16   asking the model (16886 characters)
-2026-12-08 08:42:17   answered by gemini-3.5-flash-lite
-2026-12-08 08:42:17   picked [open/ml] Simon Willison: A web app for running live transcription through Cohere Transcribe 2
-2026-12-08 08:42:18   asking the model (11813 characters)
-2026-12-08 08:42:19   answered by gemini-3.5-flash-lite
-2026-12-08 08:42:19 Published #7 [news/ml] Cohere Transcribe 2 tops open models | Insights #7 (54 words, riddle: Fine-tuning) to the TEAM feed
+2026-12-08 19:59:16 Send day Wed 09 Dec (LIVE): 23 candidates, 23 new since last run, no mail yet
+2026-12-08 19:59:16   asking the model (9653 characters)
+2026-12-08 20:00:31   gemini-3.8-flash: 503, waiting 20 s
+2026-12-08 20:00:52   gemini-4-hydrogen: 503, waiting 20 s
+2026-12-08 20:01:21   answered by gemini-3.6-flash
+2026-12-08 20:01:21   picked [docker/dev] Docker Blog: How to Use Docker Sandboxes with Aider
+2026-12-08 20:01:21   asking the model (16155 characters)
+2026-12-08 20:01:33   answered by gemini-3.6-flash
+2026-12-08 20:01:33 Published #8 [news/dev] Stop AI agents from writing hidden Git hooks | Insights #8 (64 words, riddle: Git) to the TEAM feed

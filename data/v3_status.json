@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-08 08:42",
- "send_day": "2026-12-08",
+ "last_run_ist": "2026-12-08 19:59",
+ "send_day": "2026-12-09",
  "mode": "live",
  "state": "ready",
- "subject": "Cohere Transcribe 2 tops open models",
+ "subject": "Stop AI agents from writing hidden Git hooks",
  "kind": "news",
- "candidates": 50,
- "rounds": 2,
+ "candidates": 23,
+ "rounds": 1,
  "swaps": 0
 }

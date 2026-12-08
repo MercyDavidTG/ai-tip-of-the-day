@@ -326,6 +326,43 @@
     "a": "Fine-tuning",
     "why": "It changes behaviour and style. For new facts, retrieval (RAG) is usually cheaper and easier to update."
    }
+  },
+  {
+   "subject": "Stop AI agents from writing hidden Git hooks",
+   "preheader": "Use Docker sandboxes with clone mode to isolate API keys and code writes.",
+   "context": "Isolating AI pair programmers in sandboxes protects your host repository from unauthorized changes and hidden code.",
+   "steps": [
+    "Create a sandbox with `--clone` using the `docker.io/sbx/shell-credentials` kit.",
+    "Store your API key outside the sandbox using `sbx secret set`.",
+    "Retrieve generated commits for host review using `git fetch`."
+   ],
+   "takeaways": [
+    "Prevents hidden Git hooks on your machine.",
+    "Improves credential security by isolating API keys.",
+    "Saves manual repository cleanup effort."
+   ],
+   "lane": "docker",
+   "topic": "dev",
+   "trust": "official",
+   "sources": [
+    [
+     "Docker Blog",
+     "https://www.docker.com/blog/docker-sandboxes-aider/"
+    ]
+   ],
+   "kind": "news",
+   "date": "2026-12-09",
+   "no": 8,
+   "live": true,
+   "riddle": {
+    "topics": [
+     "dev"
+    ],
+    "q": "I remember every change you ever made and can take you back to any moment, but I am happiest when you commit. What am I?",
+    "hint": "Three letters",
+    "a": "Git",
+    "why": "Every commit is a save point you can return to."
+   }
   }
  ]
 }
