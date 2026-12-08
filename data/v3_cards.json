@@ -282,41 +282,49 @@
    }
   },
   {
-   "lane": "data",
-   "topic": "python",
-   "trust": "official",
-   "subject": "Load only the CSV columns you need",
-   "preheader": "Two arguments to read_csv that make big files load faster.",
-   "context": "Most notebooks load every column of a big CSV, then use five of them.",
-   "sources": [
-    [
-     "pandas docs: read_csv",
-     "https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html"
-    ]
-   ],
+   "subject": "Cohere Transcribe 2 tops open models",
+   "preheader": "New speech-to-text models bring top-tier accuracy and live transcription.",
+   "context": "Cohere released Transcribe 2 and Transcribe 2 Nano, offering top open-weight speech recognition with word-level timestamps.",
    "steps": [
-    "List the columns you actually use",
-    "Add them as `usecols=[...]`",
-    "Add `dtype={...}` for ids and codes that should stay text"
+    "Clone `simonw/cohere-transcribe-ui` to your local machine.",
+    "Upload audio or record from a microphone.",
+    "Run live transcription against either model."
    ],
    "takeaways": [
-    "Loads big files much faster.",
-    "Uses far less memory.",
-    "Keeps ids with leading zeros intact."
+    "Prevents high error rates in speech tasks.",
+    "Improves live transcription and multilingual support.",
+    "Saves manual effort using open weights."
    ],
-   "evergreen_id": "pandas-read-csv-usecols",
-   "kind": "evergreen",
+   "lane": "open",
+   "topic": "ml",
+   "trust": "reported",
+   "sources": [
+    [
+     "Simon Willison",
+     "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+    ],
+    [
+     "The Decoder",
+     "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/"
+    ],
+    [
+     "TechCrunch AI",
+     "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+    ]
+   ],
+   "kind": "news",
    "date": "2026-12-08",
    "no": 7,
    "live": true,
    "riddle": {
     "topics": [
-     "python"
+     "ai",
+     "ml"
     ],
-    "q": "In Python, what does 0.1 + 0.2 == 0.3 return?",
-    "hint": "Decimals are stored in binary",
-    "a": "False",
-    "why": "0.1 + 0.2 is 0.30000000000000004 in floating point. Compare with math.isclose()."
+    "q": "I take a big general model and train it a little more on your own examples. What am I?",
+    "hint": "Fine-...",
+    "a": "Fine-tuning",
+    "why": "It changes behaviour and style. For new facts, retrieval (RAG) is usually cheaper and easier to update."
    }
   }
  ]

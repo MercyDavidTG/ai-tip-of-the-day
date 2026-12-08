@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-07 18:59",
+ "last_run_ist": "2026-12-08 08:42",
  "send_day": "2026-12-08",
  "mode": "live",
  "state": "ready",
- "subject": "Load only the CSV columns you need",
- "kind": "evergreen",
- "candidates": 13,
- "rounds": 1,
+ "subject": "Cohere Transcribe 2 tops open models",
+ "kind": "news",
+ "candidates": 50,
+ "rounds": 2,
  "swaps": 0
 }
