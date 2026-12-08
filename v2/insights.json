@@ -748,6 +748,53 @@
           "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/"
         ]
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "lane": "open",
+      "trust": "reported",
+      "read_min": 2,
+      "headline": "Run open-weight speech transcription with word timestamps via Cohere Transcribe 2",
+      "buzz": "You can now transcribe audio across 14 languages using Cohere's Apache 2.0 open-weight models, `cohere-transcribe-2.0` (2B, 4.32GB) and `cohere-transcribe-2.0-nano` (450M, 933MB), released 7 Dec. Both add built-in word-level timestamps, automatic language detection, and verbatim or clean modes. `cohere-transcribe-2.0` leads open models on the Hugging Face Open ASR Leaderboard with 4.39% English WER.",
+      "stats": [
+        [
+          "4.39% WER",
+          "English Open ASR open-model best"
+        ],
+        [
+          "450M / 933MB",
+          "Transcribe 2 Nano size"
+        ],
+        [
+          "14 languages",
+          "Built-in detection and timestamps"
+        ],
+        [
+          "Apache 2.0",
+          "Open weights on Hugging Face"
+        ]
+      ],
+      "why": "You can run accurate ASR on-device, in your own cloud, or on `vLLM` under Apache 2.0. The 933MB `cohere-transcribe-2.0-nano` model achieves 5.22% English WER, beating leading commercial APIs, while built-in word timestamps, language detection, and verbatim or clean modes simplify downstream ML pipelines.",
+      "try": "Test `cohere-transcribe-2.0` on a sample audio file in Cohere's Hugging Face Space, or pull the weights from Hugging Face to run locally. To test live microphone capture or compare both models side by side, check out `simonw/cohere-transcribe-ui` and upload an audio clip or record from your mic.",
+      "watch": [
+        "Live transcription is not supported natively by the models; `simonw/cohere-transcribe-ui` simulates it by detecting pauses and re-processing growing audio clips up to a 20-second cap, so early words may change.",
+        "The models are trained on 14 languages across Europe, APAC, and MENA, and Arabic WER remains higher (19.96% for `cohere-transcribe-2.0`, 22.29% for `cohere-transcribe-2.0-nano`)."
+      ],
+      "also": "You can also access both models through the Cohere API, Cohere Model Vault, or dictation apps including Superwhisper, Handy, and Spokenly.",
+      "sources": [
+        [
+          "Simon Willison",
+          "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+        ],
+        [
+          "The Decoder",
+          "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/"
+        ],
+        [
+          "Hacker News front page (300+ points)",
+          "https://cohere.com/blog/transcribe-2"
+        ]
+      ]
     }
   ]
 }

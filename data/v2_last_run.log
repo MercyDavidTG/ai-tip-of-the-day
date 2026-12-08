@@ -1,7 +1,14 @@
-2026-12-07 15:22:37 Curating the insight for Tue 08 Dec 2026
-2026-12-07 15:22:48 12 fresh candidates from the feeds
-2026-12-07 15:22:48   asking the model (7159 characters, about 1789 tokens)
-2026-12-07 15:22:50   gemini-3.8-flash: 503, waiting 30 s and trying again
-2026-12-07 15:27:20   model gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)
-2026-12-07 15:27:36   answered by gemini-4-hydrogen
-2026-12-07 15:27:36 Skipped the day: SKIP: No item is both an actionable work tip and from an official or multi-source story (the only multi-source story is general NSA/crypto policy news, and the practical items are single community posts).
+2026-12-08 16:26:30 Curating the insight for Wed 09 Dec 2026
+2026-12-08 16:26:40 32 fresh candidates from the feeds
+2026-12-08 16:26:40   asking the model (13231 characters, about 3307 tokens)
+2026-12-08 16:26:52   gemini-3.8-flash: 503, waiting 30 s and trying again
+2026-12-08 16:27:30   model gemini-3.8-flash: 503 '{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
+2026-12-08 16:30:18   gemini-4-hydrogen: 503, waiting 30 s and trying again
+2026-12-08 16:31:48   answered by gemini-4-hydrogen
+2026-12-08 16:31:48 Picked #28 [open] Simon Willison: A web app for running live transcription through Cohere Transcribe 2
+2026-12-08 16:31:50   asking the model (18067 characters, about 4516 tokens)
+2026-12-08 16:32:18   gemini-3.8-flash: 503, waiting 30 s and trying again
+2026-12-08 16:32:51   model gemini-3.8-flash: 503 '{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
+2026-12-08 16:33:09   answered by gemini-4-hydrogen
+2026-12-08 16:33:10 Picked [open/reported] Run open-weight speech transcription with word timestamps via Cohere Transcribe 2
+2026-12-08 16:33:10 HOLD is on (v2/HOLD): 2026-12-09 is saved to the v2 test page only, the team feed is not touched.
