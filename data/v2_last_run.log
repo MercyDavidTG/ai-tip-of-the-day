@@ -1,14 +1,9 @@
-2026-12-08 16:26:30 Curating the insight for Wed 09 Dec 2026
-2026-12-08 16:26:40 32 fresh candidates from the feeds
-2026-12-08 16:26:40   asking the model (13231 characters, about 3307 tokens)
-2026-12-08 16:26:52   gemini-3.8-flash: 503, waiting 30 s and trying again
-2026-12-08 16:27:30   model gemini-3.8-flash: 503 '{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
-2026-12-08 16:30:18   gemini-4-hydrogen: 503, waiting 30 s and trying again
-2026-12-08 16:31:48   answered by gemini-4-hydrogen
-2026-12-08 16:31:48 Picked #28 [open] Simon Willison: A web app for running live transcription through Cohere Transcribe 2
-2026-12-08 16:31:50   asking the model (18067 characters, about 4516 tokens)
-2026-12-08 16:32:18   gemini-3.8-flash: 503, waiting 30 s and trying again
-2026-12-08 16:32:51   model gemini-3.8-flash: 503 '{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
-2026-12-08 16:33:09   answered by gemini-4-hydrogen
-2026-12-08 16:33:10 Picked [open/reported] Run open-weight speech transcription with word timestamps via Cohere Transcribe 2
-2026-12-08 16:33:10 HOLD is on (v2/HOLD): 2026-12-09 is saved to the v2 test page only, the team feed is not touched.
+2026-12-09 16:54:29 Curating the insight for Thu 10 Dec 2026
+2026-12-09 16:54:42 48 fresh candidates from the feeds
+2026-12-09 16:54:42   asking the model (17782 characters, about 4445 tokens)
+2026-12-09 16:55:06   answered by gemini-3.8-flash
+2026-12-09 16:55:06 Picked #20 [agents] AWS Machine Learning Blog: Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime
+2026-12-09 16:55:06   asking the model (22329 characters, about 5582 tokens)
+2026-12-09 16:57:03   answered by gemini-3.8-flash
+2026-12-09 16:57:03 Picked [agents/official] Isolate Bedrock AI agents inside sandboxed microVMs using the AgentCore CLI
+2026-12-09 16:57:03 HOLD is on (v2/HOLD): 2026-12-10 is saved to the v2 test page only, the team feed is not touched.

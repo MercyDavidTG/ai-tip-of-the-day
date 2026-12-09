@@ -795,6 +795,44 @@
           "https://cohere.com/blog/transcribe-2"
         ]
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "agents",
+      "trust": "official",
+      "read_min": 2,
+      "headline": "Isolate Bedrock AI agents inside sandboxed microVMs using the AgentCore CLI",
+      "buzz": "You can now deploy agents inside an isolated Strands Box microVM using the AgentCore CLI. Box enforces fine-grained Dogwood policies for file, command, and HTTP access, while the AgentCore gateway injects credentials outside the microVM so your agent never holds tool secrets.",
+      "stats": [
+        [
+          "1.5.0 or later",
+          "AgentCore CLI version"
+        ],
+        [
+          "0.3.3 or later",
+          "Strands Box CLI version"
+        ],
+        [
+          "~$88 / month",
+          "Private VPC container template cost"
+        ],
+        [
+          "Up to 8 hours",
+          "Interface retention before VPC delete"
+        ]
+      ],
+      "why": "Agents can execute shell commands and call APIs, making them risky. Layered isolation keeps secrets outside the microVM, restricts egress, and lets you test identical Dogwood governance policies locally with `agentcore dev` before deploying to Bedrock AgentCore runtime.",
+      "try": "Install the CLI with `npm install -g @aws/agentcore`. Scaffold an isolated agent using `agentcore create --name cliDemo --template agent-python-strands-box-container --containment private-vpc`, then run `agentcore dev` to test your agent locally in a Box container under production-ready policy rules.",
+      "watch": [
+        "Private VPCs cost about $88 monthly for containers ($58 for code zip agents), and AgentCore can hold network interfaces for up to 8 hours before VPC cleanup completes.",
+        "The Box installer enables usage telemetry by default; run `box telemetry off` to opt out."
+      ],
+      "sources": [
+        [
+          "AWS Machine Learning Blog",
+          "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/"
+        ]
+      ]
     }
   ]
 }
