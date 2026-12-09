@@ -1,9 +1,5 @@
-2026-12-08 19:59:16 Send day Wed 09 Dec (LIVE): 23 candidates, 23 new since last run, no mail yet
-2026-12-08 19:59:16   asking the model (9653 characters)
-2026-12-08 20:00:31   gemini-3.8-flash: 503, waiting 20 s
-2026-12-08 20:00:52   gemini-4-hydrogen: 503, waiting 20 s
-2026-12-08 20:01:21   answered by gemini-3.6-flash
-2026-12-08 20:01:21   picked [docker/dev] Docker Blog: How to Use Docker Sandboxes with Aider
-2026-12-08 20:01:21   asking the model (16155 characters)
-2026-12-08 20:01:33   answered by gemini-3.6-flash
-2026-12-08 20:01:33 Published #8 [news/dev] Stop AI agents from writing hidden Git hooks | Insights #8 (64 words, riddle: Git) to the TEAM feed
+2026-12-09 06:29:56 Send day Wed 09 Dec (LIVE): 60 candidates, 48 new since last run, current: [news] Stop AI agents from writing hidden Git hooks
+2026-12-09 06:29:56   asking the model (19651 characters)
+2026-12-09 06:29:59   gemini-3.6-flash: 503, waiting 20 s
+2026-12-09 06:32:17   answered by gemini-3.8-flash
+2026-12-09 06:32:17   pick: keeping the current insight

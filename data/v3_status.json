@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-08 19:59",
+ "last_run_ist": "2026-12-09 06:29",
  "send_day": "2026-12-09",
  "mode": "live",
  "state": "ready",
  "subject": "Stop AI agents from writing hidden Git hooks",
  "kind": "news",
- "candidates": 23,
- "rounds": 1,
+ "candidates": 60,
+ "rounds": 2,
  "swaps": 0
 }
