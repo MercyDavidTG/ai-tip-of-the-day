@@ -400,6 +400,43 @@
     "a": "A token",
     "why": "Models read, limit and price text in tokens; in English a token is often about three quarters of a word."
    }
+  },
+  {
+   "subject": "Edit Office files without leaving GitHub Copilot",
+   "preheader": "Create presentations, analyze data, and collaborate in real time on canvas.",
+   "context": "You can now edit Word, Excel, and PowerPoint files directly inside the GitHub Copilot app.",
+   "steps": [
+    "Sign in with your Microsoft account in the app.",
+    "Provide Copilot a OneDrive link to an existing file.",
+    "Edit files directly on the canvas alongside your conversation."
+   ],
+   "takeaways": [
+    "Prevents switching between code and Office tools.",
+    "Improves real-time collaboration on shared files.",
+    "Saves time creating documents and analyzing data."
+   ],
+   "lane": "plans",
+   "topic": "ai",
+   "trust": "official",
+   "sources": [
+    [
+     "GitHub Changelog",
+     "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/"
+    ]
+   ],
+   "kind": "news",
+   "date": "2026-12-11",
+   "no": 10,
+   "live": true,
+   "riddle": {
+    "topics": [
+     "ai"
+    ],
+    "q": "I am a model's short-term memory. Go past my limit and the start of your conversation drops out. What am I?",
+    "hint": "Measured in tokens",
+    "a": "The context window",
+    "why": "Everything the model can see at once. Very long chats or files beyond it get cut, so summarise or split them."
+   }
   }
  ]
 }

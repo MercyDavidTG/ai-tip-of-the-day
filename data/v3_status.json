@@ -1,8 +1,11 @@
 {
- "last_run_ist": "2026-12-10 09:40",
- "send_day": "2026-12-10",
+ "last_run_ist": "2026-12-11 01:13",
+ "send_day": "2026-12-11",
  "mode": "live",
- "state": "frozen",
- "subject": "Keep API tokens safe when deploying AI agents",
- "kind": "news"
+ "state": "ready",
+ "subject": "Edit Office files without leaving GitHub Copilot",
+ "kind": "news",
+ "candidates": 60,
+ "rounds": 1,
+ "swaps": 0
 }
