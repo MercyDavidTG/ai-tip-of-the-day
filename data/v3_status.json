@@ -1,11 +1,8 @@
 {
- "last_run_ist": "2026-12-09 18:18",
+ "last_run_ist": "2026-12-10 09:40",
  "send_day": "2026-12-10",
  "mode": "live",
- "state": "ready",
+ "state": "frozen",
  "subject": "Keep API tokens safe when deploying AI agents",
- "kind": "news",
- "candidates": 36,
- "rounds": 1,
- "swaps": 0
+ "kind": "news"
 }
