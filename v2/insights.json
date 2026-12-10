@@ -833,6 +833,39 @@
           "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/"
         ]
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "lane": "agents",
+      "trust": "official",
+      "read_min": 2,
+      "headline": "Filter GitHub Copilot code review comments by severity on your repositories",
+      "buzz": "You can now filter which comment severities GitHub Copilot code review posts on pull requests using a repository setting. Choose to display medium and high comments, or high severity only. This leaves out minor suggestions without turning off Copilot code review.",
+      "stats": [
+        [
+          "09 Dec",
+          "GA release date"
+        ],
+        [
+          "3 choices",
+          "Severity filter options"
+        ],
+        [
+          "Admin",
+          "Required repository access level"
+        ]
+      ],
+      "why": "Minor suggestions can make it hard to spot higher-priority feedback during pull request reviews. Filtering severity levels keeps your team focused on critical code feedback while retaining automated review support.",
+      "try": "Open your repository settings on github.com, select `Copilot`, then select `Code review`. If you have administrator access, change the filter from `Show all comments` to `Show medium and high` or `Show high only`.",
+      "watch": [
+        "Changing this severity filter requires administrator access to the repository."
+      ],
+      "sources": [
+        [
+          "GitHub Changelog",
+          "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/"
+        ]
+      ]
     }
   ]
 }
