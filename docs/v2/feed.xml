@@ -2,45 +2,45 @@
 <rss version="2.0"><channel>
 <title>Insights of the Day v2</title><link>https://mercydavidtg.github.io/ai-tip-of-the-day/v2/</link><description>One curated insight a day</description>
 <item>
-<title>Agents · Filter GitHub Copilot code review comments by severity on your repositories</title>
-<link>https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/</link>
-<guid isPermaLink="false">tip-2026-12-11</guid>
-<pubDate>Thu, 10 Dec 2026 14:32:51 +0000</pubDate>
-<description><![CDATA[<!-- tip-2026-12-11 -->
+<title>ML and data science · Query historical Apache Iceberg table snapshots directly in Amazon Redshift</title>
+<link>https://aws.amazon.com/blogs/big-data/time-travel-for-apache-iceberg-tables-in-amazon-redshift/</link>
+<guid isPermaLink="false">tip-2026-12-14</guid>
+<pubDate>Fri, 11 Dec 2026 06:39:37 +0000</pubDate>
+<description><![CDATA[<!-- tip-2026-12-14 -->
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Agents · Filter GitHub Copilot code review comments by severity on your repositories</title></head>
+<title>ML and data science · Query historical Apache Iceberg table snapshots directly in Amazon Redshift</title></head>
 <body style="margin:0;padding:0;background:#EEF1F6;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#EEF1F6"><tr><td align="center" style="padding:20px 10px;">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#FFFFFF" style="width:600px;max-width:600px;background:#FFFFFF;font-family:'Segoe UI',Arial,sans-serif;color:#101828;border:1px solid #DCE2EC;">
 <tr><td bgcolor="#101828" style="background:#101828;padding:14px 28px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
 <td style="font-size:12px;letter-spacing:2px;font-weight:bold;color:#FFFFFF;font-family:Consolas,'Courier New',monospace;">INSIGHTS OF THE DAY</td>
-<td align="right" style="font-size:12px;color:#B8C2D6;font-family:Consolas,'Courier New',monospace;">Fri 11 Dec 2026 &nbsp;·&nbsp; 2 min read</td>
+<td align="right" style="font-size:12px;color:#B8C2D6;font-family:Consolas,'Courier New',monospace;">Mon 14 Dec 2026 &nbsp;·&nbsp; 2 min read</td>
 </tr></table></td></tr>
 <tr><td style="padding:18px 28px 0;">
-<span style="display:inline-block;font-size:12px;font-weight:bold;color:#2E4BE0;background:#E6EBFF;padding:3px 10px;border-radius:10px;">Agents</span>
+<span style="display:inline-block;font-size:12px;font-weight:bold;color:#17693B;background:#E3F4EA;padding:3px 10px;border-radius:10px;">ML and data science</span>
 &nbsp;<span style="display:inline-block;font-size:12px;color:#17693B;background:#E3F4EA;padding:3px 10px;border-radius:10px;">Official source</span>
 </td></tr>
-<tr><td style="padding:12px 28px 0;font-size:22px;line-height:1.25;font-weight:bold;color:#101828;">Filter GitHub Copilot code review comments by severity on your repositories</td></tr>
-<tr><td style="padding:8px 28px 0;font-size:14.5px;line-height:1.55;color:#27324A;">You can now filter which comment severities GitHub Copilot code review posts on pull requests using a repository setting. Choose to display medium and high comments, or high severity only. This leaves out minor suggestions without turning off Copilot code review.</td></tr>
-<tr><td style="padding:12px 28px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td valign="top" style="padding:0 8px 8px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="#F3F5F9" style="padding:6px 10px;background:#F3F5F9;"><div style="font-size:16px;font-weight:bold;color:#101828;line-height:1.2;white-space:nowrap;">09 Dec</div><div style="font-size:11.5px;color:#5B6578;line-height:1.3;white-space:nowrap;">GA release date</div></td></tr></table></td><td valign="top" style="padding:0 8px 8px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="#F3F5F9" style="padding:6px 10px;background:#F3F5F9;"><div style="font-size:16px;font-weight:bold;color:#101828;line-height:1.2;white-space:nowrap;">3 choices</div><div style="font-size:11.5px;color:#5B6578;line-height:1.3;white-space:nowrap;">Severity filter options</div></td></tr></table></td><td valign="top" style="padding:0 8px 8px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="#F3F5F9" style="padding:6px 10px;background:#F3F5F9;"><div style="font-size:16px;font-weight:bold;color:#101828;line-height:1.2;white-space:nowrap;">Admin</div><div style="font-size:11.5px;color:#5B6578;line-height:1.3;white-space:nowrap;">Required repository access level</div></td></tr></table></td></tr></table></td></tr>
+<tr><td style="padding:12px 28px 0;font-size:22px;line-height:1.25;font-weight:bold;color:#101828;">Query historical Apache Iceberg table snapshots directly in Amazon Redshift</td></tr>
+<tr><td style="padding:8px 28px 0;font-size:14.5px;line-height:1.55;color:#27324A;">Amazon Redshift now supports querying historical data in Apache Iceberg tables using the <code style="font-family:Consolas,\'Courier New\',monospace;font-size:13px;background:#E9EEF7;color:#1F2A44;padding:1px 5px;">AS OF TIMESTAMP</code> clause. Redshift evaluates the timestamp and reads the snapshot that was current at that time without needing versioned rows or scheduled table copies.</td></tr>
+<tr><td style="padding:12px 28px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td valign="top" style="padding:0 8px 8px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="#F3F5F9" style="padding:6px 10px;background:#F3F5F9;"><div style="font-size:16px;font-weight:bold;color:#101828;line-height:1.2;white-space:nowrap;">Patch 207</div><div style="font-size:11.5px;color:#5B6578;line-height:1.3;white-space:nowrap;">Minimum Redshift release version</div></td></tr></table></td><td valign="top" style="padding:0 8px 8px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="#F3F5F9" style="padding:6px 10px;background:#F3F5F9;"><div style="font-size:16px;font-weight:bold;color:#101828;line-height:1.2;white-space:nowrap;">11 Dec</div><div style="font-size:11.5px;color:#5B6578;line-height:1.3;white-space:nowrap;">AWS blog post date</div></td></tr></table></td><td valign="top" style="padding:0 8px 8px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="#F3F5F9" style="padding:6px 10px;background:#F3F5F9;"><div style="font-size:16px;font-weight:bold;color:#101828;line-height:1.2;white-space:nowrap;">AS OF TIMESTAMP</div><div style="font-size:11.5px;color:#5B6578;line-height:1.3;white-space:nowrap;">SQL clause for Iceberg time travel</div></td></tr></table></td></tr></table></td></tr>
 
 <tr><td style="padding:12px 28px 0;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-<td style="border-left:3px solid #2E4BE0;padding:2px 0 2px 14px;font-size:14px;line-height:1.5;color:#27324A;">
-<div style="font-size:11px;letter-spacing:1px;font-weight:bold;color:#2E4BE0;font-family:Consolas,'Courier New',monospace;">WHY IT MATTERS TO YOU</div>Minor suggestions can make it hard to spot higher-priority feedback during pull request reviews. Filtering severity levels keeps your team focused on critical code feedback while retaining automated review support.</td>
+<td style="border-left:3px solid #17693B;padding:2px 0 2px 14px;font-size:14px;line-height:1.5;color:#27324A;">
+<div style="font-size:11px;letter-spacing:1px;font-weight:bold;color:#17693B;font-family:Consolas,'Courier New',monospace;">WHY IT MATTERS TO YOU</div>Reconstructing historical table states is critical for ML training reproducibility, audit trails, and recovering from bad pipeline writes. You can now run time travel queries directly in Redshift without maintaining extra query paths in Amazon Athena.</td>
 </tr></table></td></tr>
 <tr><td style="padding:10px 28px 0;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
 <td bgcolor="#F0F4FF" style="background:#F0F4FF;padding:10px 14px;font-size:14px;line-height:1.5;color:#27324A;">
-<div style="font-size:11px;letter-spacing:1px;font-weight:bold;color:#2E4BE0;font-family:Consolas,'Courier New',monospace;">TRY IT IN 5 MINUTES</div>Open your repository settings on github.com, select <code style="font-family:Consolas,\'Courier New\',monospace;font-size:13px;background:#E9EEF7;color:#1F2A44;padding:1px 5px;">Copilot</code>, then select <code style="font-family:Consolas,\'Courier New\',monospace;font-size:13px;background:#E9EEF7;color:#1F2A44;padding:1px 5px;">Code review</code>. If you have administrator access, change the filter from <code style="font-family:Consolas,\'Courier New\',monospace;font-size:13px;background:#E9EEF7;color:#1F2A44;padding:1px 5px;">Show all comments</code> to <code style="font-family:Consolas,\'Courier New\',monospace;font-size:13px;background:#E9EEF7;color:#1F2A44;padding:1px 5px;">Show medium and high</code> or <code style="font-family:Consolas,\'Courier New\',monospace;font-size:13px;background:#E9EEF7;color:#1F2A44;padding:1px 5px;">Show high only</code>.</td>
+<div style="font-size:11px;letter-spacing:1px;font-weight:bold;color:#2E4BE0;font-family:Consolas,'Courier New',monospace;">TRY IT IN 5 MINUTES</div>Run a query in Redshift against an Iceberg table using a fixed timestamp or expression. For example, execute <code style="font-family:Consolas,\'Courier New\',monospace;font-size:13px;background:#E9EEF7;color:#1F2A44;padding:1px 5px;">SELECT * FROM iceberg_schema.orders AS OF TIMESTAMP '2026-11-01 00:00:00 UTC'</code> or <code style="font-family:Consolas,\'Courier New\',monospace;font-size:13px;background:#E9EEF7;color:#1F2A44;padding:1px 5px;">AS OF TIMESTAMP (SYSDATE - INTERVAL '1 day')</code>.</td>
 </tr></table></td></tr>
 
-<tr><td style="padding:10px 28px 0;font-size:13.5px;line-height:1.5;color:#27324A;"><div style="font-size:11px;letter-spacing:1px;font-weight:bold;color:#8A5F00;font-family:Consolas,'Courier New',monospace;">WATCH OUT</div><div style="padding-top:2px;">Changing this severity filter requires administrator access to the repository.</div></td></tr>
+<tr><td style="padding:10px 28px 0;font-size:13.5px;line-height:1.5;color:#27324A;"><div style="font-size:11px;letter-spacing:1px;font-weight:bold;color:#8A5F00;font-family:Consolas,'Courier New',monospace;">WATCH OUT</div><div style="padding-top:2px;">Queries return an error if the timestamp is in the future, earlier than the metadata snapshot-log, or if the snapshot has expired.</div></td></tr>
 
 <tr><td style="padding:10px 28px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-<td style="border-top:1px solid #DCE2EC;padding-top:10px;font-size:13.5px;line-height:1.6;color:#5B6578;">Read: <a href="https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/" style="color:#2E4BE0;text-decoration:none;font-weight:bold;">GitHub Changelog</a></td></tr></table></td></tr>
+<td style="border-top:1px solid #DCE2EC;padding-top:10px;font-size:13.5px;line-height:1.6;color:#5B6578;">Read: <a href="https://aws.amazon.com/blogs/big-data/time-travel-for-apache-iceberg-tables-in-amazon-redshift/" style="color:#2E4BE0;text-decoration:none;font-weight:bold;">AWS Big Data Blog</a></td></tr></table></td></tr>
 <tr><td style="padding:10px 28px 16px;font-size:11px;color:#8A94A8;">Curated from trusted public sources · one insight a day, skipped when nothing is worth your time · <a href="https://mercydavidtg.github.io/ai-tip-of-the-day/v2/" style="color:#8A94A8;">all past insights</a></td></tr>
 </table></td></tr></table></body></html>]]></description>
 </item>
