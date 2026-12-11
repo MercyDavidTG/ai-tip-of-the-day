@@ -437,6 +437,43 @@
     "a": "The context window",
     "why": "Everything the model can see at once. Very long chats or files beyond it get cut, so summarise or split them."
    }
+  },
+  {
+   "subject": "Chain Copilot tool calls programmatically",
+   "preheader": "Execute local JavaScript to loop, filter outputs, and lower token spend.",
+   "context": "GitHub Copilot can now write short programs to handle multi-step tasks locally instead of making repeated requests.",
+   "steps": [
+    "Enable `chat.copilot.programmaticToolCalling.enabled` in Visual Studio Code Settings.",
+    "Run `/settings programmaticToolCalling on` in GitHub Copilot CLI and restart.",
+    "Set `tools.programmaticToolCalling.enabled` to `true` in Copilot SDK session options."
+   ],
+   "takeaways": [
+    "Prevents noise in your context window.",
+    "Speeds up multi-step tasks.",
+    "Lowers token spend on predictable workflows."
+   ],
+   "lane": "agents",
+   "topic": "dev",
+   "trust": "official",
+   "sources": [
+    [
+     "GitHub Changelog",
+     "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+    ]
+   ],
+   "kind": "news",
+   "date": "2026-12-14",
+   "no": 11,
+   "live": true,
+   "riddle": {
+    "topics": [
+     "dev"
+    ],
+    "q": "Which Git command finds commits you thought you lost after a bad reset?",
+    "hint": "A log of where HEAD has been",
+    "a": "git reflog",
+    "why": "The reflog records every move of HEAD, so lost commits are usually one checkout away."
+   }
   }
  ]
 }

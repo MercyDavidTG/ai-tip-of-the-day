@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-11 01:13",
- "send_day": "2026-12-11",
+ "last_run_ist": "2026-12-11 15:22",
+ "send_day": "2026-12-14",
  "mode": "live",
  "state": "ready",
- "subject": "Edit Office files without leaving GitHub Copilot",
+ "subject": "Chain Copilot tool calls programmatically",
  "kind": "news",
- "candidates": 60,
+ "candidates": 32,
  "rounds": 1,
  "swaps": 0
 }
