@@ -1,8 +1,4 @@
-2026-12-11 15:22:50 Send day Mon 14 Dec (LIVE): 32 candidates, 32 new since last run, no mail yet
-2026-12-11 15:22:50   asking the model (12397 characters)
-2026-12-11 15:23:09   answered by gemini-3.6-flash
-2026-12-11 15:23:09   picked [agents/dev] GitHub Changelog: Programmatic tool calling in GitHub Copilot
-2026-12-11 15:23:09   asking the model (5137 characters)
-2026-12-11 15:23:19   gemini-3.6-flash: 503, waiting 20 s
-2026-12-11 15:24:19   answered by gemini-3.6-flash
-2026-12-11 15:24:19 Published #11 [news/dev] Chain Copilot tool calls programmatically | Insights #11 (59 words, riddle: git reflog) to the TEAM feed
+2026-12-12 08:54:11 Send day Mon 14 Dec (LIVE): 58 candidates, 37 new since last run, current: [news] Chain Copilot tool calls programmatically
+2026-12-12 08:54:11   asking the model (18923 characters)
+2026-12-12 08:54:17   answered by gemini-3.6-flash
+2026-12-12 08:54:17   pick: keeping the current insight

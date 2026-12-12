@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-11 15:22",
+ "last_run_ist": "2026-12-12 08:54",
  "send_day": "2026-12-14",
  "mode": "live",
  "state": "ready",
  "subject": "Chain Copilot tool calls programmatically",
  "kind": "news",
- "candidates": 32,
- "rounds": 1,
+ "candidates": 58,
+ "rounds": 2,
  "swaps": 0
 }
