@@ -899,6 +899,32 @@
           "https://aws.amazon.com/blogs/big-data/time-travel-for-apache-iceberg-tables-in-amazon-redshift/"
         ]
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "lane": "aws",
+      "trust": "official",
+      "read_min": 2,
+      "headline": "Explore Microsoft Fabric on-demand billing and Zero-provisioned F0 Capacity",
+      "buzz": "Microsoft Fabric announced on-demand billing and `Zero-provisioned (F0) Capacity (Preview)` on 13 Dec. The post outlines new capacity and billing updates for Microsoft Fabric.",
+      "stats": [
+        [
+          "13 Dec",
+          "Blog post date"
+        ],
+        [
+          "F0",
+          "Zero-provisioned capacity"
+        ]
+      ],
+      "why": "Tracking capacity features like zero-provisioned capacity helps teams evaluate resource and billing options across cloud platforms.",
+      "try": "Open the Microsoft Fabric Updates Blog post to review `Fabric on-demand billing and Zero-provisioned (F0) Capacity (Preview)`.",
+      "sources": [
+        [
+          "Microsoft Fabric Blog",
+          "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-on-demand-billing-and-Zero-provisioned-F0-Capacity/ba-p/5377585"
+        ]
+      ]
     }
   ]
 }
