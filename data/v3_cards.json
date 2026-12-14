@@ -474,6 +474,44 @@
     "a": "git reflog",
     "why": "The reflog records every move of HEAD, so lost commits are usually one checkout away."
    }
+  },
+  {
+   "lane": "data",
+   "topic": "python",
+   "trust": "official",
+   "subject": "Load only the CSV columns you need",
+   "preheader": "Two arguments to read_csv that make big files load faster.",
+   "context": "Most notebooks load every column of a big CSV, then use five of them.",
+   "sources": [
+    [
+     "pandas docs: read_csv",
+     "https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html"
+    ]
+   ],
+   "steps": [
+    "List the columns you actually use",
+    "Add them as `usecols=[...]`",
+    "Add `dtype={...}` for ids and codes that should stay text"
+   ],
+   "takeaways": [
+    "Loads big files much faster.",
+    "Uses far less memory.",
+    "Keeps ids with leading zeros intact."
+   ],
+   "evergreen_id": "pandas-read-csv-usecols",
+   "kind": "evergreen",
+   "date": "2026-12-15",
+   "no": 12,
+   "live": true,
+   "riddle": {
+    "topics": [
+     "python"
+    ],
+    "q": "In Python, what does 0.1 + 0.2 == 0.3 return?",
+    "hint": "Decimals are stored in binary",
+    "a": "False",
+    "why": "0.1 + 0.2 is 0.30000000000000004 in floating point. Compare with math.isclose()."
+   }
   }
  ]
 }

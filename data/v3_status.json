@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-14 05:19",
- "send_day": "2026-12-14",
+ "last_run_ist": "2026-12-14 19:38",
+ "send_day": "2026-12-15",
  "mode": "live",
  "state": "ready",
- "subject": "Chain Copilot tool calls programmatically",
- "kind": "news",
- "candidates": 59,
- "rounds": 5,
+ "subject": "Load only the CSV columns you need",
+ "kind": "evergreen",
+ "candidates": 11,
+ "rounds": 1,
  "swaps": 0
 }

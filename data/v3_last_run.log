@@ -1,4 +1,6 @@
-2026-12-14 05:19:42 Send day Mon 14 Dec (LIVE): 59 candidates, 13 new since last run, current: [news] Chain Copilot tool calls programmatically
-2026-12-14 05:19:42   asking the model (19039 characters)
-2026-12-14 05:19:51   answered by gemini-3.6-flash
-2026-12-14 05:19:51   pick: keeping the current insight
+2026-12-14 19:38:52 Send day Tue 15 Dec (LIVE): 11 candidates, 11 new since last run, no mail yet
+2026-12-14 19:38:52   asking the model (6523 characters)
+2026-12-14 19:42:38   answered by gemini-3.5-flash-lite
+2026-12-14 19:42:38   pick: SKIP: No eligible items meet the criteria for a technical, actionable insight without violating exclusion rules (e.g., billing, politics, hardware, si
+2026-12-14 19:42:38 No fresh insight ready - evergreen tip 'pandas-read-csv-usecols' is in place (later runs may replace it).
+2026-12-14 19:42:38 Published #12 [evergreen/python] Load only the CSV columns you need | Insights #12 (49 words, riddle: False) to the TEAM feed
