@@ -925,6 +925,48 @@
           "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-on-demand-billing-and-Zero-provisioned-F0-Capacity/ba-p/5377585"
         ]
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "lane": "agents",
+      "trust": "reported",
+      "read_min": 2,
+      "headline": "Control desktop software with real-time video using Skydive in ChatGPT for macOS",
+      "buzz": "OpenAI introduced Skydive on 14 Dec for the ChatGPT desktop app on macOS. It lets ChatGPT control your computer in real time using live desktop video streaming and voice or text input instead of screenshot loops.",
+      "stats": [
+        [
+          "17x",
+          "Faster in standard mode"
+        ],
+        [
+          "26x",
+          "Faster in Fastest mode"
+        ],
+        [
+          "2 min",
+          "Average OSWorld 2.1 task time"
+        ]
+      ],
+      "why": "Hands-free desktop control speeds up automated workflows across software tools. Real-time video streaming and on-screen annotations let you track and intercept model actions instantly.",
+      "try": "Update the ChatGPT desktop app on macOS. Launch Skydive from the app, macOS Dock, or keyboard shortcut. Issue voice or text commands to navigate your screen, and press `Escape` twice to end the session.",
+      "watch": [
+        "Usage draws from weekly limits, ranging from 5 hours per week on `Pro 100` to 2.7 hours on `Pro 500` in `Fastest` mode.",
+        "Currently available on macOS for `Business Premium` globally and `Pro` users outside the European Economic Area, Switzerland, and the UK."
+      ],
+      "sources": [
+        [
+          "The Decoder",
+          "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"
+        ],
+        [
+          "TechCrunch AI",
+          "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        ],
+        [
+          "The Verge AI",
+          "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        ]
+      ]
     }
   ]
 }
