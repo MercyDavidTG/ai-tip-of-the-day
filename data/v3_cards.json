@@ -512,6 +512,52 @@
     "a": "False",
     "why": "0.1 + 0.2 is 0.30000000000000004 in floating point. Compare with math.isclose()."
    }
+  },
+  {
+   "subject": "Control your Mac with new voice and video AI",
+   "preheader": "OpenAI's Skydive interface brings real-time computer use to the ChatGPT desktop app.",
+   "context": "OpenAI released Skydive, a speedier desktop interface that lets ChatGPT control your Mac using live video and voice instructions.",
+   "steps": [
+    "Open the ChatGPT desktop app on macOS.",
+    "Start Skydive using the app, Dock, or shortcut.",
+    "Speak or type instructions while watching your screen."
+   ],
+   "takeaways": [
+    "Prevents slow tasks with live video.",
+    "Improves desktop speed and response time.",
+    "Saves hours on complex workflows."
+   ],
+   "lane": "agents",
+   "topic": "ai",
+   "trust": "reported",
+   "sources": [
+    [
+     "The Verge AI",
+     "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    ],
+    [
+     "The Decoder",
+     "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"
+    ],
+    [
+     "TechCrunch AI",
+     "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    ]
+   ],
+   "kind": "news",
+   "date": "2026-12-16",
+   "no": 13,
+   "live": true,
+   "riddle": {
+    "topics": [
+     "ai",
+     "prompting"
+    ],
+    "q": "Turn me down and the model gives almost the same answer every time. Turn me up and it gets creative. What am I?",
+    "hint": "A setting, not a prompt",
+    "a": "Temperature",
+    "why": "It controls randomness. Keep it low for extraction and facts, higher for brainstorming."
+   }
   }
  ]
 }
