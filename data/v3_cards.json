@@ -558,6 +558,47 @@
     "a": "Temperature",
     "why": "It controls randomness. Keep it low for extraction and facts, higher for brainstorming."
    }
+  },
+  {
+   "subject": "Gemini computer use is now free on Mac",
+   "preheader": "Offload desktop tasks to Gemini without paying for a subscription.",
+   "context": "Google made background computer use free for Mac users in the macOS Gemini app.",
+   "steps": [
+    "Open the `macOS Gemini app` on your Mac.",
+    "Start `Computer Use` for background tasks.",
+    "Watch progress updates directly in your chat."
+   ],
+   "takeaways": [
+    "Prevents tedious and repetitive desktop tasks.",
+    "Improves background task management on Mac.",
+    "Saves time on manual chores."
+   ],
+   "lane": "frontier",
+   "topic": "ai",
+   "trust": "reported",
+   "sources": [
+    [
+     "The Verge AI",
+     "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+    ],
+    [
+     "The Decoder",
+     "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/"
+    ]
+   ],
+   "kind": "news",
+   "date": "2026-12-17",
+   "no": 14,
+   "live": true,
+   "riddle": {
+    "topics": [
+     "ai"
+    ],
+    "q": "I sound confident, I can quote a source that does not exist, and I am why you check AI answers. What am I?",
+    "hint": "A made-up answer",
+    "a": "A hallucination",
+    "why": "Models predict likely text, not verified facts. Ask for quotes from your own documents to catch it."
+   }
   }
  ]
 }
