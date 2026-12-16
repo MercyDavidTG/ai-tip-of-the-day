@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-16 21:32",
+ "last_run_ist": "2026-12-17 04:34",
  "send_day": "2026-12-17",
  "mode": "live",
  "state": "ready",
  "subject": "Gemini computer use is now free on Mac",
  "kind": "news",
- "candidates": 53,
- "rounds": 2,
+ "candidates": 60,
+ "rounds": 3,
  "swaps": 0
 }
