@@ -1,7 +1,8 @@
-2026-12-16 10:45:05 Send day Thu 17 Dec (LIVE): 34 candidates, 34 new since last run, no mail yet
-2026-12-16 10:45:05   asking the model (13302 characters)
-2026-12-16 10:45:06   answered by gemini-3.5-flash-lite
-2026-12-16 10:45:06   picked [frontier/ai] The Verge AI: Gemini’s computer use is now free on Mac
-2026-12-16 10:45:07   asking the model (8796 characters)
-2026-12-16 10:45:08   answered by gemini-3.5-flash-lite
-2026-12-16 10:45:08 Published #14 [news/ai] Gemini computer use is now free on Mac | Insights #14 (52 words, riddle: A hallucination) to the TEAM feed
+2026-12-16 21:32:22 Send day Thu 17 Dec (LIVE): 53 candidates, 28 new since last run, current: [news] Gemini computer use is now free on Mac
+2026-12-16 21:32:22   asking the model (18039 characters)
+2026-12-16 21:32:28   answered by gemini-3.5-flash-lite
+2026-12-16 21:32:28   pick 41 rejected (sources ['press'], lane agents, topic ai)
+2026-12-16 21:32:28   asking the model (18107 characters)
+2026-12-16 21:32:29   answered by gemini-3.5-flash-lite
+2026-12-16 21:32:29   pick 41 rejected (sources ['press'], lane frontier, topic ai)
+2026-12-16 21:32:29   pick: no item passed the source and lane checks
