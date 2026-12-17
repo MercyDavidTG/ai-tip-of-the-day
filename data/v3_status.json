@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-17 08:46",
- "send_day": "2026-12-17",
+ "last_run_ist": "2026-12-17 15:33",
+ "send_day": "2026-12-18",
  "mode": "live",
  "state": "ready",
- "subject": "Gemini computer use is now free on Mac",
+ "subject": "Build agentic customer research with AWS Quick",
  "kind": "news",
- "candidates": 60,
- "rounds": 4,
+ "candidates": 25,
+ "rounds": 1,
  "swaps": 0
 }

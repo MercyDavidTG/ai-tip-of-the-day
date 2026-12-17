@@ -599,6 +599,44 @@
     "a": "A hallucination",
     "why": "Models predict likely text, not verified facts. Ask for quotes from your own documents to catch it."
    }
+  },
+  {
+   "subject": "Build agentic customer research with AWS Quick",
+   "preheader": "Run AI-moderated customer interviews and analysis directly in AWS Quick.",
+   "context": "Connect AWS Quick and Listen Labs to run customer research studies through a single agent workspace.",
+   "steps": [
+    "Choose Customize, then Connectors in AWS Quick.",
+    "Enter `https://listenlabs.ai/mcp` for the URL.",
+    "Add your Listen Labs API key in the headers."
+   ],
+   "takeaways": [
+    "Prevents disjointed research workflows across separate tools.",
+    "Improves customer insight depth with sourced quotes.",
+    "Saves time by automating study creation and analysis."
+   ],
+   "lane": "agents",
+   "topic": "cloud",
+   "trust": "official",
+   "sources": [
+    [
+     "AWS Machine Learning Blog",
+     "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/"
+    ]
+   ],
+   "kind": "news",
+   "date": "2026-12-18",
+   "no": 15,
+   "live": true,
+   "riddle": {
+    "topics": [
+     "ai",
+     "cloud"
+    ],
+    "q": "I was built for video games, but I made deep learning practical. What am I?",
+    "hint": "Three letters",
+    "a": "The GPU",
+    "why": "GPUs do thousands of multiplications in parallel, exactly what neural networks need."
+   }
   }
  ]
 }
