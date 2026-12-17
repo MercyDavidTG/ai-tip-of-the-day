@@ -967,6 +967,32 @@
           "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
         ]
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "lane": "data",
+      "trust": "official",
+      "read_min": 2,
+      "headline": "Undo partial transaction errors in Amazon Aurora DSQL with savepoints",
+      "buzz": "Amazon Aurora DSQL added support for savepoints on 16 Dec. You can now use PostgreSQL `SAVEPOINT`, `RELEASE SAVEPOINT`, and `ROLLBACK TO SAVEPOINT` commands to undo part of a transaction without restarting the entire process.",
+      "stats": [
+        [
+          "16 Dec",
+          "Release date"
+        ],
+        [
+          "$0",
+          "Additional cost"
+        ]
+      ],
+      "why": "Recovering from statement failures like unique key violations without restarting the whole transaction saves execution time and keeps database pipelines resilient.",
+      "try": "Define a savepoint in your Aurora DSQL transaction using `SAVEPOINT`. If a statement fails, run `ROLLBACK TO SAVEPOINT` to undo only the statements after the point and continue your transaction. Use `RELEASE SAVEPOINT` to save changes.",
+      "sources": [
+        [
+          "AWS What's New",
+          "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/"
+        ]
+      ]
     }
   ]
 }

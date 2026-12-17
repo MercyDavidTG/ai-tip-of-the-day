@@ -2,45 +2,45 @@
 <rss version="2.0"><channel>
 <title>Insights of the Day v2</title><link>https://mercydavidtg.github.io/ai-tip-of-the-day/v2/</link><description>One curated insight a day</description>
 <item>
-<title>Agents · Control desktop software with real-time video using Skydive in ChatGPT for macOS</title>
-<link>https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/</link>
-<guid isPermaLink="false">tip-2026-12-16</guid>
-<pubDate>Tue, 15 Dec 2026 10:55:30 +0000</pubDate>
-<description><![CDATA[<!-- tip-2026-12-16 -->
+<title>ML and data science · Undo partial transaction errors in Amazon Aurora DSQL with savepoints</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/</link>
+<guid isPermaLink="false">tip-2026-12-18</guid>
+<pubDate>Thu, 17 Dec 2026 07:35:12 +0000</pubDate>
+<description><![CDATA[<!-- tip-2026-12-18 -->
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Agents · Control desktop software with real-time video using Skydive in ChatGPT for macOS</title></head>
+<title>ML and data science · Undo partial transaction errors in Amazon Aurora DSQL with savepoints</title></head>
 <body style="margin:0;padding:0;background:#EEF1F6;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#EEF1F6"><tr><td align="center" style="padding:20px 10px;">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#FFFFFF" style="width:600px;max-width:600px;background:#FFFFFF;font-family:'Segoe UI',Arial,sans-serif;color:#101828;border:1px solid #DCE2EC;">
 <tr><td bgcolor="#101828" style="background:#101828;padding:14px 28px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
 <td style="font-size:12px;letter-spacing:2px;font-weight:bold;color:#FFFFFF;font-family:Consolas,'Courier New',monospace;">INSIGHTS OF THE DAY</td>
-<td align="right" style="font-size:12px;color:#B8C2D6;font-family:Consolas,'Courier New',monospace;">Wed 16 Dec 2026 &nbsp;·&nbsp; 2 min read</td>
+<td align="right" style="font-size:12px;color:#B8C2D6;font-family:Consolas,'Courier New',monospace;">Fri 18 Dec 2026 &nbsp;·&nbsp; 2 min read</td>
 </tr></table></td></tr>
 <tr><td style="padding:18px 28px 0;">
-<span style="display:inline-block;font-size:12px;font-weight:bold;color:#2E4BE0;background:#E6EBFF;padding:3px 10px;border-radius:10px;">Agents</span>
-&nbsp;<span style="display:inline-block;font-size:12px;color:#8A5F00;background:#FFF4D6;padding:3px 10px;border-radius:10px;">Reported, 2+ outlets</span>
+<span style="display:inline-block;font-size:12px;font-weight:bold;color:#17693B;background:#E3F4EA;padding:3px 10px;border-radius:10px;">ML and data science</span>
+&nbsp;<span style="display:inline-block;font-size:12px;color:#17693B;background:#E3F4EA;padding:3px 10px;border-radius:10px;">Official source</span>
 </td></tr>
-<tr><td style="padding:12px 28px 0;font-size:22px;line-height:1.25;font-weight:bold;color:#101828;">Control desktop software with real-time video using Skydive in ChatGPT for macOS</td></tr>
-<tr><td style="padding:8px 28px 0;font-size:14.5px;line-height:1.55;color:#27324A;">OpenAI introduced Skydive on 14 Dec for the ChatGPT desktop app on macOS. It lets ChatGPT control your computer in real time using live desktop video streaming and voice or text input instead of screenshot loops.</td></tr>
-<tr><td style="padding:12px 28px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td valign="top" style="padding:0 8px 8px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="#F3F5F9" style="padding:6px 10px;background:#F3F5F9;"><div style="font-size:16px;font-weight:bold;color:#101828;line-height:1.2;white-space:nowrap;">17x</div><div style="font-size:11.5px;color:#5B6578;line-height:1.3;white-space:nowrap;">Faster in standard mode</div></td></tr></table></td><td valign="top" style="padding:0 8px 8px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="#F3F5F9" style="padding:6px 10px;background:#F3F5F9;"><div style="font-size:16px;font-weight:bold;color:#101828;line-height:1.2;white-space:nowrap;">26x</div><div style="font-size:11.5px;color:#5B6578;line-height:1.3;white-space:nowrap;">Faster in Fastest mode</div></td></tr></table></td><td valign="top" style="padding:0 8px 8px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="#F3F5F9" style="padding:6px 10px;background:#F3F5F9;"><div style="font-size:16px;font-weight:bold;color:#101828;line-height:1.2;white-space:nowrap;">2 min</div><div style="font-size:11.5px;color:#5B6578;line-height:1.3;white-space:nowrap;">Average OSWorld 2.1 task time</div></td></tr></table></td></tr></table></td></tr>
+<tr><td style="padding:12px 28px 0;font-size:22px;line-height:1.25;font-weight:bold;color:#101828;">Undo partial transaction errors in Amazon Aurora DSQL with savepoints</td></tr>
+<tr><td style="padding:8px 28px 0;font-size:14.5px;line-height:1.55;color:#27324A;">Amazon Aurora DSQL added support for savepoints on 16 Dec. You can now use PostgreSQL <code style="font-family:Consolas,\'Courier New\',monospace;font-size:13px;background:#E9EEF7;color:#1F2A44;padding:1px 5px;">SAVEPOINT</code>, <code style="font-family:Consolas,\'Courier New\',monospace;font-size:13px;background:#E9EEF7;color:#1F2A44;padding:1px 5px;">RELEASE SAVEPOINT</code>, and <code style="font-family:Consolas,\'Courier New\',monospace;font-size:13px;background:#E9EEF7;color:#1F2A44;padding:1px 5px;">ROLLBACK TO SAVEPOINT</code> commands to undo part of a transaction without restarting the entire process.</td></tr>
+<tr><td style="padding:12px 28px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td valign="top" style="padding:0 8px 8px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="#F3F5F9" style="padding:6px 10px;background:#F3F5F9;"><div style="font-size:16px;font-weight:bold;color:#101828;line-height:1.2;white-space:nowrap;">16 Dec</div><div style="font-size:11.5px;color:#5B6578;line-height:1.3;white-space:nowrap;">Release date</div></td></tr></table></td><td valign="top" style="padding:0 8px 8px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="#F3F5F9" style="padding:6px 10px;background:#F3F5F9;"><div style="font-size:16px;font-weight:bold;color:#101828;line-height:1.2;white-space:nowrap;">$0</div><div style="font-size:11.5px;color:#5B6578;line-height:1.3;white-space:nowrap;">Additional cost</div></td></tr></table></td></tr></table></td></tr>
 
 <tr><td style="padding:12px 28px 0;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-<td style="border-left:3px solid #2E4BE0;padding:2px 0 2px 14px;font-size:14px;line-height:1.5;color:#27324A;">
-<div style="font-size:11px;letter-spacing:1px;font-weight:bold;color:#2E4BE0;font-family:Consolas,'Courier New',monospace;">WHY IT MATTERS TO YOU</div>Hands-free desktop control speeds up automated workflows across software tools. Real-time video streaming and on-screen annotations let you track and intercept model actions instantly.</td>
+<td style="border-left:3px solid #17693B;padding:2px 0 2px 14px;font-size:14px;line-height:1.5;color:#27324A;">
+<div style="font-size:11px;letter-spacing:1px;font-weight:bold;color:#17693B;font-family:Consolas,'Courier New',monospace;">WHY IT MATTERS TO YOU</div>Recovering from statement failures like unique key violations without restarting the whole transaction saves execution time and keeps database pipelines resilient.</td>
 </tr></table></td></tr>
 <tr><td style="padding:10px 28px 0;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
 <td bgcolor="#F0F4FF" style="background:#F0F4FF;padding:10px 14px;font-size:14px;line-height:1.5;color:#27324A;">
-<div style="font-size:11px;letter-spacing:1px;font-weight:bold;color:#2E4BE0;font-family:Consolas,'Courier New',monospace;">TRY IT IN 5 MINUTES</div>Update the ChatGPT desktop app on macOS. Launch Skydive from the app, macOS Dock, or keyboard shortcut. Issue voice or text commands to navigate your screen, and press <code style="font-family:Consolas,\'Courier New\',monospace;font-size:13px;background:#E9EEF7;color:#1F2A44;padding:1px 5px;">Escape</code> twice to end the session.</td>
+<div style="font-size:11px;letter-spacing:1px;font-weight:bold;color:#2E4BE0;font-family:Consolas,'Courier New',monospace;">TRY IT IN 5 MINUTES</div>Define a savepoint in your Aurora DSQL transaction using <code style="font-family:Consolas,\'Courier New\',monospace;font-size:13px;background:#E9EEF7;color:#1F2A44;padding:1px 5px;">SAVEPOINT</code>. If a statement fails, run <code style="font-family:Consolas,\'Courier New\',monospace;font-size:13px;background:#E9EEF7;color:#1F2A44;padding:1px 5px;">ROLLBACK TO SAVEPOINT</code> to undo only the statements after the point and continue your transaction. Use <code style="font-family:Consolas,\'Courier New\',monospace;font-size:13px;background:#E9EEF7;color:#1F2A44;padding:1px 5px;">RELEASE SAVEPOINT</code> to save changes.</td>
 </tr></table></td></tr>
 
-<tr><td style="padding:10px 28px 0;font-size:13.5px;line-height:1.5;color:#27324A;"><div style="font-size:11px;letter-spacing:1px;font-weight:bold;color:#8A5F00;font-family:Consolas,'Courier New',monospace;">WATCH OUT</div><div style="padding-top:3px;">- Usage draws from weekly limits, ranging from 5 hours per week on <code style="font-family:Consolas,\'Courier New\',monospace;font-size:13px;background:#E9EEF7;color:#1F2A44;padding:1px 5px;">Pro 100</code> to 2.7 hours on <code style="font-family:Consolas,\'Courier New\',monospace;font-size:13px;background:#E9EEF7;color:#1F2A44;padding:1px 5px;">Pro 500</code> in <code style="font-family:Consolas,\'Courier New\',monospace;font-size:13px;background:#E9EEF7;color:#1F2A44;padding:1px 5px;">Fastest</code> mode.</div><div style="padding-top:3px;">- Currently available on macOS for <code style="font-family:Consolas,\'Courier New\',monospace;font-size:13px;background:#E9EEF7;color:#1F2A44;padding:1px 5px;">Business Premium</code> globally and <code style="font-family:Consolas,\'Courier New\',monospace;font-size:13px;background:#E9EEF7;color:#1F2A44;padding:1px 5px;">Pro</code> users outside the European Economic Area, Switzerland, and the UK.</div></td></tr>
+
 
 <tr><td style="padding:10px 28px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-<td style="border-top:1px solid #DCE2EC;padding-top:10px;font-size:13.5px;line-height:1.6;color:#5B6578;">Read: <a href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/" style="color:#2E4BE0;text-decoration:none;font-weight:bold;">The Decoder</a> &nbsp;·&nbsp; <a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/" style="color:#2E4BE0;text-decoration:none;font-weight:bold;">TechCrunch AI</a> &nbsp;·&nbsp; <a href="https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use" style="color:#2E4BE0;text-decoration:none;font-weight:bold;">The Verge AI</a></td></tr></table></td></tr>
+<td style="border-top:1px solid #DCE2EC;padding-top:10px;font-size:13.5px;line-height:1.6;color:#5B6578;">Read: <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/" style="color:#2E4BE0;text-decoration:none;font-weight:bold;">AWS What&#x27;s New</a></td></tr></table></td></tr>
 <tr><td style="padding:10px 28px 16px;font-size:11px;color:#8A94A8;">Curated from trusted public sources · one insight a day, skipped when nothing is worth your time · <a href="https://mercydavidtg.github.io/ai-tip-of-the-day/v2/" style="color:#8A94A8;">all past insights</a></td></tr>
 </table></td></tr></table></body></html>]]></description>
 </item>
