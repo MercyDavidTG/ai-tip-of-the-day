@@ -601,26 +601,30 @@
    }
   },
   {
-   "subject": "Build agentic customer research with AWS Quick",
-   "preheader": "Run AI-moderated customer interviews and analysis directly in AWS Quick.",
-   "context": "Connect AWS Quick and Listen Labs to run customer research studies through a single agent workspace.",
+   "subject": "Dictate text into almost any app using Claude",
+   "preheader": "Use the new Quick Write beta feature to speak directly into desktop apps.",
+   "context": "Claude's new Quick Write feature lets you dictate and draft text directly into almost any desktop app.",
    "steps": [
-    "Choose Customize, then Connectors in AWS Quick.",
-    "Enter `https://listenlabs.ai/mcp` for the URL.",
-    "Add your Listen Labs API key in the headers."
+    "Turn on `Quick Write` in Claude's settings.",
+    "Click a text field in another app.",
+    "Hold a keyboard shortcut to start dictating."
    ],
    "takeaways": [
-    "Prevents disjointed research workflows across separate tools.",
-    "Improves customer insight depth with sourced quotes.",
-    "Saves time by automating study creation and analysis."
+    "Prevents manual typing for drafts.",
+    "Improves desktop app dictation speed.",
+    "Saves time switching between apps."
    ],
-   "lane": "agents",
-   "topic": "cloud",
-   "trust": "official",
+   "lane": "frontier",
+   "topic": "ai",
+   "trust": "reported",
    "sources": [
     [
-     "AWS Machine Learning Blog",
-     "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/"
+     "The Decoder",
+     "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/"
+    ],
+    [
+     "The Verge AI",
+     "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
     ]
    ],
    "kind": "news",
@@ -630,12 +634,12 @@
    "riddle": {
     "topics": [
      "ai",
-     "cloud"
+     "prompting"
     ],
-    "q": "I was built for video games, but I made deep learning practical. What am I?",
-    "hint": "Three letters",
-    "a": "The GPU",
-    "why": "GPUs do thousands of multiplications in parallel, exactly what neural networks need."
+    "q": "Before the model answers, I fetch the right documents and add them to the prompt. Which three-letter technique am I?",
+    "hint": "Retrieval-augmented...",
+    "a": "RAG",
+    "why": "Retrieval-augmented generation: answers grounded in your own documents instead of the model's memory."
    }
   }
  ]
