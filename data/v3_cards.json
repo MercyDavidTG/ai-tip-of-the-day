@@ -641,6 +641,44 @@
     "a": "RAG",
     "why": "Retrieval-augmented generation: answers grounded in your own documents instead of the model's memory."
    }
+  },
+  {
+   "subject": "Let your AI agents triage code quality findings",
+   "preheader": "The GitHub MCP server now includes a new tool for listing code findings.",
+   "context": "AI agents can now find and triage GitHub Code Quality findings without you looking up numbers.",
+   "steps": [
+    "Enable `code_quality` toolset in your configuration.",
+    "Verify GitHub Code Quality is enabled.",
+    "Ask your agent to list findings."
+   ],
+   "takeaways": [
+    "Prevents manual searching of finding numbers.",
+    "Improves AI agent triage workflows.",
+    "Saves time finding repository issues."
+   ],
+   "lane": "agents",
+   "topic": "dev",
+   "trust": "official",
+   "sources": [
+    [
+     "GitHub Changelog",
+     "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/"
+    ]
+   ],
+   "kind": "news",
+   "date": "2026-12-21",
+   "no": 16,
+   "live": true,
+   "riddle": {
+    "topics": [
+     "dev",
+     "security"
+    ],
+    "q": "Which tiny file tells Git which files never to track?",
+    "hint": "Starts with a dot",
+    "a": ".gitignore",
+    "why": "Add data files, .env files and secrets to it before your first commit, not after."
+   }
   }
  ]
 }
