@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-18 11:26",
+ "last_run_ist": "2026-12-18 18:17",
  "send_day": "2026-12-21",
  "mode": "live",
  "state": "ready",
  "subject": "Let your AI agents triage code quality findings",
  "kind": "news",
- "candidates": 32,
- "rounds": 1,
+ "candidates": 38,
+ "rounds": 2,
  "swaps": 0
 }

@@ -17,6 +17,8 @@
   "https://simonwillison.net/2026/Dec/17/datasette-paper/",
   "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
   "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+  "https://simonwillison.net/2026/Dec/18/hang-xu/",
+  "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
   "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
   "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
   "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
@@ -24,6 +26,11 @@
   "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
   "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
   "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+  "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+  "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+  "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+  "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+  "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
   "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
   "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
   "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
@@ -35,7 +42,7 @@
   "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
   "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
  ],
- "rounds": 1,
+ "rounds": 2,
  "swaps": 0,
  "last_failed": false
 }
