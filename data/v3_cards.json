@@ -643,26 +643,26 @@
    }
   },
   {
-   "subject": "Let your AI agents triage code quality findings",
-   "preheader": "The GitHub MCP server now includes a new tool for listing code findings.",
-   "context": "AI agents can now find and triage GitHub Code Quality findings without you looking up numbers.",
+   "subject": "Run Cline safely in Docker sandboxes",
+   "preheader": "Isolate your coding agent and review its commits before merging.",
+   "context": "You can now run the Cline coding agent inside a Docker sandbox to build and test code safely.",
    "steps": [
-    "Enable `code_quality` toolset in your configuration.",
-    "Verify GitHub Code Quality is enabled.",
-    "Ask your agent to list findings."
+    "Run `brew install docker/tap/sbx` to install the tool.",
+    "Execute `sbx create --clone --name cline-project -t docker/sandbox-templates:shell-docker shell \"$PWD\"` for the clone.",
+    "Run `sbx exec -it cline-project cline auth` to sign in."
    ],
    "takeaways": [
-    "Prevents manual searching of finding numbers.",
-    "Improves AI agent triage workflows.",
-    "Saves time finding repository issues."
+    "Prevents untrusted agent writes on host files.",
+    "Improves code review workflow using private clones.",
+    "Saves time by automating repetitive testing tasks."
    ],
-   "lane": "agents",
+   "lane": "docker",
    "topic": "dev",
    "trust": "official",
    "sources": [
     [
-     "GitHub Changelog",
-     "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/"
+     "Docker Blog",
+     "https://www.docker.com/blog/docker-sandboxes-cline/"
     ]
    ],
    "kind": "news",
