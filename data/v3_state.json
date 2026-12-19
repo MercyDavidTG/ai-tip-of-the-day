@@ -38,8 +38,12 @@
   "https://openai.com/index/market-beyond-your-means",
   "https://simonwillison.net/2026/Dec/17/datasette-paper/",
   "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+  "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+  "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+  "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
   "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
   "https://simonwillison.net/2026/Dec/18/hang-xu/",
+  "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
   "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
   "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
   "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
@@ -85,7 +89,7 @@
   "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
   "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
  ],
- "rounds": 5,
+ "rounds": 6,
  "swaps": 0,
  "last_failed": false
 }
