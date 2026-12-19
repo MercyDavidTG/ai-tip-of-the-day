@@ -7,6 +7,7 @@
   "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
   "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
   "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+  "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
   "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
   "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
   "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
@@ -29,6 +30,8 @@
   "https://huggingface.co/blog/allenai/molmo3-vllm",
   "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
   "https://huggingface.co/blog/qwen4-harness-adapters",
+  "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "https://openai.com/business/customer-stories/qodo",
   "https://openai.com/index/how-we-built-intelligent-ui",
   "https://openai.com/index/human-oversight-of-ai-research",
   "https://openai.com/index/introducing-gpt-live-1-2",
@@ -45,7 +48,9 @@
   "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
   "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
   "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
   "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+  "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
   "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
   "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
   "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
@@ -76,9 +81,11 @@
   "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
   "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
   "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-  "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+  "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
  ],
- "rounds": 4,
+ "rounds": 5,
  "swaps": 0,
  "last_failed": false
 }
