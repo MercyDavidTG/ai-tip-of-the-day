@@ -1,5 +1,4 @@
-2026-12-19 12:30:08   ! The Decoder: HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr
-2026-12-19 12:30:08 Send day Mon 21 Dec (LIVE): 60 candidates, 4 new since last run, current: [news] Let your AI agents triage code quality findings
-2026-12-19 12:30:08   asking the model (19023 characters)
-2026-12-19 12:30:09   answered by gemini-3.5-flash-lite
-2026-12-19 12:30:09   pick: SKIP: keep
+2026-12-19 18:45:54 Send day Mon 21 Dec (LIVE): 60 candidates, 8 new since last run, current: [news] Let your AI agents triage code quality findings
+2026-12-19 18:45:54   asking the model (19537 characters)
+2026-12-19 18:45:55   answered by gemini-3.5-flash-lite
+2026-12-19 18:45:55   pick: SKIP: No item provides a clear, practical technique or method that data scientists and developers can immediately apply in their daily workflows with 
