@@ -56,6 +56,7 @@
   "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
   "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
   "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+  "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
   "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
   "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
   "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
@@ -93,11 +94,13 @@
   "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
   "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
   "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+  "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
   "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
   "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
   "https://www.theverge.com/tech/1059462/best-things-installer-2026"
  ],
- "rounds": 7,
+ "rounds": 8,
  "swaps": 0,
  "last_failed": false
 }
