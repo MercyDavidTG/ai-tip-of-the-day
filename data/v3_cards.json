@@ -679,6 +679,43 @@
     "a": ".gitignore",
     "why": "Add data files, .env files and secrets to it before your first commit, not after."
    }
+  },
+  {
+   "lane": "data",
+   "topic": "python",
+   "trust": "official",
+   "subject": "Print debugging, but with labels for free",
+   "preheader": "Add one character to your print and never mix up which number is which.",
+   "context": "A console full of bare numbers is where bugs hide in plain sight.",
+   "sources": [
+    [
+     "Python 3.8: what's new",
+     "https://docs.python.org/3/whatsnew/3.8.html"
+    ]
+   ],
+   "steps": [
+    "Replace a bare `print(x)` with `print(f\"{x=}\")`",
+    "Try an expression: `print(f\"{len(df)=}\")`"
+   ],
+   "takeaways": [
+    "No more guessing which number is which.",
+    "Clearer logs for you and reviewers.",
+    "One character, every time you debug."
+   ],
+   "evergreen_id": "python-fstring-equals",
+   "kind": "evergreen",
+   "date": "2026-12-22",
+   "no": 17,
+   "live": true,
+   "riddle": {
+    "topics": [
+     "python"
+    ],
+    "q": "In Python 3, what does round(2.5) return?",
+    "hint": "Not what school taught you",
+    "a": "2",
+    "why": "Python rounds halves to the nearest even number, so round(3.5) is 4."
+   }
   }
  ]
 }
