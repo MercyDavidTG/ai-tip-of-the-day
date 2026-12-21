@@ -681,40 +681,44 @@
    }
   },
   {
-   "lane": "data",
-   "topic": "python",
-   "trust": "official",
-   "subject": "Print debugging, but with labels for free",
-   "preheader": "Add one character to your print and never mix up which number is which.",
-   "context": "A console full of bare numbers is where bugs hide in plain sight.",
-   "sources": [
-    [
-     "Python 3.8: what's new",
-     "https://docs.python.org/3/whatsnew/3.8.html"
-    ]
-   ],
+   "subject": "Build a Copilot skill to sort documentation",
+   "preheader": "Learn how GitHub employees automate tasks and build custom agent skills.",
+   "context": "You can build a custom Copilot skill to classify documentation paths automatically.",
    "steps": [
-    "Replace a bare `print(x)` with `print(f\"{x=}\")`",
-    "Try an expression: `print(f\"{len(df)=}\")`"
+    "Write instructions in `.github/skills/sort-docs/SKILL.md` for Copilot.",
+    "Type `/skills reload` and ask Copilot to classify test paths.",
+    "Test an unfamiliar file path like `README.md`."
    ],
    "takeaways": [
-    "No more guessing which number is which.",
-    "Clearer logs for you and reviewers.",
-    "One character, every time you debug."
+    "Prevents manual sorting of documentation paths.",
+    "Improves documentation review workflows.",
+    "Saves time during pull request reviews."
    ],
-   "evergreen_id": "python-fstring-equals",
-   "kind": "evergreen",
+   "lane": "frontier",
+   "topic": "dev",
+   "trust": "official",
+   "sources": [
+    [
+     "GitHub Blog AI and ML",
+     "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"
+    ],
+    [
+     "GitHub Changelog",
+     "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"
+    ]
+   ],
+   "kind": "news",
    "date": "2026-12-22",
    "no": 17,
    "live": true,
    "riddle": {
     "topics": [
-     "python"
+     "dev"
     ],
-    "q": "In Python 3, what does round(2.5) return?",
-    "hint": "Not what school taught you",
+    "q": "There are 10 kinds of people: those who understand binary and those who do not. How many kinds is that?",
+    "hint": "Read 10 in base 2",
     "a": "2",
-    "why": "Python rounds halves to the nearest even number, so round(3.5) is 4."
+    "why": "10 in binary is 2 in decimal."
    }
   }
  ]
