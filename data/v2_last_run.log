@@ -1,12 +1,9 @@
-2026-12-17 12:50:09 Curating the insight for Fri 18 Dec 2026
-2026-12-17 12:50:21 38 fresh candidates from the feeds
-2026-12-17 12:50:21   asking the model (15208 characters, about 3802 tokens)
-2026-12-17 12:54:16   answered by gemini-3.8-flash
-2026-12-17 12:54:16 Picked #6 [data] AWS What's New: Amazon Aurora DSQL now supports savepoints
-2026-12-17 12:54:16   asking the model (4547 characters, about 1136 tokens)
-2026-12-17 12:54:20   gemini-3.8-flash: 503, waiting 30 s and trying again
-2026-12-17 12:58:50   model gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)
-2026-12-17 13:02:50   model gemini-4-hydrogen: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)
-2026-12-17 13:05:12   answered by gemini-3.6-flash
-2026-12-17 13:05:12 Picked [data/official] Undo partial transaction errors in Amazon Aurora DSQL with savepoints
-2026-12-17 13:05:12 HOLD is on (v2/HOLD): 2026-12-18 is saved to the v2 test page only, the team feed is not touched.
+2026-12-21 12:48:22 Curating the insight for Tue 22 Dec 2026
+2026-12-21 12:48:56   ! The Decoder: HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='the-decoder.com', port=443) at 0x7f78aa7b3590>, 'Connection to the-decoder.com timed out. (connect timeout=25)'))
+2026-12-21 12:48:57 14 fresh candidates from the feeds
+2026-12-21 12:48:57   asking the model (7983 characters, about 1995 tokens)
+2026-12-21 12:52:57   model gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)
+2026-12-21 12:53:19   gemini-4-hydrogen: 503, waiting 30 s and trying again
+2026-12-21 12:53:50   model gemini-4-hydrogen: 503 '{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
+2026-12-21 12:54:10   answered by gemini-3.6-flash
+2026-12-21 12:54:10 Skipped the day: SKIP: None of today's items contain a practical, actionable tip or workflow step suitable for the data science team.
