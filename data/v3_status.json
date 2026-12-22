@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-22 06:57",
- "send_day": "2026-12-22",
+ "last_run_ist": "2026-12-22 13:28",
+ "send_day": "2026-12-23",
  "mode": "live",
  "state": "ready",
- "subject": "Build a Copilot skill to sort documentation",
+ "subject": "Claude Opus 5.6 and Sonnet 5.6 are now live",
  "kind": "news",
- "candidates": 59,
- "rounds": 3,
+ "candidates": 27,
+ "rounds": 1,
  "swaps": 0
 }

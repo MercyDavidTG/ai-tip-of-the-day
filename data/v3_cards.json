@@ -720,6 +720,51 @@
     "a": "2",
     "why": "10 in binary is 2 in decimal."
    }
+  },
+  {
+   "subject": "Claude Opus 5.6 and Sonnet 5.6 are now live",
+   "preheader": "New Anthropic models bring spatial reasoning and computer use to GitHub and AWS.",
+   "context": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, bringing major improvements in coding and spatial reasoning.",
+   "steps": [
+    "Select `Claude Opus 5.6` or `Claude Sonnet 5.6` in your model picker.",
+    "Open the Amazon Bedrock console to run a prompt directly in workbench.",
+    "Review data retention policies and enable model access settings."
+   ],
+   "takeaways": [
+    "Prevents document errors and design flaws.",
+    "Improves spatial reasoning and computer use.",
+    "Saves tokens and lowers task costs."
+   ],
+   "lane": "frontier",
+   "topic": "ai",
+   "trust": "mixed",
+   "sources": [
+    [
+     "GitHub Changelog",
+     "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
+    ],
+    [
+     "AWS Machine Learning Blog",
+     "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/"
+    ],
+    [
+     "The Decoder",
+     "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+    ]
+   ],
+   "kind": "news",
+   "date": "2026-12-23",
+   "no": 18,
+   "live": true,
+   "riddle": {
+    "topics": [
+     "ai"
+    ],
+    "q": "A 2017 research paper said I am all you need, and every modern chatbot is built on me. What am I?",
+    "hint": "The paper's title starts with my name",
+    "a": "Attention",
+    "why": "'Attention Is All You Need' introduced the Transformer, the architecture behind GPT, Claude and Gemini."
+   }
   }
  ]
 }
