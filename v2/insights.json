@@ -993,6 +993,46 @@
           "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/"
         ]
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "lane": "docker",
+      "trust": "official",
+      "read_min": 2,
+      "headline": "Run Claude Code safely in a microVM using Docker Sandboxes",
+      "buzz": "Docker Sandboxes runs Claude Code in a microVM with its own kernel. It isolates your entire session, including shell commands, file edits, MCP servers, and hooks. It is free to run locally and starts in four CLI commands.",
+      "stats": [
+        [
+          "4",
+          "Setup commands"
+        ],
+        [
+          "$0",
+          "Local cost"
+        ],
+        [
+          "24 hours",
+          "Max cloud session length"
+        ]
+      ],
+      "why": "Turning off Claude Code permission prompts lets it work unattended, but leaves your machine unprotected. A microVM sandbox lets you skip prompts safely without exposing your laptop or credentials.",
+      "try": "Run `brew install docker/tap/sbx` on macOS or `winget install Docker.sbx` on Windows. Sign in with `sbx login`, set your secret with `sbx secret set anthropic`, and start your project with `sbx run claude ~/my-project`.",
+      "act": "",
+      "watch": [
+        "Claude Code can see the project folder you share, so commit your work before you start.",
+        "Host mounts do not move when you transfer a sandbox to the cloud."
+      ],
+      "also": "",
+      "sources": [
+        [
+          "Docker Blog",
+          "https://www.docker.com/blog/how-to-sandbox-claude-code/"
+        ],
+        [
+          "Docker Blog",
+          "https://www.docker.com/blog/docker-sandboxes-local-vs-cloud/"
+        ]
+      ]
     }
   ]
 }
