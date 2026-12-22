@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-22 13:28",
+ "last_run_ist": "2026-12-22 21:23",
  "send_day": "2026-12-23",
  "mode": "live",
  "state": "ready",
- "subject": "Claude Opus 5.6 and Sonnet 5.6 are now live",
+ "subject": "Prompt Claude Opus 5.6 to cut repeat test runs",
  "kind": "news",
- "candidates": 27,
- "rounds": 1,
- "swaps": 0
+ "candidates": 40,
+ "rounds": 2,
+ "swaps": 1
 }

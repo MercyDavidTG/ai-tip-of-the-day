@@ -722,34 +722,34 @@
    }
   },
   {
-   "subject": "Claude Opus 5.6 and Sonnet 5.6 are now live",
-   "preheader": "New Anthropic models bring spatial reasoning and computer use to GitHub and AWS.",
-   "context": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, bringing major improvements in coding and spatial reasoning.",
+   "subject": "Prompt Claude Opus 5.6 to cut repeat test runs",
+   "preheader": "Give Opus 5.6 larger tasks and add rules to CLAUDE.md to save time.",
+   "context": "Anthropic's new guide for Claude Opus 5.6 helps you run larger tasks and cut repeat test runs.",
    "steps": [
-    "Select `Claude Opus 5.6` or `Claude Sonnet 5.6` in your model picker.",
-    "Open the Amazon Bedrock console to run a prompt directly in workbench.",
-    "Review data retention policies and enable model access settings."
+    "Add rules to `CLAUDE.md` to limit repeat test runs.",
+    "Give Claude Opus 5.6 larger tasks in one go.",
+    "Include a way for the model to check its own work."
    ],
    "takeaways": [
-    "Prevents document errors and design flaws.",
-    "Improves spatial reasoning and computer use.",
-    "Saves tokens and lowers task costs."
+    "Prevents unnecessary tests and wasted time.",
+    "Improves control over model effort settings.",
+    "Saves time on long coding tasks."
    ],
    "lane": "frontier",
-   "topic": "ai",
-   "trust": "mixed",
+   "topic": "prompting",
+   "trust": "reported",
    "sources": [
     [
-     "GitHub Changelog",
-     "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
-    ],
-    [
-     "AWS Machine Learning Blog",
-     "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/"
-    ],
-    [
      "The Decoder",
-     "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+     "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/"
+    ],
+    [
+     "Simon Willison",
+     "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    ],
+    [
+     "Simon Willison",
+     "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
     ]
    ],
    "kind": "news",
@@ -758,12 +758,13 @@
    "live": true,
    "riddle": {
     "topics": [
-     "ai"
+     "ai",
+     "prompting"
     ],
-    "q": "A 2017 research paper said I am all you need, and every modern chatbot is built on me. What am I?",
-    "hint": "The paper's title starts with my name",
-    "a": "Attention",
-    "why": "'Attention Is All You Need' introduced the Transformer, the architecture behind GPT, Claude and Gemini."
+    "q": "You add three worked examples of the output you want to your prompt. What is this technique called?",
+    "hint": "Not zero-shot",
+    "a": "Few-shot prompting",
+    "why": "Examples steer format and tone better than long instructions; Google's Gemini guide recommends them."
    }
   }
  ]
