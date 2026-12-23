@@ -1033,6 +1033,46 @@
           "https://www.docker.com/blog/docker-sandboxes-local-vs-cloud/"
         ]
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "lane": "agents",
+      "trust": "official",
+      "read_min": 2,
+      "headline": "Deploy a self-correcting Text-to-SQL agent with two-stage caching",
+      "buzz": "You can deploy a self-correcting Text-to-SQL agent using the Strands Agents SDK, Amazon Bedrock, and AgentCore runtime. It classifies failed SQL queries to retry with targeted hints and checks a two-stage Amazon MemoryDB cache first. A Claude Haiku verification step stops false paraphrase hits while serving repeats in about 170 ms.",
+      "stats": [
+        [
+          "170 ms",
+          "Cached response time"
+        ],
+        [
+          "77%",
+          "Paraphrase hits, 0% wrong"
+        ],
+        [
+          "85x",
+          "Faster than uncached queries"
+        ],
+        [
+          "up to 3",
+          "Classified SQL retries"
+        ]
+      ],
+      "why": "Single similarity thresholds fail on analytics questions because opposites like active vs inactive embed at 0.92 to 0.95. Two-stage caching avoids serving wrong data and skips full `us.anthropic.claude-sonnet-4-6` runs (~21,000 input tokens). Error classification fixes broken SQL without repeating the same mistake.",
+      "try": "Open the AWS blog's GitHub repo and inspect `src/tools/correct_sql.py` and `metadata/schemas/`. To apply the cache pattern in your agent, set stage-1 vector lookup to cosine `0.70`, fast-path `0.97` or higher, and ask Claude Haiku yes or no if the same SQL answers both questions.",
+      "act": "",
+      "watch": [
+        "Amazon MemoryDB runs as an always-on cluster billed hourly per node, so caching only saves money above your break-even repeat query volume.",
+        "Verify AWS Region availability for Claude Sonnet 4.6, Claude Haiku 4.5, Amazon Titan Embeddings V2, Amazon S3 Vectors, and AgentCore runtime before deploying."
+      ],
+      "also": "You can switch between `redshift`, `rds-postgresql`, `rds-mysql`, and `snowflake` at deploy time using the `DatabaseEngine` CloudFormation parameter.",
+      "sources": [
+        [
+          "AWS Machine Learning Blog",
+          "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/"
+        ]
+      ]
     }
   ]
 }
