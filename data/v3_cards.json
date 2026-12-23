@@ -722,34 +722,34 @@
    }
   },
   {
-   "subject": "Prompt Claude Opus 5.6 to cut repeat test runs",
-   "preheader": "Give Opus 5.6 larger tasks and add rules to CLAUDE.md to save time.",
-   "context": "Anthropic's new guide for Claude Opus 5.6 helps you run larger tasks and cut repeat test runs.",
+   "subject": "Claude Opus 5.6 and Sonnet 5.6 are now available",
+   "preheader": "New Anthropic models arrive in GitHub Copilot with agentic coding features.",
+   "context": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot for coding and knowledge work.",
    "steps": [
-    "Add rules to `CLAUDE.md` to limit repeat test runs.",
-    "Give Claude Opus 5.6 larger tasks in one go.",
-    "Include a way for the model to check its own work."
+    "Open `Visual Studio Code` or your preferred IDE.",
+    "Locate the model picker in your interface.",
+    "Select `Claude Opus 5.6` or `Claude Sonnet 5.6`."
    ],
    "takeaways": [
-    "Prevents unnecessary tests and wasted time.",
-    "Improves control over model effort settings.",
-    "Saves time on long coding tasks."
+    "Solves complex terminal and multistep coding tasks.",
+    "Improves agentic and everyday coding workflows.",
+    "Saves steps and tokens on complex tasks."
    ],
    "lane": "frontier",
-   "topic": "prompting",
-   "trust": "reported",
+   "topic": "ai",
+   "trust": "mixed",
    "sources": [
     [
-     "The Decoder",
-     "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/"
+     "GitHub Changelog",
+     "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
     ],
     [
      "Simon Willison",
      "https://simonwillison.net/2026/Dec/21/claude-5-6/"
     ],
     [
-     "Simon Willison",
-     "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
+     "The Verge AI",
+     "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
     ]
    ],
    "kind": "news",
@@ -758,13 +758,12 @@
    "live": true,
    "riddle": {
     "topics": [
-     "ai",
-     "prompting"
+     "ai"
     ],
-    "q": "You add three worked examples of the output you want to your prompt. What is this technique called?",
-    "hint": "Not zero-shot",
-    "a": "Few-shot prompting",
-    "why": "Examples steer format and tone better than long instructions; Google's Gemini guide recommends them."
+    "q": "A 2017 research paper said I am all you need, and every modern chatbot is built on me. What am I?",
+    "hint": "The paper's title starts with my name",
+    "a": "Attention",
+    "why": "'Attention Is All You Need' introduced the Transformer, the architecture behind GPT, Claude and Gemini."
    }
   }
  ]
