@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-23 07:16",
- "send_day": "2026-12-23",
+ "last_run_ist": "2026-12-23 13:25",
+ "send_day": "2026-12-24",
  "mode": "live",
  "state": "ready",
- "subject": "Claude Opus 5.6 and Sonnet 5.6 are now available",
+ "subject": "Snowflake AI functions are now faster and cheaper",
  "kind": "news",
- "candidates": 50,
- "rounds": 4,
- "swaps": 2
+ "candidates": 20,
+ "rounds": 1,
+ "swaps": 0
 }

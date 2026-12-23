@@ -1,9 +1,7 @@
-2026-12-23 07:17:04   ! The Decoder: HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr
-2026-12-23 07:17:05 Send day Wed 23 Dec (LIVE): 50 candidates, 10 new since last run, current: [news] Prompt Claude Opus 5.6 to cut repeat test runs
-2026-12-23 07:17:05   asking the model (17110 characters)
-2026-12-23 07:17:05   answered by gemini-3.5-flash-lite
-2026-12-23 07:17:05   picked [frontier/ai] GitHub Changelog: Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot
-2026-12-23 07:17:05   asking the model (18812 characters)
-2026-12-23 07:17:09   answered by gemini-3.5-flash-lite
-2026-12-23 07:17:09 Swapped the insight for a better one: Claude Opus 5.6 and Sonnet 5.6 are now available
-2026-12-23 07:17:09 Published #18 [news/ai] Claude Opus 5.6 and Sonnet 5.6 are now available | Insights #18 (60 words, riddle: Attention) to the TEAM feed
+2026-12-23 13:25:15 Send day Thu 24 Dec (LIVE): 20 candidates, 20 new since last run, no mail yet
+2026-12-23 13:25:15   asking the model (9552 characters)
+2026-12-23 13:25:16   answered by gemini-3.5-flash-lite
+2026-12-23 13:25:16   picked [data/cloud] Snowflake Blog: Faster and More Cost-Efficient AI Functions Through Caching and Query Optimizations
+2026-12-23 13:25:17   asking the model (2466 characters)
+2026-12-23 13:25:21   answered by gemini-3.5-flash-lite
+2026-12-23 13:25:21 Published #19 [news/cloud] Snowflake AI functions are now faster and cheaper | Insights #19 (49 words, riddle: The GPU) to the TEAM feed

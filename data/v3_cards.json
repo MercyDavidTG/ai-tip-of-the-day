@@ -765,6 +765,48 @@
     "a": "Attention",
     "why": "'Attention Is All You Need' introduced the Transformer, the architecture behind GPT, Claude and Gemini."
    }
+  },
+  {
+   "subject": "Snowflake AI functions are now faster and cheaper",
+   "preheader": "See how caching and query optimizations improve your AI workflows.",
+   "context": "Snowflake AI functions now run faster and cost less through caching and query optimizations.",
+   "steps": [
+    "Read the Snowflake blog post on prompt caching",
+    "Review your queries using Cortex AI functions",
+    "Apply query optimizations to reduce costs"
+   ],
+   "takeaways": [
+    "Prevents high AI query costs.",
+    "Improves query processing speed.",
+    "Saves time on data processing."
+   ],
+   "lane": "data",
+   "topic": "cloud",
+   "trust": "official",
+   "sources": [
+    [
+     "Snowflake Blog",
+     "https://www.snowflake.com/content/snowflake-site/global/en/blog/cortex-ai-functions-prompt-caching"
+    ],
+    [
+     "Snowflake Blog",
+     "https://www.snowflake.com/content/snowflake-site/global/en/blog/cortex-ai-functions-2026-recap"
+    ]
+   ],
+   "kind": "news",
+   "date": "2026-12-24",
+   "no": 19,
+   "live": true,
+   "riddle": {
+    "topics": [
+     "ai",
+     "cloud"
+    ],
+    "q": "I was built for video games, but I made deep learning practical. What am I?",
+    "hint": "Three letters",
+    "a": "The GPU",
+    "why": "GPUs do thousands of multiplications in parallel, exactly what neural networks need."
+   }
   }
  ]
 }
