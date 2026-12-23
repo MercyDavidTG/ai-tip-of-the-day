@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-23 13:25",
+ "last_run_ist": "2026-12-23 21:18",
  "send_day": "2026-12-24",
  "mode": "live",
  "state": "ready",
  "subject": "Snowflake AI functions are now faster and cheaper",
  "kind": "news",
- "candidates": 20,
- "rounds": 1,
+ "candidates": 31,
+ "rounds": 2,
  "swaps": 0
 }
