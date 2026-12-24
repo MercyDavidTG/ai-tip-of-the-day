@@ -1,7 +1,8 @@
-2026-12-24 14:23:04 Send day Fri 25 Dec (LIVE): 12 candidates, 12 new since last run, no mail yet
-2026-12-24 14:23:04   asking the model (7236 characters)
-2026-12-24 14:23:09   answered by gemini-3.5-flash-lite
-2026-12-24 14:23:09   picked [data/data] AWS Big Data Blog: Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context
-2026-12-24 14:23:10   asking the model (16313 characters)
-2026-12-24 14:23:13   answered by gemini-3.5-flash-lite
-2026-12-24 14:23:13 Published #20 [news/data] Help AI agents query your Amazon Redshift data | Insights #20 (62 words, riddle: Look-ahead leakage) to the TEAM feed
+2026-12-24 22:01:08 Send day Fri 25 Dec (LIVE): 24 candidates, 13 new since last run, current: [news] Help AI agents query your Amazon Redshift data
+2026-12-24 22:01:08   asking the model (10724 characters)
+2026-12-24 22:01:10   answered by gemini-3.5-flash-lite
+2026-12-24 22:01:10   picked [agents/dev] The Decoder: How Claude Code's creator Boris Cherny changed the way he works with his own tool
+2026-12-24 22:01:12   asking the model (18499 characters)
+2026-12-24 22:01:20   answered by gemini-3.5-flash-lite
+2026-12-24 22:01:20 Swapped the insight for a better one: How to run autonomous Claude Code tasks in the cloud
+2026-12-24 22:01:20 Published #20 [news/dev] How to run autonomous Claude Code tasks in the cloud | Insights #20 (52 words, riddle: An off-by-one error) to the TEAM feed

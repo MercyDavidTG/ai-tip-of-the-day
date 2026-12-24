@@ -809,26 +809,30 @@
    }
   },
   {
-   "subject": "Help AI agents query your Amazon Redshift data",
-   "preheader": "Amazon Redshift now publishes metadata directly to the AWS Glue Data Catalog.",
-   "context": "Amazon Redshift now publishes metadata to the AWS Glue Data Catalog so AI agents can query your data.",
+   "subject": "How to run autonomous Claude Code tasks in the cloud",
+   "preheader": "Boris Cherny shares how he automated most of his development workflow.",
+   "context": "Move your development workflow to the cloud so Claude can run unattended for hours or days.",
    "steps": [
-    "Turn on auto-discovery in the AWS Glue console.",
-    "Deploy the AWS CloudFormation stack to load data.",
-    "Create the AWS Context connection and agent context."
+    "Run `/permissions` to configure auto mode.",
+    "Place the `verify` skill in `.claude/skills/`.",
+    "Run `/code-review medium` in a session."
    ],
    "takeaways": [
-    "Prevents incorrect answers from AI data queries.",
-    "Improves semantic search across data warehouses.",
-    "Saves time by removing manual crawler work."
+    "Prevents stalled sessions at security prompts.",
+    "Improves reliability and quality of reviews.",
+    "Saves time on routine code maintenance."
    ],
-   "lane": "data",
-   "topic": "data",
-   "trust": "official",
+   "lane": "agents",
+   "topic": "dev",
+   "trust": "reported",
    "sources": [
     [
-     "AWS Big Data Blog",
-     "https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/"
+     "The Decoder",
+     "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/"
+    ],
+    [
+     "TechCrunch AI",
+     "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
     ]
    ],
    "kind": "news",
@@ -837,13 +841,12 @@
    "live": true,
    "riddle": {
     "topics": [
-     "ml",
-     "data"
+     "dev"
     ],
-    "q": "You shuffled a sales time series before the train/test split, and the model looks brilliant. What sneaked in?",
-    "hint": "Information from the future",
-    "a": "Look-ahead leakage",
-    "why": "Shuffling lets the model train on days after the ones it is tested on. Split time series by date."
+    "q": "I start counting at 0 while you count from 1, and together we break your loop. What am I?",
+    "hint": "Off by...",
+    "a": "An off-by-one error",
+    "why": "Most boundary bugs come from 0 vs 1 and < vs <=. Test the first and last item."
    }
   }
  ]
