@@ -1073,6 +1073,42 @@
           "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/"
         ]
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "lane": "data",
+      "trust": "official",
+      "read_min": 2,
+      "headline": "Auto-publish Redshift metadata to AWS Glue so AI agents query with context",
+      "buzz": "Turn on auto-discovery in AWS Glue so Amazon Redshift publishes database, table, and view metadata without crawlers. AWS Context turns those assets and shared glossary terms into a searchable context graph. AI agents like Claude Code and Amazon Bedrock AgentCore can search by meaning via MCP tools and run governed SQL.",
+      "stats": [
+        [
+          "207 or later",
+          "Min Redshift patch for own clusters"
+        ],
+        [
+          "1 vs 201",
+          "BIRD answer with vs without glossary"
+        ],
+        [
+          "17 terms",
+          "Sample glossary in BIRD walkthrough"
+        ]
+      ],
+      "why": "Running `SHOW` or `information_schema` queries per warehouse competes with production compute, and prompt-file definitions drift across agents. Centralizing metadata and glossary terms in AWS Glue keeps definitions consistent, prevents misreading stored values like `0.18`, and enforces Redshift row-level security and masking.",
+      "try": "In the AWS Glue console, open Catalog settings, choose the Encryption tab, and confirm it does not use `aws/glue`. Next, choose Search and Enable auto-discovery until mode shows `OPTED_IN`. Then open the AWS Context console, choose Connections and Create connection, pick Amazon Redshift, and either link your namespace or test with `bird-demo.yaml`.",
+      "act": "",
+      "watch": [
+        "Review AWS Glue read permissions before enabling auto-discovery, and connect AWS Context with a least-privilege database user instead of a superuser, which bypasses row-level security and masking.",
+        "Catalog encryption using `aws/glue` blocks asset search and business context, so switch to a customer managed AWS KMS key or remove catalog encryption; also, paused clusters do not publish until running."
+      ],
+      "also": "You can also scan your data with the open source Context Ontology Accelerator (COA), now in preview, to generate a first-cut ontology for experts to refine in the AWS Context console.",
+      "sources": [
+        [
+          "AWS Big Data Blog",
+          "https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/"
+        ]
+      ]
     }
   ]
 }

@@ -1,12 +1,14 @@
-2026-12-23 12:47:30 Curating the insight for Thu 24 Dec 2026
-2026-12-23 12:47:49 32 fresh candidates from the feeds
-2026-12-23 12:47:49   asking the model (14098 characters, about 3524 tokens)
-2026-12-23 12:47:55   gemini-3.8-flash: 503, waiting 30 s and trying again
-2026-12-23 12:52:25   model gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)
-2026-12-23 12:52:35   answered by gemini-4-hydrogen
-2026-12-23 12:52:35 Picked #5 [agents] AWS Machine Learning Blog: Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock
-2026-12-23 12:52:35   asking the model (23594 characters, about 5898 tokens)
-2026-12-23 12:56:35   model gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)
-2026-12-23 12:57:36   answered by gemini-4-hydrogen
-2026-12-23 12:57:36 Picked [agents/official] Deploy a self-correcting Text-to-SQL agent with two-stage caching
-2026-12-23 12:57:36 HOLD is on (v2/HOLD): 2026-12-24 is saved to the v2 test page only, the team feed is not touched.
+2026-12-24 12:57:41 Curating the insight for Fri 25 Dec 2026
+2026-12-24 12:57:52 17 fresh candidates from the feeds
+2026-12-24 12:57:52   asking the model (9581 characters, about 2395 tokens)
+2026-12-24 12:58:18   gemini-3.8-flash: 503, waiting 30 s and trying again
+2026-12-24 12:58:51   model gemini-3.8-flash: 503 '{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
+2026-12-24 13:02:01   gemini-4-hydrogen: 503, waiting 30 s and trying again
+2026-12-24 13:02:33   model gemini-4-hydrogen: 503 '{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
+2026-12-24 13:03:06   answered by gemini-3.6-flash
+2026-12-24 13:03:06 Picked #3 [data] AWS Big Data Blog: Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context
+2026-12-24 13:03:06   asking the model (24303 characters, about 6075 tokens)
+2026-12-24 13:07:06   model gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)
+2026-12-24 13:07:29   answered by gemini-4-hydrogen
+2026-12-24 13:07:29 Picked [data/official] Auto-publish Redshift metadata to AWS Glue so AI agents query with context
+2026-12-24 13:07:29 HOLD is on (v2/HOLD): 2026-12-25 is saved to the v2 test page only, the team feed is not touched.
