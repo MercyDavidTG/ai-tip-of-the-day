@@ -807,6 +807,44 @@
     "a": "The GPU",
     "why": "GPUs do thousands of multiplications in parallel, exactly what neural networks need."
    }
+  },
+  {
+   "subject": "Help AI agents query your Amazon Redshift data",
+   "preheader": "Amazon Redshift now publishes metadata directly to the AWS Glue Data Catalog.",
+   "context": "Amazon Redshift now publishes metadata to the AWS Glue Data Catalog so AI agents can query your data.",
+   "steps": [
+    "Turn on auto-discovery in the AWS Glue console.",
+    "Deploy the AWS CloudFormation stack to load data.",
+    "Create the AWS Context connection and agent context."
+   ],
+   "takeaways": [
+    "Prevents incorrect answers from AI data queries.",
+    "Improves semantic search across data warehouses.",
+    "Saves time by removing manual crawler work."
+   ],
+   "lane": "data",
+   "topic": "data",
+   "trust": "official",
+   "sources": [
+    [
+     "AWS Big Data Blog",
+     "https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/"
+    ]
+   ],
+   "kind": "news",
+   "date": "2026-12-25",
+   "no": 20,
+   "live": true,
+   "riddle": {
+    "topics": [
+     "ml",
+     "data"
+    ],
+    "q": "You shuffled a sales time series before the train/test split, and the model looks brilliant. What sneaked in?",
+    "hint": "Information from the future",
+    "a": "Look-ahead leakage",
+    "why": "Shuffling lets the model train on days after the ones it is tested on. Split time series by date."
+   }
   }
  ]
 }
