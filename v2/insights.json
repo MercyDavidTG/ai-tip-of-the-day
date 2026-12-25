@@ -1109,6 +1109,42 @@
           "https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/"
         ]
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "lane": "agents",
+      "trust": "official",
+      "read_min": 2,
+      "headline": "Route internal MCP servers past custom HTTP proxies in Copilot for JetBrains",
+      "buzz": "GitHub Copilot for JetBrains now supports MCP elicitation and lets you exclude internal hosts from custom HTTP proxies. When an MCP server asks for input during a tool call, you can respond via an in-chat form or browser link. You can also review agent tool runs using `Comment` or `Copy Command`.",
+      "stats": [
+        [
+          "24 Dec",
+          "JetBrains Copilot update release"
+        ],
+        [
+          "5.6",
+          "Claude Opus and Sonnet in Copilot"
+        ],
+        [
+          "18 Dec",
+          "Older Copilot models retired"
+        ]
+      ],
+      "why": "Custom HTTP proxies can block Copilot from reaching internal hosts. Adding internal MCP servers to the bypass list keeps your proxy configured for outside traffic while letting Copilot agents connect directly. MCP elicitation also ensures agent tool calls do not stall when an MCP server needs input.",
+      "try": "In JetBrains, open `Settings > GitHub Copilot > Network`. Under `No proxy for`, add your internal hostnames to reach private MCP servers directly without breaking your proxy setup. Next time Copilot agent runs an MCP tool requiring user parameters, respond directly inside the chat form or follow the browser link.",
+      "act": "",
+      "watch": [
+        "The `Allow creating new sessions` remote access setting is enabled by default, and those sessions appear as shared after the first message arrives.",
+        "Enabling sandbox in enterprise managed settings disables the local harness."
+      ],
+      "also": "You can also schedule preview automations using a cron trigger, or move inline edits into Copilot Chat by selecting `Continue in Chat`.",
+      "sources": [
+        [
+          "GitHub Changelog",
+          "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+        ]
+      ]
     }
   ]
 }

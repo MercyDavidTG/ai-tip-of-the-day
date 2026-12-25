@@ -1,14 +1,9 @@
-2026-12-24 12:57:41 Curating the insight for Fri 25 Dec 2026
-2026-12-24 12:57:52 17 fresh candidates from the feeds
-2026-12-24 12:57:52   asking the model (9581 characters, about 2395 tokens)
-2026-12-24 12:58:18   gemini-3.8-flash: 503, waiting 30 s and trying again
-2026-12-24 12:58:51   model gemini-3.8-flash: 503 '{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
-2026-12-24 13:02:01   gemini-4-hydrogen: 503, waiting 30 s and trying again
-2026-12-24 13:02:33   model gemini-4-hydrogen: 503 '{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n'
-2026-12-24 13:03:06   answered by gemini-3.6-flash
-2026-12-24 13:03:06 Picked #3 [data] AWS Big Data Blog: Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context
-2026-12-24 13:03:06   asking the model (24303 characters, about 6075 tokens)
-2026-12-24 13:07:06   model gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)
-2026-12-24 13:07:29   answered by gemini-4-hydrogen
-2026-12-24 13:07:29 Picked [data/official] Auto-publish Redshift metadata to AWS Glue so AI agents query with context
-2026-12-24 13:07:29 HOLD is on (v2/HOLD): 2026-12-25 is saved to the v2 test page only, the team feed is not touched.
+2026-12-25 13:11:37 Curating the insight for Mon 28 Dec 2026
+2026-12-25 13:11:49 6 fresh candidates from the feeds
+2026-12-25 13:11:49   asking the model (6062 characters, about 1515 tokens)
+2026-12-25 13:15:17   answered by gemini-3.8-flash
+2026-12-25 13:15:17 Picked #1 [agents] GitHub Changelog: Automations cron trigger and more in Copilot for JetBrains
+2026-12-25 13:15:17   asking the model (8885 characters, about 2221 tokens)
+2026-12-25 13:16:43   answered by gemini-3.8-flash
+2026-12-25 13:16:43 Picked [agents/official] Route internal MCP servers past custom HTTP proxies in Copilot for JetBrains
+2026-12-25 13:16:43 HOLD is on (v2/HOLD): 2026-12-28 is saved to the v2 test page only, the team feed is not touched.
