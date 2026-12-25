@@ -1,4 +1,2 @@
-2026-12-25 22:06:40 Send day Mon 28 Dec (LIVE): 12 candidates, 8 new since last run, current: [evergreen] Print debugging, but with labels for free
-2026-12-25 22:06:40   asking the model (7135 characters)
-2026-12-25 22:06:40   answered by gemini-3.5-flash-lite
-2026-12-25 22:06:40   pick: SKIP: No official or multi-sourced item from the list matches the strict criteria for a practical technical insight for data scientists and developers
+2026-12-26 03:08:22   ! The Decoder: HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr
+2026-12-26 03:08:23 Send day Mon 28 Dec (LIVE): 7 candidates, 0 new since last run, current: [evergreen] Print debugging, but with labels for free
