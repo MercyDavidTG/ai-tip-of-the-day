@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-25 07:22",
- "send_day": "2026-12-25",
+ "last_run_ist": "2026-12-25 14:31",
+ "send_day": "2026-12-28",
  "mode": "live",
  "state": "ready",
- "subject": "How to run autonomous Claude Code tasks in the cloud",
- "kind": "news",
- "candidates": 22,
- "rounds": 4,
- "swaps": 1
+ "subject": "Print debugging, but with labels for free",
+ "kind": "evergreen",
+ "candidates": 4,
+ "rounds": 1,
+ "swaps": 0
 }

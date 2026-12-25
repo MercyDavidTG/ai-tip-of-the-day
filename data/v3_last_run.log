@@ -1,5 +1,6 @@
-2026-12-25 07:23:12   ! The Decoder: HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutEr
-2026-12-25 07:23:12 Send day Fri 25 Dec (LIVE): 22 candidates, 2 new since last run, current: [news] How to run autonomous Claude Code tasks in the cloud
-2026-12-25 07:23:12   asking the model (10035 characters)
-2026-12-25 07:23:13   answered by gemini-3.5-flash-lite
-2026-12-25 07:23:13   pick: SKIP: keep
+2026-12-25 14:31:10 Send day Mon 28 Dec (LIVE): 4 candidates, 4 new since last run, no mail yet
+2026-12-25 14:31:10   asking the model (4901 characters)
+2026-12-25 14:31:10   answered by gemini-3.5-flash-lite
+2026-12-25 14:31:10   pick: SKIP: No items provided or matched the strict criteria published since the specified date.
+2026-12-25 14:31:10 No fresh insight ready - evergreen tip 'python-fstring-equals' is in place (later runs may replace it).
+2026-12-25 14:31:10 Published #21 [evergreen/python] Print debugging, but with labels for free | Insights #21 (42 words, riddle: 2) to the TEAM feed
