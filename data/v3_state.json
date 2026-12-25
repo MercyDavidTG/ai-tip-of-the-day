@@ -4,10 +4,18 @@
  "seen": [
   "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
   "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+  "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+  "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
   "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-  "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/"
+  "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+  "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+  "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+  "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+  "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+  "https://tldr.tech/ai/2026-12-25",
+  "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
  ],
- "rounds": 1,
+ "rounds": 2,
  "swaps": 0,
  "last_failed": false
 }
