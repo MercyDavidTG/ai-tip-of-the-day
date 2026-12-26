@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-26 20:48",
+ "last_run_ist": "2026-12-27 01:13",
  "send_day": "2026-12-28",
  "mode": "live",
  "state": "ready",
  "subject": "Claude Opus 5.6 is silently deleting your data",
  "kind": "news",
  "candidates": 17,
- "rounds": 5,
+ "rounds": 6,
  "swaps": 0
 }
