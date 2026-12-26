@@ -3,6 +3,7 @@
  "live": true,
  "seen": [
   "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+  "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
   "https://simonwillison.net/2026/Dec/24/dbshare-town/",
   "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
   "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
@@ -10,6 +11,7 @@
   "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
   "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
   "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+  "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
   "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
   "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
   "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
@@ -31,7 +33,7 @@
   "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
   "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
  ],
- "rounds": 6,
+ "rounds": 7,
  "swaps": 0,
  "last_failed": false
 }
