@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-26 14:10",
+ "last_run_ist": "2026-12-26 20:48",
  "send_day": "2026-12-28",
  "mode": "live",
  "state": "ready",
- "subject": "Print debugging, but with labels for free",
- "kind": "evergreen",
- "candidates": 15,
- "rounds": 4,
+ "subject": "Claude Opus 5.6 is silently deleting your data",
+ "kind": "news",
+ "candidates": 17,
+ "rounds": 5,
  "swaps": 0
 }

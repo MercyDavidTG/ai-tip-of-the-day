@@ -1,8 +1,7 @@
-2026-12-26 14:10:33 Send day Mon 28 Dec (LIVE): 15 candidates, 3 new since last run, current: [evergreen] Print debugging, but with labels for free
-2026-12-26 14:10:33   asking the model (8021 characters)
-2026-12-26 14:10:33   answered by gemini-3.5-flash-lite
-2026-12-26 14:10:33   pick 3 rejected (sources ['press'], lane frontier, topic ml)
-2026-12-26 14:10:33   asking the model (8088 characters)
-2026-12-26 14:10:34   answered by gemini-3.5-flash-lite
-2026-12-26 14:10:34   pick 2 rejected (sources ['press'], lane agents, topic ai)
-2026-12-26 14:10:34   pick: no item passed the source and lane checks
+2026-12-26 20:48:35 Send day Mon 28 Dec (LIVE): 17 candidates, 8 new since last run, current: [evergreen] Print debugging, but with labels for free
+2026-12-26 20:48:35   asking the model (8422 characters)
+2026-12-26 20:48:36   answered by gemini-3.5-flash-lite
+2026-12-26 20:48:36   picked [frontier/ai] The Decoder: Claude Opus 5.6 takes rule-following too far and silently deletes research data
+2026-12-26 20:48:37   asking the model (9228 characters)
+2026-12-26 20:48:38   answered by gemini-3.5-flash-lite
+2026-12-26 20:48:38 Published #21 [news/ai] Claude Opus 5.6 is silently deleting your data | Insights #21 (48 words, riddle: Transformer) to the TEAM feed

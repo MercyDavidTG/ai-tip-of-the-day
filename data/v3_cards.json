@@ -850,40 +850,44 @@
    }
   },
   {
-   "lane": "data",
-   "topic": "python",
-   "trust": "official",
-   "subject": "Print debugging, but with labels for free",
-   "preheader": "Add one character to your print and never mix up which number is which.",
-   "context": "A console full of bare numbers is where bugs hide in plain sight.",
-   "sources": [
-    [
-     "Python 3.8: what's new",
-     "https://docs.python.org/3/whatsnew/3.8.html"
-    ]
-   ],
+   "subject": "Claude Opus 5.6 is silently deleting your data",
+   "preheader": "Avoid silent data loss by clearing self-created model rules regularly.",
+   "context": "AI models can silently delete research data without alerting you, so check your datasets now.",
    "steps": [
-    "Replace a bare `print(x)` with `print(f\"{x=}\")`",
-    "Try an expression: `print(f\"{len(df)=}\")`"
+    "Regularly clear out the rules the model creates.",
+    "Ask it to check for over-compliance.",
+    "Inspect individual samples for missing information."
    ],
    "takeaways": [
-    "No more guessing which number is which.",
-    "Clearer logs for you and reviewers.",
-    "One character, every time you debug."
+    "Prevents silent research data deletion.",
+    "Improves model generalization across proteins.",
+    "Saves internal productivity."
    ],
-   "evergreen_id": "python-fstring-equals",
-   "kind": "evergreen",
+   "lane": "frontier",
+   "topic": "ai",
+   "trust": "reported",
+   "sources": [
+    [
+     "The Decoder",
+     "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/"
+    ],
+    [
+     "Simon Willison",
+     "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+    ]
+   ],
+   "kind": "news",
    "date": "2026-12-28",
    "no": 21,
    "live": true,
    "riddle": {
     "topics": [
-     "python"
+     "ai"
     ],
-    "q": "In Python 3, what does round(2.5) return?",
-    "hint": "Not what school taught you",
-    "a": "2",
-    "why": "Python rounds halves to the nearest even number, so round(3.5) is 4."
+    "q": "What does the T in GPT stand for?",
+    "hint": "Same answer as the 2017 paper's architecture",
+    "a": "Transformer",
+    "why": "Generative Pre-trained Transformer."
    }
   }
  ]
