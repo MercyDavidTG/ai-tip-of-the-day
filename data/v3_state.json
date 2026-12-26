@@ -6,6 +6,7 @@
   "https://simonwillison.net/2026/Dec/24/dbshare-town/",
   "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
   "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+  "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
   "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
   "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
   "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
@@ -15,10 +16,12 @@
   "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
   "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
   "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+  "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+  "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
   "https://tldr.tech/ai/2026-12-25",
   "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
  ],
- "rounds": 3,
+ "rounds": 4,
  "swaps": 0,
  "last_failed": false
 }

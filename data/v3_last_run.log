@@ -1,4 +1,8 @@
-2026-12-26 07:18:16 Send day Mon 28 Dec (LIVE): 14 candidates, 3 new since last run, current: [evergreen] Print debugging, but with labels for free
-2026-12-26 07:18:16   asking the model (7720 characters)
-2026-12-26 07:18:20   answered by gemini-3.5-flash-lite
-2026-12-26 07:18:20   pick: SKIP: None of the items meet the criteria for a 30-second technical insight email that our data science and technology team can apply directly in thei
+2026-12-26 14:10:33 Send day Mon 28 Dec (LIVE): 15 candidates, 3 new since last run, current: [evergreen] Print debugging, but with labels for free
+2026-12-26 14:10:33   asking the model (8021 characters)
+2026-12-26 14:10:33   answered by gemini-3.5-flash-lite
+2026-12-26 14:10:33   pick 3 rejected (sources ['press'], lane frontier, topic ml)
+2026-12-26 14:10:33   asking the model (8088 characters)
+2026-12-26 14:10:34   answered by gemini-3.5-flash-lite
+2026-12-26 14:10:34   pick 2 rejected (sources ['press'], lane agents, topic ai)
+2026-12-26 14:10:34   pick: no item passed the source and lane checks
