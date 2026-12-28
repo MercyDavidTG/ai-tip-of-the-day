@@ -19,6 +19,7 @@
   "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
   "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
   "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
   "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
   "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
   "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
@@ -45,7 +46,7 @@
   "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
   "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
  ],
- "rounds": 9,
+ "rounds": 10,
  "swaps": 0,
  "last_failed": false
 }
