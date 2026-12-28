@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-28 06:36",
- "send_day": "2026-12-28",
+ "last_run_ist": "2026-12-28 13:38",
+ "send_day": "2026-12-29",
  "mode": "live",
  "state": "ready",
- "subject": "Claude Opus 5.6 is silently deleting your data",
+ "subject": "Gemini models now block encryption breaking tasks",
  "kind": "news",
- "candidates": 24,
- "rounds": 10,
+ "candidates": 3,
+ "rounds": 1,
  "swaps": 0
 }

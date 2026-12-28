@@ -889,6 +889,47 @@
     "a": "Transformer",
     "why": "Generative Pre-trained Transformer."
    }
+  },
+  {
+   "subject": "Gemini models now block encryption breaking tasks",
+   "preheader": "Google introduces new safeguards for Carbon and Neon models.",
+   "context": "Google added safeguards to Gemini models to prevent breaking encryption.",
+   "steps": [
+    "Use `Gemini` for defensive security and teaching.",
+    "Port code to post-quantum cryptography safely.",
+    "Secure software using standard cryptographic libraries."
+   ],
+   "takeaways": [
+    "Prevents breaking widely used cryptographic schemes.",
+    "Improves digital infrastructure and cybersecurity capabilities.",
+    "Saves time during quantum-resistant transitions."
+   ],
+   "lane": "frontier",
+   "topic": "security",
+   "trust": "reported",
+   "sources": [
+    [
+     "The Decoder",
+     "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/"
+    ],
+    [
+     "TechCrunch AI",
+     "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    ]
+   ],
+   "kind": "news",
+   "date": "2026-12-29",
+   "no": 22,
+   "live": true,
+   "riddle": {
+    "topics": [
+     "security"
+    ],
+    "q": "What should never go into a Git commit, a public AI chat or a screenshot?",
+    "hint": "Keys to the kingdom",
+    "a": "Secrets: passwords, API keys and tokens",
+    "why": "Once shared, assume a secret is leaked and rotate it."
+   }
   }
  ]
 }
