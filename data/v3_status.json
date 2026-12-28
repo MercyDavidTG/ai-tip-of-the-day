@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-28 13:38",
+ "last_run_ist": "2026-12-29 00:32",
  "send_day": "2026-12-29",
  "mode": "live",
  "state": "ready",
  "subject": "Gemini models now block encryption breaking tasks",
  "kind": "news",
- "candidates": 3,
- "rounds": 1,
+ "candidates": 22,
+ "rounds": 2,
  "swaps": 0
 }
