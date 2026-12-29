@@ -1,4 +1,10 @@
-2026-12-29 07:55:15 Send day Tue 29 Dec (LIVE): 25 candidates, 3 new since last run, current: [news] Gemini models now block encryption breaking tasks
-2026-12-29 07:55:15   asking the model (10995 characters)
-2026-12-29 07:55:18   answered by gemini-3.5-flash-lite
-2026-12-29 07:55:18   pick: SKIP: current pick is already set and valid
+2026-12-29 15:33:08 Send day Wed 30 Dec (LIVE): 5 candidates, 5 new since last run, no mail yet
+2026-12-29 15:33:08   asking the model (5080 characters)
+2026-12-29 15:33:08   answered by gemini-3.5-flash-lite
+2026-12-29 15:33:08   pick 5 rejected (sources ['press'], lane agents, topic prompting)
+2026-12-29 15:33:08   asking the model (5147 characters)
+2026-12-29 15:33:14   answered by gemini-3.5-flash-lite
+2026-12-29 15:33:14   pick 1 rejected (sources ['press'], lane agents, topic dev)
+2026-12-29 15:33:14   pick: no item passed the source and lane checks
+2026-12-29 15:33:14 No fresh insight ready - evergreen tip 'python-fstring-equals' is in place (later runs may replace it).
+2026-12-29 15:33:14 Published #23 [evergreen/python] Print debugging, but with labels for free | Insights #23 (42 words, riddle: 2) to the TEAM feed
