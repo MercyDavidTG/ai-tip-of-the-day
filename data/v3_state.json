@@ -12,6 +12,9 @@
   "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448",
   "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
   "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+  "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+  "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
   "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
   "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
   "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
@@ -26,7 +29,7 @@
   "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
   "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
  ],
- "rounds": 2,
+ "rounds": 3,
  "swaps": 0,
  "last_failed": false
 }
