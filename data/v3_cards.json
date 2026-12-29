@@ -932,40 +932,41 @@
    }
   },
   {
-   "lane": "data",
-   "topic": "python",
-   "trust": "official",
-   "subject": "Print debugging, but with labels for free",
-   "preheader": "Add one character to your print and never mix up which number is which.",
-   "context": "A console full of bare numbers is where bugs hide in plain sight.",
-   "sources": [
-    [
-     "Python 3.8: what's new",
-     "https://docs.python.org/3/whatsnew/3.8.html"
-    ]
-   ],
+   "subject": "Governed model access for unattended agents",
+   "preheader": "Run coding agents on Amazon Bedrock AgentCore without AWS credentials.",
+   "context": "Give unattended coding agents secure model access using OAuth client credentials instead of AWS credentials.",
    "steps": [
-    "Replace a bare `print(x)` with `print(f\"{x=}\")`",
-    "Try an expression: `print(f\"{len(df)=}\")`"
+    "Run `python setup.py --region us-east-1` to provision the gateway.",
+    "Run `python verify.py` to check model capabilities through the gateway.",
+    "Run `python deploy.py --region us-east-1` to build and deploy the agent."
    ],
    "takeaways": [
-    "No more guessing which number is which.",
-    "Clearer logs for you and reviewers.",
-    "One character, every time you debug."
+    "Prevents unattended agents from using AWS credentials.",
+    "Improves security via short-lived JWT authentication.",
+    "Saves manual effort with automated OAuth setup."
    ],
-   "evergreen_id": "python-fstring-equals",
-   "kind": "evergreen",
+   "lane": "aws",
+   "topic": "cloud",
+   "trust": "official",
+   "sources": [
+    [
+     "AWS Machine Learning Blog",
+     "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/"
+    ]
+   ],
+   "kind": "news",
    "date": "2026-12-30",
    "no": 23,
    "live": true,
    "riddle": {
     "topics": [
-     "python"
+     "dev",
+     "cloud"
     ],
-    "q": "In Python 3, what does round(2.5) return?",
-    "hint": "Not what school taught you",
-    "a": "2",
-    "why": "Python rounds halves to the nearest even number, so round(3.5) is 4."
+    "q": "Which cron schedule runs every single minute?",
+    "hint": "Five of the same character",
+    "a": "* * * * *",
+    "why": "Minute, hour, day of month, month, day of week: all stars means every minute."
    }
   }
  ]

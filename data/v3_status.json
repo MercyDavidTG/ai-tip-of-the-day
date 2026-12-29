@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-29 15:32",
+ "last_run_ist": "2026-12-29 23:33",
  "send_day": "2026-12-30",
  "mode": "live",
  "state": "ready",
- "subject": "Print debugging, but with labels for free",
- "kind": "evergreen",
- "candidates": 5,
- "rounds": 1,
+ "subject": "Governed model access for unattended agents",
+ "kind": "news",
+ "candidates": 23,
+ "rounds": 2,
  "swaps": 0
 }
