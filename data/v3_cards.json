@@ -970,40 +970,40 @@
    }
   },
   {
-   "lane": "data",
-   "topic": "python",
-   "trust": "official",
-   "subject": "Print debugging, but with labels for free",
-   "preheader": "Add one character to your print and never mix up which number is which.",
-   "context": "A console full of bare numbers is where bugs hide in plain sight.",
-   "sources": [
-    [
-     "Python 3.8: what's new",
-     "https://docs.python.org/3/whatsnew/3.8.html"
-    ]
-   ],
+   "subject": "Pair Claude Code with Docker Sandboxes",
+   "preheader": "Run agents without permission prompts using local microVMs.",
+   "context": "Docker Sandboxes runs Claude Code in a microVM so you can safely skip approval prompts.",
    "steps": [
-    "Replace a bare `print(x)` with `print(f\"{x=}\")`",
-    "Try an expression: `print(f\"{len(df)=}\")`"
+    "Run `brew install docker/tap/sbx` to install the sandbox tool.",
+    "Run `sbx login` to authenticate your session.",
+    "Run `sbx run --clone --name pairing-demo claude .` to start."
    ],
    "takeaways": [
-    "No more guessing which number is which.",
-    "Clearer logs for you and reviewers.",
-    "One character, every time you debug."
+    "Prevents constant manual permission prompts.",
+    "Improves agent safety with isolated microVMs.",
+    "Saves hours of repetitive approval effort."
    ],
-   "evergreen_id": "python-fstring-equals",
-   "kind": "evergreen",
+   "lane": "docker",
+   "topic": "dev",
+   "trust": "official",
+   "sources": [
+    [
+     "Docker Blog",
+     "https://www.docker.com/blog/best-tools-claude-code/"
+    ]
+   ],
+   "kind": "news",
    "date": "2026-12-31",
    "no": 24,
    "live": true,
    "riddle": {
     "topics": [
-     "python"
+     "dev"
     ],
-    "q": "In Python 3, what does round(2.5) return?",
-    "hint": "Not what school taught you",
-    "a": "2",
-    "why": "Python rounds halves to the nearest even number, so round(3.5) is 4."
+    "q": "In a regular expression, which single character matches any character except a newline?",
+    "hint": "It ends this sentence",
+    "a": "The dot",
+    "why": "Use \\. to match a real full stop."
    }
   }
  ]

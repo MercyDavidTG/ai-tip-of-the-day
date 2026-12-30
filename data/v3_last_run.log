@@ -1,9 +1,7 @@
-2026-12-30 16:50:11 Send day Thu 31 Dec (LIVE): 12 candidates, 12 new since last run, no mail yet
-2026-12-30 16:50:11   asking the model (7230 characters)
-2026-12-30 16:50:11   answered by gemini-3.5-flash-lite
-2026-12-30 16:50:11   pick 9 rejected (sources ['press'], lane frontier, topic ai)
-2026-12-30 16:50:11   asking the model (7297 characters)
-2026-12-30 16:50:13   answered by gemini-3.5-flash-lite
-2026-12-30 16:50:13   pick: SKIP: No items meet the quality and relevance bar for a technical data science and tech team on December 31, 2026. Items 1, 2, and 6 are executive gos
-2026-12-30 16:50:13 No fresh insight ready - evergreen tip 'python-fstring-equals' is in place (later runs may replace it).
-2026-12-30 16:50:13 Published #24 [evergreen/python] Print debugging, but with labels for free | Insights #24 (42 words, riddle: 2) to the TEAM feed
+2026-12-31 00:14:17 Send day Thu 31 Dec (LIVE): 30 candidates, 21 new since last run, current: [evergreen] Print debugging, but with labels for free
+2026-12-31 00:14:17   asking the model (12100 characters)
+2026-12-31 00:14:18   answered by gemini-3.5-flash-lite
+2026-12-31 00:14:18   picked [docker/dev] Docker Blog: 6 Best Tools to Pair with Claude Code
+2026-12-31 00:14:19   asking the model (16153 characters)
+2026-12-31 00:14:21   answered by gemini-3.5-flash-lite
+2026-12-31 00:14:21 Published #24 [news/dev] Pair Claude Code with Docker Sandboxes | Insights #24 (58 words, riddle: The dot) to the TEAM feed
