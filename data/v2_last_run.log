@@ -1,7 +1,12 @@
-2026-12-29 13:52:29 Curating the insight for Wed 30 Dec 2026
-2026-12-29 13:53:04   ! Hacker News front page (300+ points): HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage?points=300 (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7fb6629837d0>, 'Connection to hnrss.org timed out. (connect timeout=25)'))
-2026-12-29 13:53:04 8 fresh candidates from the feeds
-2026-12-29 13:53:04   asking the model (6664 characters, about 1666 tokens)
-2026-12-29 13:53:08   gemini-3.8-flash: 503, waiting 30 s and trying again
-2026-12-29 13:57:26   answered by gemini-3.8-flash
-2026-12-29 13:57:26 Skipped the day: SKIP: None of the items provide an actionable tip, tool update, or workflow technique relevant to the team's data science, ML, or cloud workflows.
+2026-12-30 12:00:11 Curating the insight for Thu 31 Dec 2026
+2026-12-30 12:00:22   ! Hacker News front page (300+ points): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-30 12:00:22 12 fresh candidates from the feeds
+2026-12-30 12:00:22   asking the model (7791 characters, about 1947 tokens)
+2026-12-30 12:04:22   model gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)
+2026-12-30 12:04:33   answered by gemini-4-hydrogen
+2026-12-30 12:04:33 Picked #2 [aws] AWS What's New: Amazon EC2 supports Organizations and OUs in Allowed AMIs
+2026-12-30 12:04:33   asking the model (5149 characters, about 1287 tokens)
+2026-12-30 12:08:33   model gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)
+2026-12-30 12:08:44   answered by gemini-4-hydrogen
+2026-12-30 12:08:44 Picked [aws/official] Allowlist EC2 AMIs by organization or OU instead of individual accounts
+2026-12-30 12:08:44 HOLD is on (v2/HOLD): 2026-12-31 is saved to the v2 test page only, the team feed is not touched.

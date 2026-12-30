@@ -1145,6 +1145,42 @@
           "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
         ]
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "lane": "aws",
+      "trust": "official",
+      "read_min": 2,
+      "headline": "Allowlist EC2 AMIs by organization or OU instead of individual accounts",
+      "buzz": "Amazon EC2 now lets you stamp an organization path onto new AMIs and reference organizations or organizational units (OUs) in Allowed AMIs. Instead of maintaining lists of individual accounts, you can allowlist AMIs across an organization or OU in one configuration. The feature works in all AWS Regions at no additional cost.",
+      "stats": [
+        [
+          "29 Dec",
+          "EC2 Allowed AMIs update"
+        ],
+        [
+          "All AWS Regions",
+          "Supported locations"
+        ],
+        [
+          "No additional cost",
+          "Extra charge for this feature"
+        ]
+      ],
+      "why": "When spinning up EC2 instances for data science workloads, managing allowed AMIs account by account is tedious. Using organization and OU paths lets you enforce AMI governance at scale with one rule, and lets AMI consumers identify and filter images by source organization.",
+      "try": "In Amazon EC2, turn on organization path stamping in a Region so every new AMI created there includes the owning account's organization path. Next, add your organization or organizational units (OUs) in Allowed AMIs to replace individual account lists with a single configuration.",
+      "act": "",
+      "watch": [
+        "EC2 adds the organization path to new AMIs created in the Region where you turn on stamping.",
+        "The stamped organization path stays on the AMI whether it is shared privately, across an organization, or made public."
+      ],
+      "also": "",
+      "sources": [
+        [
+          "AWS What's New",
+          "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/"
+        ]
+      ]
     }
   ]
 }
