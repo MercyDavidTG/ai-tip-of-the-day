@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2026-12-31 11:53",
+ "last_run_ist": "2026-12-31 20:25",
  "send_day": "2027-01-01",
  "mode": "live",
  "state": "ready",
  "subject": "Print debugging, but with labels for free",
  "kind": "evergreen",
- "candidates": 2,
- "rounds": 1,
+ "candidates": 10,
+ "rounds": 2,
  "swaps": 0
 }
