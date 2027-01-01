@@ -1,6 +1,4 @@
-2027-01-01 15:18:28 Send day Mon 04 Jan (LIVE): 7 candidates, 7 new since last run, no mail yet
-2027-01-01 15:18:28   asking the model (5521 characters)
-2027-01-01 15:18:32   answered by gemini-3.5-flash-lite
-2027-01-01 15:18:32   pick: SKIP: No items provided in the feed meet the criteria and date requirements (published since Friday 01 Jan 2027) with a reliable multi-source backing 
-2027-01-01 15:18:32 No fresh insight ready - evergreen tip 'python-breakpoint' is in place (later runs may replace it).
-2027-01-01 15:18:32 Published #26 [evergreen/python] Stop guessing: pause your code mid-run | Insights #26 (58 words, riddle: False) to the TEAM feed
+2027-01-01 23:43:51 Send day Mon 04 Jan (LIVE): 14 candidates, 7 new since last run, current: [evergreen] Stop guessing: pause your code mid-run
+2027-01-01 23:43:51   asking the model (7392 characters)
+2027-01-01 23:43:52   answered by gemini-3.5-flash-lite
+2027-01-01 23:43:52   pick: SKIP: No items meet the quality and relevance bar for a technical data science team without violating the negative constraints (security incidents, da
