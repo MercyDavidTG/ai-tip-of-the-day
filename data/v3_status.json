@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2027-01-01 07:41",
- "send_day": "2027-01-01",
+ "last_run_ist": "2027-01-01 15:18",
+ "send_day": "2027-01-04",
  "mode": "live",
  "state": "ready",
- "subject": "Print debugging, but with labels for free",
+ "subject": "Stop guessing: pause your code mid-run",
  "kind": "evergreen",
- "candidates": 16,
- "rounds": 4,
+ "candidates": 7,
+ "rounds": 1,
  "swaps": 0
 }

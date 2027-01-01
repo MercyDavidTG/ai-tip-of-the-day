@@ -1042,6 +1042,44 @@
     "a": "2",
     "why": "Python rounds halves to the nearest even number, so round(3.5) is 4."
    }
+  },
+  {
+   "lane": "data",
+   "topic": "python",
+   "trust": "official",
+   "subject": "Stop guessing: pause your code mid-run",
+   "preheader": "One built-in function beats ten print statements.",
+   "context": "Hunting a bug with print statements takes many runs. Pausing takes one.",
+   "sources": [
+    [
+     "Python docs: built-in functions",
+     "https://docs.python.org/3/library/functions.html"
+    ]
+   ],
+   "steps": [
+    "Add `breakpoint()` above the suspect line",
+    "Run the script and type a variable name to see its value",
+    "Type `c` to continue or `q` to quit"
+   ],
+   "takeaways": [
+    "Finds bugs in one run, not ten.",
+    "See every value at the exact moment.",
+    "No stray print statements left behind."
+   ],
+   "evergreen_id": "python-breakpoint",
+   "kind": "evergreen",
+   "date": "2027-01-04",
+   "no": 26,
+   "live": true,
+   "riddle": {
+    "topics": [
+     "python"
+    ],
+    "q": "In Python, is 'apple' < 'Banana' True or False?",
+    "hint": "Capital letters sort first",
+    "a": "False",
+    "why": "Uppercase letters sort before lowercase. Sort with key=str.lower."
+   }
   }
  ]
 }
