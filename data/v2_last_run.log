@@ -1,12 +1,5 @@
-2026-12-30 12:00:11 Curating the insight for Thu 31 Dec 2026
-2026-12-30 12:00:22   ! Hacker News front page (300+ points): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-2026-12-30 12:00:22 12 fresh candidates from the feeds
-2026-12-30 12:00:22   asking the model (7791 characters, about 1947 tokens)
-2026-12-30 12:04:22   model gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)
-2026-12-30 12:04:33   answered by gemini-4-hydrogen
-2026-12-30 12:04:33 Picked #2 [aws] AWS What's New: Amazon EC2 supports Organizations and OUs in Allowed AMIs
-2026-12-30 12:04:33   asking the model (5149 characters, about 1287 tokens)
-2026-12-30 12:08:33   model gemini-3.8-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=240)
-2026-12-30 12:08:44   answered by gemini-4-hydrogen
-2026-12-30 12:08:44 Picked [aws/official] Allowlist EC2 AMIs by organization or OU instead of individual accounts
-2026-12-30 12:08:44 HOLD is on (v2/HOLD): 2026-12-31 is saved to the v2 test page only, the team feed is not touched.
+2027-01-01 12:26:31 Curating the insight for Mon 04 Jan 2027
+2027-01-01 12:26:52 10 fresh candidates from the feeds
+2027-01-01 12:26:52   asking the model (6988 characters, about 1747 tokens)
+2027-01-01 12:27:00   answered by gemini-3.8-flash
+2027-01-01 12:27:01 Skipped the day: SKIP: None of the items provide an actionable tip, concrete steps, or immediate workflow application for the data science team.
