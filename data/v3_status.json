@@ -1,11 +1,11 @@
 {
- "last_run_ist": "2027-01-01 23:43",
+ "last_run_ist": "2027-01-02 05:14",
  "send_day": "2027-01-04",
  "mode": "live",
  "state": "ready",
  "subject": "Stop guessing: pause your code mid-run",
  "kind": "evergreen",
- "candidates": 14,
- "rounds": 2,
+ "candidates": 16,
+ "rounds": 3,
  "swaps": 0
 }
