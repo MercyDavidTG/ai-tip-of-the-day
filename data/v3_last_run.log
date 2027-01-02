@@ -1,4 +1,7 @@
-2027-01-02 05:14:56 Send day Mon 04 Jan (LIVE): 16 candidates, 2 new since last run, current: [evergreen] Stop guessing: pause your code mid-run
-2027-01-02 05:14:56   asking the model (8021 characters)
-2027-01-02 05:14:57   answered by gemini-3.5-flash-lite
-2027-01-02 05:14:57   pick: SKIP: No valid technical technique, workflow improvement, or practical shift in AI/data work was published in the provided items (mostly news about da
+2027-01-02 09:13:28 Send day Mon 04 Jan (LIVE): 17 candidates, 1 new since last run, current: [evergreen] Stop guessing: pause your code mid-run
+2027-01-02 09:13:28   asking the model (8307 characters)
+2027-01-02 09:13:30   answered by gemini-3.5-flash-lite
+2027-01-02 09:13:30   pick 13 rejected (sources ['community'], lane agents, topic ai)
+2027-01-02 09:13:30   asking the model (8375 characters)
+2027-01-02 09:13:31   answered by gemini-3.5-flash-lite
+2027-01-02 09:13:31   pick: SKIP: No items meet our quality bar or pass the source verification rules for this week.
