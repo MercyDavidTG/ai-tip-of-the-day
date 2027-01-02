@@ -7,6 +7,7 @@
   "https://simonwillison.net/2026/Dec/31/unkernel/",
   "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
   "https://simonwillison.net/2027/Jan/1/ben-collins/",
+  "https://simonwillison.net/2027/Jan/2/trivial/",
   "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
   "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
   "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
@@ -15,12 +16,13 @@
   "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
   "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
   "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+  "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
   "https://tldr.tech/ai/2027-01-01",
   "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
   "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
   "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
  ],
- "rounds": 4,
+ "rounds": 5,
  "swaps": 0,
  "last_failed": false
 }
